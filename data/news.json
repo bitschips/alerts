@@ -1,62 +1,1925 @@
 {
-  "updated_at": "2026-12-20T12:58:21.872939+00:00",
+  "updated_at": "2026-12-21T16:27:50.877768+00:00",
   "source": "Google News RSS search",
   "window_hours": 24,
   "categories": {
     "accident": {
-      "status": "error",
-      "error": "HTTP Error 503: Service Unavailable",
-      "articles": [],
-      "count": 0,
-      "raw_article_count": 0,
+      "status": "ok",
+      "error": null,
+      "articles": [
+        {
+          "title": "Deadly train crash closing three crossings in Biloxi - FOX5 Vegas",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5",
+          "published": "2026-12-21T13:13:25+00:00",
+          "source": "FOX5 Vegas",
+          "related_articles": 9,
+          "sources": [
+            "FOX5 Vegas",
+            "WTVA",
+            "WECT",
+            "WCAX",
+            "Hawaii News Now",
+            "AZ Family",
+            "WLOX",
+            "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+            "NewsBreak: Local News & Alerts"
+          ]
+        },
+        {
+          "title": "‘Major accident' closes Route 6 in Columbia - NBC Connecticut",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHo4N3Y3bk1qLVZSSDFZTVJ0VTN0RW5TckhzcV9QZGtiTDk5QmZJVXdPM0hUSTRjZWxWUENaNXY3UFhiQmJIN05uMF9uM3Rna2JycU5zSzRpREJ3RzM4MFlKcl9fTFQxR01aV0F4V0NXMkFDcHNmNEtXSXhVNTFfbkFzaW5CRk13V0hLLTVFWHp1TGNaSGc00gGfAUFVX3lxTE9OdTRlX3labnJTUDRUb3NNWTBwU21pNVlKcWw0cjMydzdHMWI5cVFUZDNfM0JaNlRpQW8yd2M3YXJka3hsYnllbnlfMFVlNmo5ZVdOUjdFSXpla2RHdGdxMzc3ODRFX0l1QWItVDVULUtQWkptbWRCdzdyek5tSlYyVUJINUxyRHBLbjRIVktZUDQzODBkYllyaDBucTFzOA?oc=5",
+          "published": "2026-12-21T13:42:08+00:00",
+          "source": "NBC Connecticut",
+          "related_articles": 1,
+          "sources": [
+            "NBC Connecticut"
+          ]
+        },
+        {
+          "title": "Land preserve on Beaver Island to honor couple killed in 2021 plane crash - MLive.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWN5VmE3dDRVWGFOS1oyRlptdHRTRFJlQlNBRC1fU2U1a0s1MG4wbVE4RFJVM21VOU9zaWJGTmItVm9yWl9RU01pc1p1M0V6b2s5dHU5d1BvVllwdVpzNVZhMmJ3d1l4V0RpeDdFT1BzYW9PMHlTRzc1UXMxOG1OOXFUWktfRXJnUWg0MGVNNWRYQzdmMjN3eTUzc1JFamNUdmtOUDBGLW1JamJOWjJoMlFBZ2FhMi1CeUk4Mw?oc=5",
+          "published": "2026-12-21T16:16:00+00:00",
+          "source": "MLive.com",
+          "related_articles": 1,
+          "sources": [
+            "MLive.com"
+          ]
+        },
+        {
+          "title": "How a 1977 Yosemite Plane Crash Sparked a Three-Ton Weed Heist - Alta Journal",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdVZsLVZXcm1nTUNRS2N0RWgya0t0eHB3U0ZRYUpNMUNyM0Y3dFRONlpBcEVUNEtDeDhMYXNMdkQ3NFJucVBNNTNLODZWZUR3WnpCaHhtU3NlbTFyRkMwcXdTSnRSSlV2d2tqdDhtUUlCaFlHWkF3ZEQ5QzUtV2xPb3g0Vi10eS1ncXRtV3dB?oc=5",
+          "published": "2026-12-21T14:30:47+00:00",
+          "source": "Alta Journal",
+          "related_articles": 1,
+          "sources": [
+            "Alta Journal"
+          ]
+        },
+        {
+          "title": "Federal investigators release new details about fatal flight - The News-Press",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd1FDNzZ5dFhuRW1WS3o3enNvWHFoR08wU1c2MUJ6M0FrQy1MbWZ6N0xTVWdxZDJhMmZjc2hrRTRaZ1haMzlSbXRCcHd5U0I0NlJKdExmTEdzSFpKTHg3ZVhNc05CRFNXTkJyZklialZrZzdPdGNFMmg2bkIweERaMHBYdldJeEN6djR5N1NXRkV4c2VwZ25mX0x0OWN4djJfeXpnbmhVWEZ5N0NUTVVSS0RiUTZyanBzeklCa2RUQUV1d1h1SFJ4SHhfTkwwWndmUUE?oc=5",
+          "published": "2026-12-21T13:17:01+00:00",
+          "source": "The News-Press",
+          "related_articles": 1,
+          "sources": [
+            "The News-Press"
+          ]
+        },
+        {
+          "title": "Motorcyclist killed in LA Metro train crash - KTLA",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGhuX29QNExEZlFOZFhOdjFWbEJ4QWFHRWd1aVRoV0x6WFZjYUtOMGxERHc2VTlvcmpjZEZmYkRpbjdIQWNlbjkwQVR5cFVjdml1ZFlYalU0S3RfU1NpM25iRHpyVDk1RGQzZWJPZUJiMXdzZFlTQ25id0MtRUY5X1dHONIBiAFBVV95cUxONDB4aUtFSkZnU3F0b0J5aVZ6bEE0NjVSZnEtYWtkWGlBalpKaTdKbGswWEZUQ1lSSEhsWnVXbU5UVTQwUk1yLUJhRXBiODQzb0drcFl2dF9yUks1MEtrTGZNNmVUTGo3LWJvdDdCZnozYmJhOHlYbnJJdHEyd2c3X2Y3WVpoTnBo?oc=5",
+          "published": "2026-12-21T02:21:25+00:00",
+          "source": "KTLA",
+          "related_articles": 1,
+          "sources": [
+            "KTLA"
+          ]
+        },
+        {
+          "title": "'Uncontrolled spiral?' What a Fort Myers family's plane's final 18 seconds suggest - The News-Press",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYkctTS1ZQjBNbjdBTVpEMFpRTl8xQ0gtbnJ2SXlreXVLb2NVWjg2dE1OYmttUU5FUDFSSlFkZ2tDTGtjX2xxbExodVFyRDBJekJzUkpGcGZLVHYwdkd3TE9TRFh5OU56SUpSX3ZaYWkxQ1hHRVNpSzhzV1ZSdE5La3drTXRqYlZkWjhwaVFqazNhVXNtYjhFbmNR?oc=5",
+          "published": "2026-12-21T10:08:00+00:00",
+          "source": "The News-Press",
+          "related_articles": 1,
+          "sources": [
+            "The News-Press"
+          ]
+        },
+        {
+          "title": "No serious injuries reported after small plane crashes in Buckingham Township, Bucks County - 6abc Philadelphia",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQko5d2JKQm5XMDI3Yy1oZTBGR2FWbWF3LVJTVF9jUTJuWEJBMDdESFJwUXB0Qk8xQXhHVnY3a0JibUxWeWFsNk5rdjI3OXRmYWFsR21hWEFSYm1WaW1SNF9NOGw0RFhVSy1FbFN6M1F2eHh2MUtZWmx6UExNbXRWdVlvSGpzR1F3STZPMnJ1SzZZUQ?oc=5",
+          "published": "2026-12-20T23:33:22+00:00",
+          "source": "6abc Philadelphia",
+          "related_articles": 1,
+          "sources": [
+            "6abc Philadelphia"
+          ]
+        },
+        {
+          "title": "Small plane uses emergency parachute to land in field in Buckingham Township, Pennsylvania - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTVidk9qWHc1TEhwYkRaZWFmLTg5UVBQMU54VWJCQjJ2bFpRaG82ZDVoMXBrMFRyWFoxV2o2UDYxVFBNT0IzdFB4MXRpV2hGSlg0aUZ1SjlWYXVlS0R1WmJhWWJhQUsxb1NMZzRhSGZYTy1HVFRIa3N0OXEzZTVUeW4zSFNBN0g2MWhQVW44QkxycTYwTGxrY2QxbTh6WWM?oc=5",
+          "published": "2026-12-21T01:49:03+00:00",
+          "source": "CBS News",
+          "related_articles": 1,
+          "sources": [
+            "CBS News"
+          ]
+        },
+        {
+          "title": "Pilot died after microlight hit plastic barrier and wire fence, investigation finds - East Lothian Courier",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQakQ3anpkNFlfSGZUc2wxNVdVdnJEa0lYckZOMllOQkQ5NzdGZ3NJMGd0QjlkME5Mbm03QW5IWW94eVpiekUxWmdkcTQzVDhWdldtTDNXYjFMNkM2cHhuWmM3dW9qSFppdGFfc3ltU1V4U0tuOXVIaEF0TGVfdjF3T0J0T0Y5WW9ES213N3p1NF9iNjRDb2ZRb3F1dzFSYkIzUHN6bjYyaVhuclZXdXc?oc=5",
+          "published": "2026-12-21T12:06:36+00:00",
+          "source": "East Lothian Courier",
+          "related_articles": 1,
+          "sources": [
+            "East Lothian Courier"
+          ]
+        },
+        {
+          "title": "Centre says Air India crash report to be made public once probe procedures are complete - Telegraph India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU096VmU5SzVqWWFUb0JhVmNIcllhWldCSGZWY3NwQ2xrdmVnR0g2YnoyMEkyOFl6LVlMOXNreFpZM3FSaVFNdVhzVlVFWjF3SFJabEVzS3JpdE1iaHNucmdGRXE1MGNlc2MxX1ZTMklFQ2tUNHh2UmNJcThDYmhiTUJ1VGo4QzdGbWhoVDFodTdlRmlmVUUwTHVjb3pUQVpYOXRoM2FRYjI4T3FYVWw1OVZPVUszQ2x4ZWNISjUtbkNLUWYwWm5rODlxU29LaVh3YXfSAdcBQVVfeXFMTl9IYW4zWHNYRmY1Y01rbnF6V3FVT0N3N3VHR1BWWGJJOW5ENkVoRFhSdlhUTUZSMnJMUXBIS181TGlKRXlIQlEyUW5iOG1xek1ZR1o4Q0tDVFgxTjhZaFc5WndpREJ0TzdtSHB0QU9sZHBYX2RuNG9FLWJJQzNQaE9iV09WcDg3ZzExaXlFUWRKU095NEdUbWs2Q0xiZ0phU0lOVGxkcm44dE9ma0NfcFZkQkRSNG9OOUFFQkZ5aDFsRzYxVWZHQXRxem4xZ0ZhQlllM3VQdXM?oc=5",
+          "published": "2026-12-21T12:31:22+00:00",
+          "source": "Telegraph India",
+          "related_articles": 1,
+          "sources": [
+            "Telegraph India"
+          ]
+        },
+        {
+          "title": "Third major accident in the UAE in six weeks! This time, a truck overturned a passenger bus in Sharjah. - Haberler.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGdYQXNlc3FOY2VkcG90MTN6RHI5VjVodXg0UHVRd0U2V3pXWG81OHJRc3RoR1hVcm9CU3dwekI2VGZ4dEZOQ0d5Z294c2gwQ3REWmZ5UDVyR3M4aEVJS0E4SDVwZktyLWp2RS05bzdZM3ZlRzdid183bnBBV2UtV1FEb0NITEpuNWc?oc=5",
+          "published": "2026-12-21T15:21:56+00:00",
+          "source": "Haberler.com",
+          "related_articles": 1,
+          "sources": [
+            "Haberler.com"
+          ]
+        },
+        {
+          "title": "Wildfire fighter Ryan Beck to be memorialized with dog sled race - CBC",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONEthY0tKNi1ZUElDbjZTczhoelh1Tkx6X205bWVQTXlRRXl0X0F4MWxxOWx4Q1BfZld2R3FsUmJKajRfazhWbFN0RG5zeThYeDFkOWQ1dlR2dEYzODlkSVBkbkpJbnc3ZzZfOE11QUt4RzBLdEpOT3JJVWJ3eWJfZnN5ay1tVndZS1J4V25zTk5pYm9kZkxnMFlnT2wzNW85ek5fR1VzcktoUTk3VEdEQg?oc=5",
+          "published": "2026-12-21T13:33:23+00:00",
+          "source": "CBC",
+          "related_articles": 1,
+          "sources": [
+            "CBC"
+          ]
+        },
+        {
+          "title": "Fatal ICE Train Crash Near Potsdam and Rail Disruption - KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1ZfNG9SajFXdE9hTEtCQzRYM2Z1UkI2T200UGlxVEFpb1ZZTG5yWmNwSEZTbUtxdm1FTXlBREhTX0V2bmNXUVkyd1h6YVI0Q1BjSGVaWXZhYkNOMDZWNEszXzNpRldvcmxZY3VQbUN1ODNJazBuQVRkTEdramVTX0pvQ0pfS0t6aEJVcHJBNUY0cHdIbTVFTnNHd3oxNDR5alg3YTNtVnBkRDY0R0NlaWZpUlFIcU0?oc=5",
+          "published": "2026-12-21T09:32:25+00:00",
+          "source": "KarloBag.eu",
+          "related_articles": 1,
+          "sources": [
+            "KarloBag.eu"
+          ]
+        },
+        {
+          "title": "Two suspects arrested after crashing stolen vehicle following carjacking - KABB",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWFNGalhFY2hKdjlrYnRZb3lNMGJVZGRxOUFvZ28zcS1rMEZ1cTFVWnFpQmpORWRZVmE3Q3lzeFRTWTdwamlRWms1TVlTcTJLOXltZ2pQZFJKRktDMnFRRDVQZ19uemdhQlhsMlg3NUNUU1B3MzhVRzNCMVJkMHBGX3ZYTFdRVFFrem1KNE9NUnBDeGRIYUR6b3pWYVozTld5azhCcDZUaW9nNTFlOTdnYlZRYnlRZk5ndnJ5OXluNXJvcWhsVGc4aUdNejU5QWFtcFFxZEd1eTF6MUp0R2tieHVQZGZOUTZSakMyRWdrVVBuaXRRbjkxY0Y1QlJQQkpxUmhPNWlyeE81MVZ4a3RJ?oc=5",
+          "published": "2026-12-20T21:36:05+00:00",
+          "source": "KABB",
+          "related_articles": 1,
+          "sources": [
+            "KABB"
+          ]
+        },
+        {
+          "title": "Christmas cheer on wheels - Yonhap News Agency",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51dUlSYU94V2RpQkRBcVFJcGFINVVPU2FMWWRrSE1ScXRia01pMHhpakhnMmswN1ItRkwzMmZFZy1zTEVfVmRFWEVYRHh5Z1ZXblN4VGhVWjVXcjBXYnZRZlRRWDRkenAwMDRiYlVvczFVQkUzdnlB?oc=5",
+          "published": "2026-12-21T07:11:45+00:00",
+          "source": "Yonhap News Agency",
+          "related_articles": 1,
+          "sources": [
+            "Yonhap News Agency"
+          ]
+        },
+        {
+          "title": "Launch of probe into allegations of fabricated indictments - Yonhap News Agency",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzc3RsbE9SeDFHSVg4MHVidFZ0azdPTGdkU1diYXpzUDlOam45TlB2WXVjV1o1NG1IU0pPSWRBVDMwNWdXWUxRSTQzOVNrdUYwVFJmVVVFanY3U0hKRXhadWdhSm01UjlBTVVDR2tmN1BkZk8yczVV?oc=5",
+          "published": "2026-12-21T05:36:58+00:00",
+          "source": "Yonhap News Agency",
+          "related_articles": 1,
+          "sources": [
+            "Yonhap News Agency"
+          ]
+        },
+        {
+          "title": "Plane crash in Russia's far east kills six - Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTXFLUFZTTjlEZHBIN19uUHVUOTJTSnZDWmZtUENETFNwcWY0aEF2clZmUmJfVjNfQnFRSk5reHhpLS14QW0teGdCeWxTWDExTlBqOHJPUV9KUFlOX2psQzVVbkdXbGpaMVN0ZWxEQloxODZMNlNQSnFQTlo5TG84dW1EbzVtUEE?oc=5",
+          "published": "2026-12-20T19:08:12+00:00",
+          "source": "Yeni Safak English",
+          "related_articles": 1,
+          "sources": [
+            "Yeni Safak English"
+          ]
+        },
+        {
+          "title": "Pilots' final words before plane crash fireball on motorway - Yorkshire Live",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZlllVVpNZ0ZveFR6S0pSeXVGUkZDNVI3dk1XMGs0TGtVTHE5SFliMXRWUnpabXVJZW5EdVJUdERLQ0tVZ3BYZEllTWFsa0V5NmtIWVpRYkFuZ1lYMUlmTVJWQ2FVelk5OExIWE5Id3RqVldwc1l0VTVVZ25HUGdBbHU1VUdPX0NGRjVONG83ZktaeW550gGaAUFVX3lxTE8tYUEzZ3BRVjE0em9ldDdRVnE5VFJyLVJRZXdydTNOdENEQzMtZkZONk4zU0gtQThKSU1oaGhzeER3cUFBVkp5SGhFYVQ3aVo3SDBFV0JDdGpGVExnUUktVWlsUTJMcG1oWkFvbTBucENOeEx1aU9KemtHZWEtRk5aUktuVkR2VFRXNnBvSGY0N2R5ejhVQkVROUE?oc=5",
+          "published": "2026-12-21T07:00:00+00:00",
+          "source": "Yorkshire Live",
+          "related_articles": 1,
+          "sources": [
+            "Yorkshire Live"
+          ]
+        },
+        {
+          "title": "TSB report reveals what happened before fatal plane crash near Birsay, SK - DiscoverEstevan",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1piTkd2TGM5WkkzWUhfX2YwdUxvNmZjQkVma3FjdFlvcHUta1ZGMXZvREFRZ21GbkRjUUVyTkJOY2VvY05qcURLZVk3T2ktcXBvSTR6VExVWXVZUGFWNVJWVVlXMm9TX2VtODdfQmx5QlE0cjBNbEZHSU5oRzF1clFVNHM0M3ZacUxlb3RDSFpfLXlyRkdSSVloZlhjd1NjRVlhNUhPTnIya3g2Q0E?oc=5",
+          "published": "2026-12-20T17:25:26+00:00",
+          "source": "DiscoverEstevan",
+          "related_articles": 1,
+          "sources": [
+            "DiscoverEstevan"
+          ]
+        },
+        {
+          "title": "Ajit Pawar plane crash controversy deepens as Amol Mitkari raises pilot suspicion - Mid-Day",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdUN4bHI5em1uQ1FENFluWFdZS0F6bVNnMk5XOXZhWWRtOFFSV1liU1VaMHBtbjhoclZ3NlhybjVKZmJiUDZPQ3hIb2RWTmZoVlRyX25sX2EyenUtWmcyTTNfa3ZNQ1d0UjBmSmtBQVpCX2d5WDZiTDB4V09Fa3EzSV9OdF9vWHRMYU9RU1J5WHdoQnlxMW5BN0ppMDBRbXpDVWQyVWhSRFVfQmpQNERkY0p1V1Fna25IZjJ5aHozd0ZkTDhKWlkyeUlpRUFFdWVaS3RqcWlnbENiclNvTzZSTHF3VUZIVGtDZmQ0MkRtcjJBaGxmMlo0cA?oc=5",
+          "published": "2026-12-20T22:45:35+00:00",
+          "source": "Mid-Day",
+          "related_articles": 1,
+          "sources": [
+            "Mid-Day"
+          ]
+        },
+        {
+          "title": "Haunting last selfie of Brit family moments before boarding Air India jet - The Sun",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTlYeVFLbHhMdWlLMm9tQmFHbnBVcXprTjVMSlVjV05zLXV5dGxyV0FRaWVjRlMtXzVCLWpsekFMVFFQSjczT05wM2c5a3JJMi15ZU9haHMzeGQyZE50UFAtbjZIMlI5NTFGOG5Td2NjbzRmM0ljQ1B4UTluMUdIWnh5UFc?oc=5",
+          "published": "2026-12-21T10:55:00+00:00",
+          "source": "The Sun",
+          "related_articles": 1,
+          "sources": [
+            "The Sun"
+          ]
+        },
+        {
+          "title": "Survivor files negligence lawsuit against Amazon, 21 Air and pilots after Miami crash - WPEC",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNWNmdmlTTks0bmVaM2pLcW1NQWVqSXEzVFZxYUFVVmZYdUxhemNjbTk1WVZuMHBLS1N2ZTJkbHNUZVlnSkUwQ2d0bmpKN2tUbU81QXBzZ0dUeUxKaEYxcE9YNk1FVWI1TzBFcVZDWThNc3dmc05pYUR0VnZsUHdtQ3JvUGg1QTBMcjBZUzM5eFVtbVBZbndTSVQ5TUpJcnhjM0RVQmc5ZEpOT0I3TkdKZ04tOGotREdjXzRGa3FtUVNDYXdWaWpuTFE3dDhtZldIbkx4bURQb0JrU0dLOUZ0MnRnb2dHLWYxbXYyR0ZyTVFMaXdzTXJZZ2xEQ3NhcElBV25TMEY2ZGZBV3BsSW5BdHpuWHplQQ?oc=5",
+          "published": "2026-12-20T17:00:36+00:00",
+          "source": "WPEC",
+          "related_articles": 1,
+          "sources": [
+            "WPEC"
+          ]
+        },
+        {
+          "title": "Air India files police complaint against staff over theft of safety-critical plane parts - Free Malaysia Today",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdmZtWUNaOW5uU1VlNV8yZjRvMndLdWVxMDNLbHpydUlqazNmS2JQZXVXZzE4RzU5NnNZajhlc0RtWHd4ZzJOWjdYXzNBbWJpMUtLVWpOVzh3Q3NDaFZwbVRSRWJIdjRwU0drN0JFX0lyQTJ2LXBQUkUzVlQwZFV0TWFlZUJzU3RVSGFOTmRyZmxGR2phaGt1RXhFVWpiaGxxNkZnaXhMT0ZRUWxsMlNkYU5nWGJBdzRyRllXWDBGRnRLRGdubnF4b0h3WklnTkVTN3dXek5sWTJ5dEloa0twMlJ0T29vZw?oc=5",
+          "published": "2026-12-21T05:07:13+00:00",
+          "source": "Free Malaysia Today",
+          "related_articles": 1,
+          "sources": [
+            "Free Malaysia Today"
+          ]
+        },
+        {
+          "title": "Foreign envoys condole with Turkey over train crash - Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzliTWZrd0w5bURFRFI5dXdtN3RjT19LNVFQZ2luRWJKbjVBVHJ3eE5ZakJ0NDk2S3VwU0VFdVlYV0phNURFWVlWd295czBocDRJS29aREtXaVdxMjlSQ2N6c2pueHJ3QnVaTkQ5UTBVSVItNGdNZ2lWdDZvUmZnU3RGNzU5a2RqbWNJRjVzOWExSklBdlVn?oc=5",
+          "published": "2026-12-20T16:57:37+00:00",
+          "source": "Yeni Safak English",
+          "related_articles": 1,
+          "sources": [
+            "Yeni Safak English"
+          ]
+        },
+        {
+          "title": "Andes crash survivor reveals moment he met with victim's family - Daily Mail",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNlM4T1BIdjN5UlVCLXJrRXgtdFVCSFF4MktmcGpZR2xCQVZOcXhhQUoyZXpBM1B1ODNPUnJ0WFJCbjdoNVdRUWwzOGFvcE03NjBnOUgzeWhPRkt5ZU5PWl9NYkFnUzhsWkJyOUljZEhDazlWV3U5NFRlRkVjT3pWVy16czhLcmdLdS1ucEpBaGIxSjNXdzNCV3FVOTUxcC1nc1E?oc=5",
+          "published": "2026-12-21T04:44:00+00:00",
+          "source": "Daily Mail",
+          "related_articles": 1,
+          "sources": [
+            "Daily Mail"
+          ]
+        },
+        {
+          "title": "Air India crash: Plane crash probe underway, final report to be made public, says Modi govt minister - India.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSDV6REdoemVGQlBHYWZ4eXNvU1FZenVwWVctcThvT2QtUlFESkp0VEI4QTN4VzA1bWlvV1p5aVhrd0ZIU1JqdGh3eWNwMnEtYXF1Rzlqdmo0RF9lYjAyZ3RXU3F0SmdTM1dvVHpJaldPMmQ5eXZtRG8wRWcxQVl0MEtZQ3VHM3FZMktLbk0zTHU2VHZoWUtmOTd5N1NYbTRPdWRqZHFhY2ZjUjFPby1xWHNMNGNlbGVibGFaRk1XYThyNGJLMUQ0RWFvVdIB0AFBVV95cUxPZld1dm5iaDA3RjREWTI4SFh3QXFQOURtM2VOV25fdDhNRTMwM251RGE0My1HdGt6bWZVQWRSVF9IZ0FMZjNGZExPVXlpMDNiWk0xYUxUaG5kZGN5MWRsRVJ3bGZUVUMzdElpSFNmVUUzSWhfOEVTVmZhOGRwdjNiZFowTjQ1eUdhWl9JUDhiSGs2Q0haUkRVY3V4ZVk3enY0Tmg5QnhpZFJhWnBHeGl5UzUtei02MjlvNzFLYzJVbE5oNHpqbWIxbkxUMFM0aEtI?oc=5",
+          "published": "2026-12-21T13:44:09+00:00",
+          "source": "India.com",
+          "related_articles": 1,
+          "sources": [
+            "India.com"
+          ]
+        },
+        {
+          "title": "Full Monday Morning Weather - 12/21/26 - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXp2NC1qT2o4cDBMaVRnQmRfbXJxR2UyZHAyazRuSE9vc0JXRlNRR29hVjhiWVNpd0EyZk1zRjVSNUxVbWk1WTlFcWlMMFE3RFpNeHpyT0RWMGxUYlBoenRfdDlnLXVMaDhqTEZGMFFGTG12THRBbk1OaHdtdk51dGphemNTazRRN1BBYjFFQWhzWkw0RWVhd09HeTdnYmhfTkRCTDN3d3h5V0lZ?oc=5",
+          "published": "2026-12-21T12:56:55+00:00",
+          "source": "NewsBreak: Local News & Alerts",
+          "related_articles": 1,
+          "sources": [
+            "NewsBreak: Local News & Alerts"
+          ]
+        },
+        {
+          "title": "AI-171 Crash Report to be Published on AAIB Website after Probe: MoCA - Republic World",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVE9EWXFSdEdmTnBTU1QzTndrazhBYWZncGVhN0FYYWFrWTQ4S0h6MGlrY2t2WmNreEx1MUUySXFXVkstLWF2UW82TjdDSzVQeUduRHRFWjNCNGViS1NpZHFKbXY3akxmQ1RhUHZnT0xmZGhLSkdqQXR3MzJTTG5KWXNFUFVoQWpKdWtEWFZ2UmctcDl3WElYSWY1dDJUd20zel9oTTBaSzE4TmxzeUQwaTNHOFktekJnSHZNSjhOONIBxAFBVV95cUxNTjhsb1U5RUVjdWpTSTVJZXh4TFNvZEtHWTJFRHlfTHYyQzhlQ1NZVVRwQV9XSWZPMldSVVh2cTJIS0cxTmJyelhzVUFiZi1xWkp2LTRtcXFNNkdJWHVYd04wT09RYUY2b3pZU1JBQU5LT2t5RUFpUGNEMFlNb3RvQ2daWjhHNDVTbkk3QWRBSFRWZExIZFlwUGJCZTBqMW9mQ3BHUlJuamhlT1lKUl9oS003V0pOTktMbHVZMTJ3TmdkLWhG?oc=5",
+          "published": "2026-12-21T11:59:44+00:00",
+          "source": "Republic World",
+          "related_articles": 1,
+          "sources": [
+            "Republic World"
+          ]
+        },
+        {
+          "title": "VIDEO: If It’s Not a Major Accident, Don’t Touch the Roads – Avinyan - Aurora News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFMtQ011dFg0aS1obk14TUx1ZmRKX2I3TzRiTGtVRUtHSXRKQVJTeGFibFg5Y2xfSzkyNFplUDhSV2NVNFJIUmZ3UFlkM2JPNTZqVUw3eUQ5OERQUkRfc21JQy1jQnlKaHRiWWpvQmxIYVczMThFUjhlTmxPcmJ4bWFmWmJ6RS1PdW1FdFRidmhORzc2U3ltSnFYUlNFT1BvQm5haXhR?oc=5",
+          "published": "2026-12-21T05:52:36+00:00",
+          "source": "Aurora News",
+          "related_articles": 1,
+          "sources": [
+            "Aurora News"
+          ]
+        }
+      ],
+      "count": 30,
+      "raw_article_count": 38,
       "count_is_sample": false
     },
     "civil": {
-      "status": "error",
-      "error": "HTTP Error 503: Service Unavailable",
-      "articles": [],
-      "count": 0,
-      "raw_article_count": 0,
+      "status": "ok",
+      "error": null,
+      "articles": [
+        {
+          "title": "Government lifts evacuation order for part of Futaba in Fukushima - The Japan Times",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmFjVEFQbjBtNjlSalRxTzlzVzhmZGx6V3Z5UTE1T0hSZ1JUbzJUSUZNblNrNWM5cHU4ZUdIdVlpVHNfREtQQnA0XzJSRGNVQkNoUWEtREVtZVdONl9hTnZpOTh2T3pBNU1XakQ0ZGxzb01IRlM2SzRHRlNuY3JNWS1jS0xGYldRWGJfS2dUTVpCOFR4bzZ2NWxqbw?oc=5",
+          "published": "2026-12-21T01:57:00+00:00",
+          "source": "The Japan Times",
+          "related_articles": 1,
+          "sources": [
+            "The Japan Times"
+          ]
+        },
+        {
+          "title": "Evacuation Order Lifted for Part of Fukushima Town - Nippon.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oZmFFZVNQeTdzLUxEZ0liTGNCdjBxZFktcnlTWTdlNTdwVVR2dTA4VnhMRHdHaFNoUlZsR3VZZW51TXdwZEZzSGlZMmVhenVvYi1Jbw?oc=5",
+          "published": "2026-12-21T01:51:00+00:00",
+          "source": "Nippon.com",
+          "related_articles": 2,
+          "sources": [
+            "Nippon.com",
+            "Tuoi Tre News | The News Gateway to Vietnam"
+          ]
+        },
+        {
+          "title": "Evacuation Order Lifted for First Time in Specific Fukushima Return Zone... Return Possible After 15 Years - news.sbs.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ib3oxZndCMlA5SDByTWZzRUpXblNfLXVJTjBudlNsUW9jcTV6TjBGOUdsNUZ0dTRGSmpEbEdDdTZwY0xVUTNwaEczcXBkdU1jbW5xaWQzcVprNThnLUNqR0I2ZVczbFd1dmZBTl93?oc=5",
+          "published": "2026-12-21T05:45:54+00:00",
+          "source": "news.sbs.co.kr",
+          "related_articles": 1,
+          "sources": [
+            "news.sbs.co.kr"
+          ]
+        },
+        {
+          "title": "Civil Protection carries out over 400 interventions in 24 hours - Nessma TV",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWVKaTRXaS00MlZHRkN5QWtRUlNEZC1DcFNBMkVSZ1k4QzM5eVlTNmQ3M1FzbkVBb3FyTm5Ea0E3QktMbThHZ3NSa01qOXZwSHIxdzJxUVRvMUYtVWJLcC14ZnhWREoyWUxKS0luV1pzZElmSWJIelpfNF96ME9YWlJibUltVFJZdzQzR2ZOTjZ3bnA5LUFON3dGcEVaOEhQZDQ3QlpOTVpWbjVj0gGyAUFVX3lxTFA3X1lvdkkwdFgzQktFWnpWcS05QkxCSndLY25yM2N5OFdoci1sTnBPOEJmYW1IRF83eDVrWDJFN2lzLXFqSFViZ2d1MVhFSDlrUzFOZE9zNVduRFBhQnc1SzJIQ0w3dTRpbHRieURFcE40Z0xuSFY5c0lTeG9BX1Q4ZGw1cEtfSkRIckJXZWRXd3Z6dDZ1cG9zcEg4bDdUbXVaT1Y3TDJ4VWJFV1RpVGdCWlE?oc=5",
+          "published": "2026-12-21T11:22:52+00:00",
+          "source": "Nessma TV",
+          "related_articles": 1,
+          "sources": [
+            "Nessma TV"
+          ]
+        },
+        {
+          "title": "The Rada wants to allow wounded soldiers and police officers to serve in civil defense - UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXliMGRBcllGeHhMZU02RjhhU3IyVU5yVnAtOS1FNWdDazFnNEdNN3RRQzNELUxaelpoclNRazN3clI0SjVHTXZhdU9WUGM3Nk1ydElFdXNBWFdvdjg0U19iMmpmby13alRmWUVhZFctVzFNLWl3eDNsbDBfVlc3ZkFIRW9MVk9zXzcwSjVleGhIYUh2eFVNVjJYNXE3WVVKNjFLSGdzdEdaMU1CZENDVHotUHM?oc=5",
+          "published": "2026-12-21T16:15:49+00:00",
+          "source": "UA.NEWS",
+          "related_articles": 1,
+          "sources": [
+            "UA.NEWS"
+          ]
+        },
+        {
+          "title": "They want to allow military personnel and police officers dismissed due to injury or illness to serve in the State Emergency Service - Судово-юридична газета",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWs2anRCWGdNRXQ5OTM0SVE5QTBGdFE2S09VbEdETXBUS01pUDYweTBWSEFBQ1VSVDZRWkpNVlIxNnZoeG1nUXdjQU5LQmNMVlRIbzk1MUZ6WENEdVZVNTR4WHBZOWpxSGkzZC10dVMtV2w4bGpsMEdDeU9ZU1RzYW1FUlFfMGhzZFNlcnRNdXR4X3o2ZUxaeFdPY2V5OVZBUlRtQ3RINURFZmhUVkVJTHN4QkE1T29MWTRNY2NCX1d0T1ZEQnFlY25JdEktTmc?oc=5",
+          "published": "2026-12-21T11:38:00+00:00",
+          "source": "Судово-юридична газета",
+          "related_articles": 1,
+          "sources": [
+            "Судово-юридична газета"
+          ]
+        },
+        {
+          "title": "Only One in Five Icelanders Report Preparing for an Emergency - Iceland Review",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUhRRnpRVGdET0M2aUdsRXFFVC0yai00OXZaTTVwZ2JCQkF6Q0xZdGVWOVpic1psQ0pGZXJsalo2U0RvYnJMWU5Vb3d2MExsQ0JyVG55MnVqZlYzX1Q4MURCbXZ3MVV3SWFJWFZpeU1XemVsWHF6SlRsSkdYOGZhc3NRejNUNjgxZVh1dl9ncTM?oc=5",
+          "published": "2026-12-20T18:00:40+00:00",
+          "source": "Iceland Review",
+          "related_articles": 1,
+          "sources": [
+            "Iceland Review"
+          ]
+        },
+        {
+          "title": "Futaba evacuation orders partially lifted, but too late for one family’s home - 朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JQ21BS3hOSHZNanRrakUxNjRPSmlBSlAtdTVueTNzeTc5ZkwxNkRnVm5fY3dxczg0aFAtbkJWZG5NQlJFMzRYUkdSV2NYc2E5NjNmRDFlb08xcmhZT0E?oc=5",
+          "published": "2026-12-21T10:52:30+00:00",
+          "source": "朝日新聞",
+          "related_articles": 1,
+          "sources": [
+            "朝日新聞"
+          ]
+        },
+        {
+          "title": "Japan lifts evacuation orders for 2 more districts in Fukushima town - 毎日新聞",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GU0NzUGZQZnpTT3NuN0dQeG9xdHU4ZmtSemZjdWdCT005NmZVektuS0JfWGpHZG9XbEJBNjdPZl8tWVdKZFBCcXJTMF9FeFFWU3kyUVA3T1Z2TUR2Mnk0ZkEtV3hOSGp1cTVPVm9qdEZLM2s?oc=5",
+          "published": "2026-12-21T05:32:11+00:00",
+          "source": "毎日新聞",
+          "related_articles": 1,
+          "sources": [
+            "毎日新聞"
+          ]
+        },
+        {
+          "title": "Playas de Rosarito Boosts Preventive Actions Ahead of Rain Forecast - SanDiegoRed",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWkVhaVVRNm5LQmJzUGtoM19ORUU0LWkzVzlPVFdpYTRmWExDcDF3TFB2U1gwQVlmaXZTRWRYazlHYmFzTzFTSEk2bzZfOF91NzE3OFlsNEFXRXQ4UUUtdDFhYTQ3WVRrcTRWZmx3RUNJS1Bub2RpUlFmblM1eExBOGVhTDhCWHo3RTM4UWtrUV9UdnEyT1psa0pZX3lFZ00wTTZQLVlMQQ?oc=5",
+          "published": "2026-12-20T19:21:00+00:00",
+          "source": "SanDiegoRed",
+          "related_articles": 1,
+          "sources": [
+            "SanDiegoRed"
+          ]
+        },
+        {
+          "title": "Bad weather. Yellow alert for hydrogeological risk - Comune di Milano",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFpxNVdpMm94cXBIb3NmajRaVUgxeF92NkZpclk1NjlZbzc0MXE2d3BJbkxjU3JmakJiZUViY09kbXRmOFFmdGQtUHNRUTdpcUk1VzhBZEpLNEJrV1loOEw1WjdHUm8tYlJuQVluWW5NdnJ0V09VZ00xQXdFNm1wbnlfcDkzSkFGenVULVFfTQ?oc=5",
+          "published": "2026-12-20T23:22:18+00:00",
+          "source": "Comune di Milano",
+          "related_articles": 1,
+          "sources": [
+            "Comune di Milano"
+          ]
+        },
+        {
+          "title": "GSDF Member Arrested for Allegedly Assaulting Hotel Worker - jiji press",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40TGhsdXBTLTBUYmlfaERqMFlvd01HY3JlMkFTSVQ5STBKbENMUG5xb19Yck5XSHZKRklqSWVrdVZLSks2UUIybDZKeG5LYmhpdFg1Mk1EcFlSQ2RtaHc?oc=5",
+          "published": "2026-12-21T12:07:57+00:00",
+          "source": "jiji press",
+          "related_articles": 1,
+          "sources": [
+            "jiji press"
+          ]
+        },
+        {
+          "title": "Weather Alert for Monday 21 December - Enimerosi",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzdvd0pQbmF3T0FxamstWWNGSzlUUWVETHN6OHlBdDlkbHRFRDNuWU9nV1cyRDNabTM2TjRLV2dmSlhqdjd6Z3dnazVJWXdpcmJtYVpoM2xuLXJCQTZZckxaejhzT1BVMjV3N3ZsV2h2eGxhT251THcxWkVJUkdMMHU3R3pUZ00?oc=5",
+          "published": "2026-12-21T10:28:31+00:00",
+          "source": "Enimerosi",
+          "related_articles": 1,
+          "sources": [
+            "Enimerosi"
+          ]
+        }
+      ],
+      "count": 13,
+      "raw_article_count": 14,
       "count_is_sample": false
     },
     "terror": {
-      "status": "error",
-      "error": "HTTP Error 503: Service Unavailable",
-      "articles": [],
-      "count": 0,
-      "raw_article_count": 0,
+      "status": "ok",
+      "error": null,
+      "articles": [
+        {
+          "title": "Ohio man arrested for planning terror attack: FBI - Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMVEyalBfQi1KSUp4aDRpSng0U0xsekI4X0VjMldZNlhGMF9MalZTajJtZ1VheVRXTmF4cGZhZS00X2NRSG5SUFh6UXppX0RHZFB5OWtKeGJkSUJ0M0RpZGN4X0lCNzduVEFudHhDMW5Fd1pzNUFLeFpVTjVmang2X1JNU2trdnFGQjZxY3c2bHc?oc=5",
+          "published": "2026-12-20T16:38:30+00:00",
+          "source": "Yeni Safak English",
+          "related_articles": 1,
+          "sources": [
+            "Yeni Safak English"
+          ]
+        },
+        {
+          "title": "Plymouth shooting may be declared TERROR attack after Jake Davison's incel rants - The Sun",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMUJaQXVZRnZjYzNkV09lMWpMRm1valRXWFJkN0xyZVNLYjNLaC1MYld1cHRUUlpwVEI4ZXdMd3JnYmlWbzhNa0NlYjA1MzFBTl9UejlERFhobHhqT2ZvYnIxa0dVQXd6bHQxT0ZoYVdQcll4SkE0VHh3QmdzYTF0WUt5LUVWbTVscGdPM1E2eTZRNzJPLV9OX0NkZlJiVTJjQ1FiNkRzdi1kRGtVX2tF?oc=5",
+          "published": "2026-12-21T14:59:00+00:00",
+          "source": "The Sun",
+          "related_articles": 1,
+          "sources": [
+            "The Sun"
+          ]
+        },
+        {
+          "title": "Bondi: One year on - The Daily Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeFF0SEMyRVB4bWRodE1xX3dWS2Qybm5xeVZiT0VFN2w4bUt0UG1vVkVMa3Jzc1RpdUJyN2FSRV82WTVzSFRaS2taODI4X3MydWQ5clZkV19SY3JHSjRPVDd6QnZJc3puZVpoZkhFV3pEeWZvLVNXUGRmR3NqVHJuTnJwU3ZRenk4TzlmQ3pKOXJqRHNGUHhjc1pfYW4wYjU4U2ZuckUtR3cxVXF4UVI2RVVSVldKMWNxazV0VW9XM2dXcFNEUUxXTEtrX0duMFQzSmFyV3I1SHFSQThwR2p4dWxkWnU?oc=5",
+          "published": "2026-12-21T07:44:19+00:00",
+          "source": "The Daily Telegraph",
+          "related_articles": 1,
+          "sources": [
+            "The Daily Telegraph"
+          ]
+        },
+        {
+          "title": "Why this Aussie mum-of-three changed her name on Uber - The Nightly",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNazh5eWlWYlhDSmFhVmU5allvaTJ4bUQ4T3RaNzFadTJqLTJDWExzbmE0cUNLUnlEYWpMYmlFMDVrNndUbnd3NjI5NkdXaFB0YkZ1bnBVMTRiaU5iaUw0clZwcmRDNmwtbnREN1FGelpwYjliTnJ3MXJaeEY3a3FiMlVzeGtSUjhQclk2azJnVW81c2hLMkNxb1V0MW5wc19mRlppYk1BNlZPZTlaVTFIa1JWd1FyelM0V2tkdjRxTVA2YTNoLXlKY3h5Y1lnVDNhdHpPMVdWa0dtTDZWVm5Dbzd4cw?oc=5",
+          "published": "2026-12-20T19:29:05+00:00",
+          "source": "The Nightly",
+          "related_articles": 1,
+          "sources": [
+            "The Nightly"
+          ]
+        },
+        {
+          "title": "Two Turkish soldiers martyred in terror attack in N.Iraq - Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOamJOYUN6eU1TTS1ORHZadllHYlVnTm94THZHUWwtZnE4TmNMNjRJOEhyMThIWVVRRFlxeks5dWVnVkVWSmtGVmZSS0dHTTFjQ3BlYXNTWVJoeGdXZnBDNEZSWm0tamptc2d1Z3FkMXlHaWRoUlpyMFJrT1hPdlo5ejJONjJVSEZ0LXZ5eThNRHA0eGdJTmtxSnFOZ1E?oc=5",
+          "published": "2026-12-21T02:33:55+00:00",
+          "source": "Yeni Safak English",
+          "related_articles": 1,
+          "sources": [
+            "Yeni Safak English"
+          ]
+        },
+        {
+          "title": "Royal Commission finds no fault on part of ASIO or AFP for Bondi terror attack - Region Canberra",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYjh3SlJLdjVMdk11am9USV95eFIxMXVBUlR2cFY3OHpkRjZic01oeHBJblVQY1hHRE5HUzRXUFJMNldkaWxZZGNlaEZjRWxiS2FCZDIyZW9MTWMwN25FUmhjREdUTzBuUmFTeXBlZXBac1NGbTl1c0tVTThoWHNGWTNXc0JVM0hoVkxQS2JQdi10SWI4M0E0Rk5GVWRmM2V2WTVEVndwdEJRbVpFeUE?oc=5",
+          "published": "2026-12-21T06:16:18+00:00",
+          "source": "Region Canberra",
+          "related_articles": 1,
+          "sources": [
+            "Region Canberra"
+          ]
+        },
+        {
+          "title": "Veteran ex-TOI photojournalist Sebastian D'Souza, who captured Kasab's 26/11 Mumbai terror attack on came - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNc0EyaUxZb3BKMW1IWmswTWtYRVYtb0tQYS1KcjNhWDZwLTJ4X1djUU0wS2lWZTgtUWd2LWpuY3R3QWo3aEQ5N3dkc0otZnVudjVMMW54ZV9Qck5BWWJzSHpVVloyVnpTS2lpUUNDQ1dBZ0o3VE40QkZodlhqWTZWMGZuX1FMTW11OXNRUjBwdDZQWVVGUzFCWVQ5Z0xrVklDTGIzaXVkemdRWmc1Yzl6Z0lIRUpiTUFqSWVSYmVQM0czaGRGQ0JacU9EaUFpNXQyN2ltS0s2RXlNRUlFOExXLTVpWC1oVWVwWGJXWnZQUG00dTFrSnhIUTdTc2t5Qk1ES0dOa3A3c0c4LVplRnRrZmVnRXJjajdyUUNuUzgwRC1qcnFJLXNaOTg3aHpWeGtjb3h5Yy1UNkxteXhpMzlQSUtFZzRpTm1UWGs0ZE94WmtFZTZ4Qy1FONIB3gJBVV95cUxOcm5qYW4wR19KXzJ0MDhqbWo2WkZZUWh0RjY0VFBFRzdxZXJOYnYtSm5KUl9ybkx2WTIzX1NVNVNDZzhIaTVacnVpXzVQeWM3RzRjczV1ajhFQU9yMkhEbDVVZzFsc3RnaDVuSU56TlRZRUltUWlPVHBiSEtDOHFlTVpwRkJmWVV3SXNxRTJzbFV0SlNydWxvdDh0V0txSUVnemZ1Y1hJbXd2a2VSNHNaWmxENV9oQkhPZ2Fxbm1ubDhUTUx2N1cxZEQwUjdQQ0xIV05BUU5SZzk3NW0yNTNGZ1FWMlpRVUxfOXhzV29CNzMxMF9oUlhpUGlCUFkzbm5oUmVuR2JBeDVfVlpIb3ZMbGR5aVFVZm1MN1N3SU5ia0p0bEpWdXFEVHZfSEh0bnAtS0UxZjVTdGV3Zmw4ZWFGNUczOGdsZU5lU25wNXRod3llWkt3R2FfeWxkMF9TZw?oc=5",
+          "published": "2026-12-21T04:54:00+00:00",
+          "source": "The Times of India",
+          "related_articles": 1,
+          "sources": [
+            "The Times of India"
+          ]
+        },
+        {
+          "title": "Before 9/11, the Lockerbie bombing had already changed air travel forever - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ2JFWXkySm15OVROV1dlcVpBX05uaDZIQndxMl9BdFA4MHlkd3FuaF9MaTdjaDVUVkdHdzdFcTZtUlQ4aWdrTHJmV25iOWZDdjh3YWJreldIMTJGai1QTGRQR0M2NjlTdXJObHJrOGRCVjl2Zm42a2M4NHFmUzBFOUQ3aFpjWmFscHh3VElTV1ZhU0dONlhVaU8xZGVRbGwtX3oyWGNyX2xIRUFNUWREa2J5ZDNfWFRLVmxUMUl2SnhLdDFscG0zZ1VyMGRUNWp4TnhoTXA4OEc?oc=5",
+          "published": "2026-12-20T21:36:44+00:00",
+          "source": "NewsBreak: Local News & Alerts",
+          "related_articles": 1,
+          "sources": [
+            "NewsBreak: Local News & Alerts"
+          ]
+        },
+        {
+          "title": "Good Morning Britain - Series 13 - Episode 251 - ITVX",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmbjJNZUlGQnkwaWlyQXcxRlN2S3dtZERXY3dDbDdXRDdUOU00anZjRTdQclBlQXp3cFRFTXQ3bXJYNGVzWGZfWlp1bXcwaUQ2RUFoazZlWGdnOVZPa1Y3Vk1oRXFNZXpEd20zRWFqY09aQXc?oc=5",
+          "published": "2026-12-21T11:09:23+00:00",
+          "source": "ITVX",
+          "related_articles": 1,
+          "sources": [
+            "ITVX"
+          ]
+        },
+        {
+          "title": "Angus Taylor has a ‘resurrection’ in the polls - The Weekly Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGRWdkJUcFp3aENpVVdDQUhvZEJmZlk5Z2hsazljUDVqTXE4YWdWSVNuUVR3cHlQSjROUnZMY0VBTTNRY2wwdXFWV19Hd1Zmck5fNEllamMwc3JrenphS09yR2FaRFJKWGRCeHdtcTZ4TXgyWWtGeTZQb2tLZUNCWFFtOVhaYWQ5S3VZOFBSa1NfR2lUdWluZHBJVENORC1pdEdVXy1jS2MycU1TZkdCZUFVVWFhODFUdDRneGZtTzV3R1FJa0ZTMEpFTQ?oc=5",
+          "published": "2026-12-21T09:48:22+00:00",
+          "source": "The Weekly Times",
+          "related_articles": 1,
+          "sources": [
+            "The Weekly Times"
+          ]
+        },
+        {
+          "title": "‘Failure’: What Bondi probe doesn’t answer - News.com.au",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVTdkV3k1LUIxcFpmYjNsNmsySXY3cFRPaFRSZDRJRHRtbGprMFZUN2ZhajZtektGeGk3Vi1BX2ZEcXJkdWJKREZDYUdjbXlNeUhrR2w1ZWJ5d3IzclBjck1FRW5iLTQzYVFRbHFIallhdVB3RF9rVkRTS212YTE5Y2hwWWg0aHdNdnl6em1rVHpOVTB4RzJWRVo3UmVnZmZHTFh5SVFET2pIbjdiazJ4eVhLMmltYzNoRzhpOXU2SUt5ZkcxbWRLMXF0Um9Qb2NEMEMyRlFMMGVnMDg3c1JNNm9n0gHnAUFVX3lxTE5Vb1llR1ZnYU55d1VzUENsUFNJd3pId3Z3aXg4d05mUFl3d0x2UldkWWNZN3AzWlI3WWNhSTE1MUk5N1ItX2ExUmJnb1V1UlpaQzRJenY0aG9wdXZpcWo2WlZyd01aZjdoaF9WR0o4YTNySTAzTVFIMDV1UkZCM21Jc2F3d0I1UjMxMlZYTnJnUlFobEtjX2l5M1RJLU04VXY2Z18tdFB4Q0EyVUNXVGYwcFZWXzNMLXVGa2VZZW1HU2piRkJST3hxLXJadEM4cXJVM1JuNXhfMHJZN1E3QTV0S3hnY3luZw?oc=5",
+          "published": "2026-12-20T23:28:23+00:00",
+          "source": "News.com.au",
+          "related_articles": 1,
+          "sources": [
+            "News.com.au"
+          ]
+        },
+        {
+          "title": "‘Relentless propaganda’: ABC slammed over its reporting on Israel - www.news24.com.au",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX05Bb05PTi05NU4xWHRqUjItT2ZRcmNMaE9OYmMxTGFlb2d6Rkk2OU9zZ1lkNzlwSmxWalQ0dlc5OWx3ajUyZmdPVU1QVjBsaFF6VXVWaE5TMXhwOTcxV2NCcTdPSjVEelBPeWlTVEhmMmZPaEtEZmZwT0s0RURnWWI3bmJ0T3pqcTAwQ2w4ME81Zm1HOVBZdm02aWpra0x6dWg1ZFJybWd6VnBjUVBYQ3hhRDZMcEJ6Q2NfR3JlVlJZQlBYYkI1NjF1VjJscWQxSmNSdUVPZ3ZfUG10bUFWcURfYjZDSDBBNnRBQw?oc=5",
+          "published": "2026-12-21T10:44:39+00:00",
+          "source": "www.news24.com.au",
+          "related_articles": 1,
+          "sources": [
+            "www.news24.com.au"
+          ]
+        },
+        {
+          "title": "Jaish chief's brother wanted in 2016 J&K army camp attack named in NIA warrants - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWWlIYjk2NUVremhobEZ0M2ZhbWRmLXViZ2NuLXA5bGc2YUtxSHE5Z1lHcG1xTXhZVFpQQ1N1OFduRXhCQ1QwMV9oTE4xMWMyWmFpTDB1U1VaMjBGVHFkbVY3X2FyRFloZHdOYkp0WTkzZV92QUgydk5pZGlyNExsNmRiWUVJbGpUT2ZDU2hocS1hRC04WmY4MHdaNWVXaEpMYnFkaWlMOG4wc3pVX0pqSkVuekI4MjY3dmRnRlJjY2RGaTdlY1Q2Z19wMlV4dDN1RTZmTWQyY2zSAdgBQVVfeXFMTllpSGI5NjVFa3poaGxGdDNmYW1kZi11Ymdjbi1wOWxnNmFLcUhxOWdZR3BtcU14WVRaUENTdThXbkV4QkNUMDFfaExOMTFjMlphaUwwdVNVWjIwRlRxZG1WN19hckRZaGR3TmJKdFk5M2VfdkFIMnZOaWRpcjRMbDZkYllFSWxqVE9mQ1NoaHEtYUQtOFpmODB3WjVlV2hKTGJxZGlpTDhuMHN6VV9KakpFbnpCODI2N3ZkZ0ZSY2NkRmk3ZWNUNmdfcDJVeHQzdUU2Zk1kMmNs?oc=5",
+          "published": "2026-12-21T01:31:39+00:00",
+          "source": "India Today",
+          "related_articles": 1,
+          "sources": [
+            "India Today"
+          ]
+        },
+        {
+          "title": "| Kyabram Free Press - Kyabram Free Press",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXN5XzNZemFlWVVKZm1kemtLOTd5d2g2WXhKY1hfMGJLZEp1NmQ2WHlXd0E3T2JqQnhJWmdweVRsX2pIdnBUanpNbTRHbVZsaXdNdVNwb1ItQmlPNGN1MGZtdk5OLTR0MThVcmZnN05wOWd6MmU0VEtCUUQ2aFJxVmF0bkhGdUNDaDBWa2pDNkVsWHBuYndyRQ?oc=5",
+          "published": "2026-12-21T00:41:04+00:00",
+          "source": "Kyabram Free Press",
+          "related_articles": 1,
+          "sources": [
+            "Kyabram Free Press"
+          ]
+        },
+        {
+          "title": "Pakistan briefs diplomats on Reko Diq terror attack - Daily Times",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWNncHBPQmFoSEhERUNtS241YWZKb18tM01pUEtMTE5LcEZXU3lKUzc4RFRnZTJNQWZJdUMxWXpONGVCeTByb3l2ZkVaUTFHa2stZ1d0dUZiemRjaVJlZlJVRWFkNDVwaVg4cXZVWExVSDJWWHR1VTkxU0puYm5OVUY0QjhhQ0RNeHpzTWJWWQ?oc=5",
+          "published": "2026-12-21T09:33:39+00:00",
+          "source": "Daily Times",
+          "related_articles": 1,
+          "sources": [
+            "Daily Times"
+          ]
+        },
+        {
+          "title": "Ministry to brief foreign diplomats on Reko Diq terror attack and future strategy - 24 News HD",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajA0d2poRUR1dzlXcU95ZTZPaVBUWDFMS25wbVktTERPR2pSNG1zN0J0Tkswbnhxa2JNZ1BFWEk5MVdMUUxUY3ZlWjNMRG03WDZqMTItdklsREx0bEM1SGVrek8tRDAzRWJEN0l4eGJfeFJ0Nm1RSGdOeThHNGJWUGxudl9rUmpZNmtaN1pGSm5RZE9leG4yeEJ5d2MyQloxZVp1WTh2dGM3X2M?oc=5",
+          "published": "2026-12-21T09:10:00+00:00",
+          "source": "24 News HD",
+          "related_articles": 1,
+          "sources": [
+            "24 News HD"
+          ]
+        },
+        {
+          "title": "DG ISPR, foreign secretary give in-camera briefing to foreign diplomats on Reko Diq terror attack - 24 News HD",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcl9nbTlfbkNWT0xvWWs0enhlSDBiMjQxb2ZvUXozbVdzOGVnMjN1bXZVcllaYVM1WGFPWHAwVnRxMC1SYXhJdE9xYkZiN1hxMUpUSjBSdDhFaVZRYkRSVGc1eVFQRnFfemRVazI1OUFvclA0UW9wS05UbTBsb1FiTHJ5LWlla2FBOWlyVE16UnlBdTRhZlgzT1dkd2VtTXFOR2xNVko5RG44QUk?oc=5",
+          "published": "2026-12-21T09:10:00+00:00",
+          "source": "24 News HD",
+          "related_articles": 4,
+          "sources": [
+            "24 News HD"
+          ]
+        },
+        {
+          "title": "Father of youngest Bondi terror attack victim calls Albanese a ‘useful idiot’ and Penny Wong ‘evil’ - Rebel News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeDE3QzdwV01HbG5vVEc0YnNGM2w5S1pDMTNYVkJWV0pMaml1dHBKeG5RMmU2a0wydkdNTXltOFRpNGRPQVNOcUZFRHBJSVp1Q2VDaWExTWdWSkg3X1FLSjNNenBBYTkxOHlvSEx2U0N6WDhlMllLVWhzZVJHVlc3ZVhBcUV5VThqZzVoQU9aRUJ3WGx1RzNGWENPYmdEc0ptWWN1clBhQ2NMams2YVUyakQ5TUlpSlpsVHJYeEFKbXViek9tZlRzMVdMSDREVUVPX0E?oc=5",
+          "published": "2026-12-20T22:03:15+00:00",
+          "source": "Rebel News",
+          "related_articles": 1,
+          "sources": [
+            "Rebel News"
+          ]
+        }
+      ],
+      "count": 18,
+      "raw_article_count": 21,
       "count_is_sample": false
     },
     "nuclear": {
-      "status": "error",
-      "error": "HTTP Error 503: Service Unavailable",
-      "articles": [],
-      "count": 0,
-      "raw_article_count": 0,
+      "status": "ok",
+      "error": null,
+      "articles": [
+        {
+          "title": "Trump’s sale of F-35s to Turkey will add to risks for airline passengers - Washington Examiner",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ0NNT2VvQk50cy1oa0RVZHI5LVp5NHNKaHVWMTI5YndmWlIxTS1FR3BHUWxjZEdFYUkxZnJEc3J6SVZHSW1jdFY5RzdLMEV4VGk4b0QwejZTOWlNZVZhMHg4VkhXR1VqSEU3ZFB3OFRINU1IbjFQeFBVcEZicWNQYUFORTRYek9ET1pJVTdHdFdndVJvQldPU2RpUWlaMWpMQ2Y5amp0WG1fbGl1c3Izdl9hTEtCZw?oc=5",
+          "published": "2026-12-21T11:00:00+00:00",
+          "source": "Washington Examiner",
+          "related_articles": 1,
+          "sources": [
+            "Washington Examiner"
+          ]
+        },
+        {
+          "title": "Former CIA analyst warns of an AI-driven ‘9/11’ - MedyaPress",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZMnVYbHhqZlZERkJQTFNPeTAtMkItTUl1NjdjZkdNaTlTZmk0ams2NHNvMDdUdWI0ZElNWEhXUHM4SWQzeHpTaVFvN1FsZ0MyaVRXRTFMX2E2czEybmJzMG1rWElqLTJFYlh6U0RvVVFMTnhxWFpSaQ?oc=5",
+          "published": "2026-12-21T08:51:59+00:00",
+          "source": "MedyaPress",
+          "related_articles": 1,
+          "sources": [
+            "MedyaPress"
+          ]
+        },
+        {
+          "title": "Eisenkot Breaks with Netanyahu on Iran, Seeks Joint Strategy with Trump - Breitbart",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGp1MEd1aU5jelcybFdJNUx1bXo3N0hZQnkwWG1XQ29GXzFEQVFjblE5OVJ5RjJkT1VPdjFJWGo1YUpkeUNDeHIxWmRIb1NSbmh5bUVpVGlCcV8tOWM0V19uMlVGVHpxNFhEODJrdE5PTXl3OXVNakZQb0szZmxWcGlQUGJuUjNDUEVNR28zckVaWGEwVnA3WU54WkJSOTdDMXlheHlrSFVTOUZwa0tlTUxSd25fRTA3eFFwaVJ1U2xTeTNfeG5SeFRqejVQVDAwQnl6dXFncXlJOFdYRG5z?oc=5",
+          "published": "2026-12-21T00:42:05+00:00",
+          "source": "Breitbart",
+          "related_articles": 1,
+          "sources": [
+            "Breitbart"
+          ]
+        }
+      ],
+      "count": 3,
+      "raw_article_count": 3,
       "count_is_sample": false
     },
     "nato": {
-      "status": "error",
-      "error": "HTTP Error 503: Service Unavailable",
-      "articles": [],
-      "count": 0,
-      "raw_article_count": 0,
+      "status": "ok",
+      "error": null,
+      "articles": [
+        {
+          "title": "Rubio warns of growing threat of Ukraine war spilling over - AFP.com",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nZ1RaSzBPSFpaUzhSdlRkQWlVaEpzNDNJVjllYVBWUWViVEJZMVRjTEVXdzZXN0NBSDVmTF9SZEVJNExxWjBkclhhYw?oc=5",
+          "published": "2026-12-21T12:01:51+00:00",
+          "source": "AFP.com",
+          "related_articles": 1,
+          "sources": [
+            "AFP.com"
+          ]
+        },
+        {
+          "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTNxRGJGdW9UMHZma1d5ODZLeVRpTVNsLWpGak9ZQjI0RDkwS3RVREtzaXdfVTMtSFV0dFk4ZDRpY2E5WXBjdmVaUThTdThlN3gwRTN2V3NxbHYwOXpUT2p6Qzc5clFONm9ZeFBZM3duZFVSbUFkLXAya2tfTF94UkMxVi1OOFotNzVSZzkxcnhFUDJzTEI3U2RLV1dFVXVnZHhFN0J5VllYeG1IeHFMTENBSUJOa1NuRGpyc1pKMFVLWWptZmp1c2xpY3ZyeWFiLW5aeVF3?oc=5",
+          "published": "2026-12-21T07:27:43+00:00",
+          "source": "Reuters",
+          "related_articles": 1,
+          "sources": [
+            "Reuters"
+          ]
+        },
+        {
+          "title": "Kaliningrad, the exclave from which Russia puts pressure on NATO - EL PAÍS English",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM2V4RVhxYVpBU0I0SDlON0tGbTlRLTViODFKaE44bjk2dE1vQ2tiZ1dqbmZjZFRzR1BFVWxEWmpjVHk3MFdONm1sWVJDODAwZmdoTnNmQ2I2LVpWcXBvRTdTeHhUbjJBOVFXRzJEQVRpQ0cyT3lhVGEyaTZDZkg4TmRxSjhySk9VamV0bjdiQUpUOGxLbGQ4UG5QMS1ZTGt6TGhvdDF3bmJydEVEQjBqM0owSlFScWQyaUd1d9IB0AFBVV95cUxNWGxKY3BKLXl5ZzdnMmZkeHpCZzQwYUtnSV9MM3JnV2xiMzBxQVgzMlVGcmFTQk5KN0szbk84RldxUEhXQW05RWlNaDBhY1hROWRyUXM1dWc3U2xvZFQ5ZHotcHZsMGFiMEtucjlNWVpUSWt2UEV4Y1FNVHpiLVZHY1JueWM5RmV6Vm1obHhzbWQ1dGZ3YjdnQXlrQXliaXZwdjZ0QzEyaXZiM1IyRUNwbzhERG1vN2VqMEVGTEFJNmU3Z2liS0hyMl9wMGQ0dXBl?oc=5",
+          "published": "2026-12-21T14:49:41+00:00",
+          "source": "EL PAÍS English",
+          "related_articles": 1,
+          "sources": [
+            "EL PAÍS English"
+          ]
+        },
+        {
+          "title": "Finland, Sweden, Norway, and Denmark unite against Russian threat - dw.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFRvWnBxWDk3MTd2M3hIeXFTaW83TE91RmJKNWdaQzZPTjJNOXB1TkV1OUFDNWFKMnE0X1VzcDRGZ0NrQ3MwX2oxWmZwa0lZZXVJbHBnNm1GUWVRTHUxbDQ1T3F5U1ZHTGY4MDUwbklhOWZ0b2xtLXA3QThDdmtrNkx4cy1NQjhWUkROZzh6dVpOR053UC1kNlg3ZGpvVE5f?oc=5",
+          "published": "2026-12-21T02:49:39+00:00",
+          "source": "dw.com",
+          "related_articles": 1,
+          "sources": [
+            "dw.com"
+          ]
+        },
+        {
+          "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom - PBS",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVGRYZkFhbEJiLUk4Y2xkQnl5Q1E5ek1IcGJybFcwN3ZLdDlRc1B1emNxZS1DOGdPRWpTeDQtbWh4VmNJMDlmbnl4UnF6QlVxZ3NwdFJveEN3ZWZPeXl5YkJwbDFDcEVadHE0TDNZal90bVNUaVoxZU8td01TLVZ4TFBGWUs4VGFXVjFMa0Naa2ktdTBOLU9naHhxWkRDdU1MaS1JZ29vS0pTSWRJUDh2LTl4WllkUm82WUxIa1Frc0k0ZmN2XzJtWg?oc=5",
+          "published": "2026-12-20T19:44:19+00:00",
+          "source": "PBS",
+          "related_articles": 1,
+          "sources": [
+            "PBS"
+          ]
+        },
+        {
+          "title": "‘Expect the worst from Russia.’ Baltic residents tell NV whether they are ready for Russian invasion - The New Voice of Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYk9mN0lpSkduTEtJU0lqbktwYnJrTW1jLUxRR3pxa2RMem5QYzBlZkxqNlROcEd3Y2VMdFZrMnBlOE9nUnNPYUlNUzFwZnBTTjZ6S09qcElDdjhWM2p5Y3NzS0JBT3REQkJYVG9nYURFVkE1Tzg5VXFnTEMtQ1J2RVIzQklQQUVjb1lzdTBpcGY1ajZLQ0dOc25UdXA5RkkzV2xLVklEbzE0eUhDR2VtMEdJT0d6LW9XazBlaXNXaUN6NFdqQXJsVWh0RkZmZk3SAcsBQVVfeXFMTm95SHVQT2E0MEliQ3JLT0txNlduQ3VtZjRyMEMzNk5QaGFBS2dBYjNpTjVuYzlMcUl5NDRST00tN1RHaXQ5aVc2OVRrUzhpZXNmZDJXWmFMUGl6LTRhdm5icFlydXZZd0xROFdfVmxZaTUyS0gyRTJoX3dzMEhQYWszMUJJRnUxSHZCUnFTajlpMmF1RVFEMVJkMTZDaHRkSWJaMk5YWmVWOU1qUnR0Rm5hZERKZE5sQWpWVldyVERtb0NFNkhEYVlTQWM?oc=5",
+          "published": "2026-12-21T10:31:00+00:00",
+          "source": "The New Voice of Ukraine",
+          "related_articles": 1,
+          "sources": [
+            "The New Voice of Ukraine"
+          ]
+        },
+        {
+          "title": "Drone threats and difficult evacuations: how Ukraine and NATO are adapting military medicine to the conditions of modern warfare - Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWjd3alloREJuQmFNZnpSVU1wT1hHYlZMU3Ywa3I3S1JieDJkSlJMY2pSNERqQTczbEhrNEtCcV8tcmNwMGlPN1lnTUl2WU1Cd3JsM1JuaUR0aFRhb1N3Sm9Da2F1NWhrejU5VmhuQldlR2JGYm9yWmktMzVzZGE3R0RKTmNHRjk1Qk9GRVRvTmZnek5VclQxM3BRVW1acnlPRThqaE9UbjBrX2FVaktzdEFsT05ha2hZbFZhTDdHRVNQMm8wN2VDd3pQLWTSAcsBQVVfeXFMUDQ5UXRhUXdpZnB4WUIxeHZia3BqZDNuZ21pNHdFcGxHeWlDV0hrOFZMdFMwSkJTbXNPWWo1RGZzWGRheWFnNEFFcDltZUlfMWxMcnhobVRyTVRuNXJLb3JfdXItQjBSeXgyQ1N6RkJINWFSRk0zcS1LZXJfelhyYml2Q2swQi1GTWp3T0huRVZfMEFfcVRrNU5KZ29SOVJGTHdRTEo1dU9vOUlMblZLajRDdkRWNVB4RDlQb0g3R01oazNlelVwVGdCNG8?oc=5",
+          "published": "2026-12-21T14:54:23+00:00",
+          "source": "Українські Національні Новини (УНН)",
+          "related_articles": 1,
+          "sources": [
+            "Українські Національні Новини (УНН)"
+          ]
+        },
+        {
+          "title": "Russia’s GRU Accused of Planning Attack in NATO Frontline Country - Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS3kwczhvU08wbmRtMmNyRjczVXhWZ3VfMmo3ZXYzQ0dSdjFxclpZWWNqQmlyaldQbV9WRFR5WWVnZ2FLeG9jQUtqYl9qdXlzcDNZd2xtX1FMc25WZG9Ha2NaT3d5NFFGZVFLdFFKSVFQcG5IZHpBTklZUHgyWW9iWk5OdkpWeHg5SWtod2lLZ0xzOVAtRFF0TVpsWFJIRTA?oc=5",
+          "published": "2026-12-21T11:43:00+00:00",
+          "source": "Newsweek",
+          "related_articles": 1,
+          "sources": [
+            "Newsweek"
+          ]
+        },
+        {
+          "title": "Ukraine and NATO are developing new approaches to rescuing wounded on front line - Цензор.НЕТ",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZnpfRUUyTFJHb3lEaUhXUTEzaGprYWUyQ1dfM3ZmUEl4RHE2X3pCUlVkX1FlSnZQRmpVWGZBU1lES0lzZXUxWEo1LWtMUTVxbnhXZlE3SWRWRUwxLWVCaUhmRDQyY1g2YUVlSkRPSFpoVUQxTU9vby12TlBGLTFGVzI3UDNSZmFyd2U5VVdfT0Iyamwwc1FmWUQ1LXcwYVVoem12ekExYzZ5VE11Ynk5eHdVbEpsQQ?oc=5",
+          "published": "2026-12-21T14:26:00+00:00",
+          "source": "Цензор.НЕТ",
+          "related_articles": 1,
+          "sources": [
+            "Цензор.НЕТ"
+          ]
+        },
+        {
+          "title": "Analysts weigh whether Putin, Belousov and Lukashenka signal real war plans or hybrid intimidation - Belsat",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdThlSExsSExWbkNXQWZ1c2p6Y2NEdFg4angzOHZSZ2cwR2pDdG9QWl85bGdoSEJfMDVUVWJ0LUJpelJzRnV6b1VQWWJNTjZjbG1FcUY4OVhWalYxSEgyTjI0Z01QcmxQOWdteTBBTVNfY2swMHZ5MmRNbXdYRG5rbWNKdmpWS0lKZURXczBMeGliaC1DRVNsZ0NEZmhxMFdOYWdTRzBrZVpsNEhscWhYU3FoOUgzTlZka2VJdUZxV0NFYzI3Y3c?oc=5",
+          "published": "2026-12-21T13:30:00+00:00",
+          "source": "Belsat",
+          "related_articles": 1,
+          "sources": [
+            "Belsat"
+          ]
+        },
+        {
+          "title": "NATO urges businesses: Prepare for the possibility of war - Defence24.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTVXRmRNYlFCdWs3ZXh6RUszUDhIbXNObXZzRVRTdFprb2NxUWpEcHB6WWNhT3FScW9MMDIwaVRJM25TODlTOGxzT1VmdzBPVU83SnBzQl9YTUxyekJoS1pEaXYwbVNvSzJuSmFYczVVVHRVY3VNYXdaVzlsRmwwalc0S1BBYWY3WkJUd0xCbVkxZUZJ?oc=5",
+          "published": "2026-12-21T11:40:00+00:00",
+          "source": "Defence24.com",
+          "related_articles": 1,
+          "sources": [
+            "Defence24.com"
+          ]
+        },
+        {
+          "title": "An Undeclared Blockade of the Black Sea: Russian Attacks on Merchant Shipping and a Test of NATO’s Deterrence - Robert Lansing Institute",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWTdkNWVUN1VKYllDN3g3X3ZXOXlJWWdkMGF1TmpjYU1Hb0xNamRTVHBkeE93RUJsdGVqNVFyUTdtemxHV21MNHIyTXFBYkh1UnlrNnNhNE1NMkRFdlM1T1dyMHlWajRPamExeDhaR2dxbFpCdnFzczVSQXp6ZEpyY0FDUkdoWjJkSXpObmY1MFJaUWR5NzFGYWU5Z2NLSG5pb1VBai04UjJuNms3WktCV3RVNjhLZkR5ZnY1bFU2LU5OWEJyTlFJYlYxQXY1U3JXTkVzei1OTFVfMlFJVk9SYXBB?oc=5",
+          "published": "2026-12-21T14:13:00+00:00",
+          "source": "Robert Lansing Institute",
+          "related_articles": 1,
+          "sources": [
+            "Robert Lansing Institute"
+          ]
+        },
+        {
+          "title": "Russian hybrid threat pushes European defense firms to tighten security – Reuters - RBC-Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWFJeU80MGZsaTdBVy1TNTBjTnRtamZ2NmhNcDctelowV3FrNFVYUDhkaHVYY2NPOHBiT3hwNk8zNWQzX0FYdmdwRDZEY1dBczJiQkZtdWVNUnJZdTFPUm95anYxclBXWnp4TmFGLWhsUllYQ0JrZGVJa1VwaWhyMWVGczl6X1FXa0dsa1plV00wd0UtOVVTWQ?oc=5",
+          "published": "2026-12-21T13:38:42+00:00",
+          "source": "RBC-Ukraine",
+          "related_articles": 1,
+          "sources": [
+            "RBC-Ukraine"
+          ]
+        },
+        {
+          "title": "Inside Europe's new security race to counter Russia threat - The News International",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONHYtOE1hMXc5TTZrNkhFbjYwWExjWWtOSzhHWVRMejRFQWNaYzhEelhCVEFFd3Nna25kaWlEWWJ6RUpPQ2x5eXc0RUtFVUlrcVVVUUN3aHRjTzVfUGZFNE9UZHJzZ1FmVWJTV2NFMVdaVEk3MVpreXVtQWwtTlZsWFpxcEpaN3hoeHdTZ0w0WUZ1YXdqaE5qUGtSYkk2UjFR0gGcAUFVX3lxTE5yUkhxWXkwZlJzYUdIelAwN1NaNWlRS1RLeEllUE93WVZnMXgyMlZYY1FlcFRaUU84SnFnSDdIVlVSR0I2ZTBBMGtYbnJFRjZiZFRMcFNaZXNEc1ZIRmVSek5BNGN4R0lWY0RnZXZkY1JtaUg4NWZ2QkhNWGJJWnRkSVRKTUtqYnBsUmRuZG1ETUYxaDhuWUN1YmVWOQ?oc=5",
+          "published": "2026-12-21T07:40:00+00:00",
+          "source": "The News International",
+          "related_articles": 1,
+          "sources": [
+            "The News International"
+          ]
+        },
+        {
+          "title": "Kongsberg's Next Decade: Hypersonic Threats, Drone Swarms and the NASAMS III Question - Envanter Medya",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NbVpzd3U3OHhaVmg3cFJTdDBmNzR5MGI0OFFFbDhka0J6ZmZOVGMyNkxpSTROTHNvN19MS1oxOVFIeFpxYkcxV01jaDJZR1hpaDM1aU1vMXlSUVJXLVo4T2pNa1dybDdlX29JLUNCSFRCbllweHJfeHpB?oc=5",
+          "published": "2026-12-21T12:07:00+00:00",
+          "source": "Envanter Medya",
+          "related_articles": 1,
+          "sources": [
+            "Envanter Medya"
+          ]
+        },
+        {
+          "title": "\"Putin has been unable to capture Donbas for 13 years\": Sikorski assesses the threat of a Russian attack on NATO and proposes a role for Ukraine - Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPb0ozVUswdWF1NWg5NlhHVU9VNmFoZUFNVE8xQXJpMmR4T0tUVjZxblhGbUl5SHE0S1pVaFZlb2JyaGZNUTBmNWFWbzJKUlBmZmdjWFBYWWZkVmxNeUFPa2g3cVY2dFFTVHM2SXR3cVd3czJxVFlndWVEX1hrY2lVcG1RZVBxdVFIdWpuMDdRVnZVTkxNclRVQ3JHNVRSQUI4ZWE4NUFEZFVYOWNsX1dWOU10TV9RTlRkbXRrYVVGN0xoVThnV2U1dk8wNWs4djB6Y2d3MEZHYmgyRHBlN0pYT0VjVUo3azBkREUtVXVFTzlDM09VclJJ0gH2AUFVX3lxTE91MXpTMThHVncyRllvLTVhMWQwT1JXWmNpajlZdnhuNEpnR0FobUdralhUT21UUjhoWlN1ODVCbkc4eEJFNVpPaHlhbEJJNEpER1pKZ0FCaTZKSkVscFNicG8zZWxIVzZnVkxrNnFhZVFXVmU5OE9EZWpJQjBrZFQ3N2xPMFRzU2QwYVd4clRoTUFfbkFxMk1LTHJza09qYkhtNmZQTUlDUm5zalRjX1lTWWhwZFRhZDFuMjdVbDh0YWRycmU3VVpOX3dnXzhDWmlfTE1pVGxkQjQxVG5aMDE3V2dBZzJ4UU9mbEQ3MzBWSlRPUkJYUQ?oc=5",
+          "published": "2026-12-21T05:59:59+00:00",
+          "source": "Українські Національні Новини (УНН)",
+          "related_articles": 1,
+          "sources": [
+            "Українські Національні Новини (УНН)"
+          ]
+        },
+        {
+          "title": "Russia could rebuild its military arsenal quickly after Ukraine war, Estonia warns - RBC-Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdEp0Zk5FQTFULWkyNmtRQ0VkZi1kWFhPQ1Yzb2wxUGpfOWpDeThGbVZfNzI5cVBLRlU1cS1BU0VxSkViMWlGQXpLSU5zanRGd1MwVnpmUzdkM2x2NVA2bHFkYmJqRWVScjZ6cjhNSU9aaG5pVUhMOHBWajQ0aDhueXFxdWdHNFN1RUpQeEZfT2JaSk0?oc=5",
+          "published": "2026-12-21T10:27:41+00:00",
+          "source": "RBC-Ukraine",
+          "related_articles": 1,
+          "sources": [
+            "RBC-Ukraine"
+          ]
+        },
+        {
+          "title": "Putin May Repeat the Ukrainian Scenario in Europe: Fedorenko Names NATO's Most Vulnerable Country - 24 Канал",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZWJveEFLYlBsWEs1bmhLRXdBS2I1d2M4aEdleDNERU9zeXhzWEFNZWltdVh1dFBsZXZrZndSSm9lWVRpaHRIOERCdjdUTlgxVXY0aXhEU3JoY05WUGp1V05qOEVUNWdIeWxMVzhoRktJM0s0MzFkaTlHN1hvQnZOTjB2d1VwbEJ6cnNhZFN0dFRSNURsTWxwUVZyVdIBoAFBVV95cUxQdElYSEtIMXdYNU05VDBxQjlIdnNSejdFMVRiMTJFd2Nma0toVUprandKRFgwQ1pCQnNQX0tsdEpRc2dweTZrN1dYR3BfQ3RuWVB5d0g5ZDlVNWEzT2xaWmYwcGpYbU9vZlkxNHA0UzBjTXFiUVdiR29Mb3l5X2xFelhjbkd3eUxpeG5kaVdqYjdtY0RkYzhXV2YwTmphSlQx?oc=5",
+          "published": "2026-12-20T17:01:00+00:00",
+          "source": "24 Канал",
+          "related_articles": 1,
+          "sources": [
+            "24 Канал"
+          ]
+        },
+        {
+          "title": "Burner phones, secret locations: How European defence firms are shielding themselves from Russia - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNNGVLWWgtd2xEQmdxd0oyU1VPVjhCbGgtUzRjQmJ6WEJRQVM1UlBlUmNuSTJBVWRmOUlqMmh3UndKd09qcGp5elJLNFA0SmJEUVBFZVpWR01SdWdzQWlUVFVrUEZ0RHJFVjZUVmhRTXFIUzY2dURpYXhpYmRaenB6WVlha1o4eUFWcjFYRHlBRTBOMDY4RmMxa0FjbFpXcVNDdWk5SGgyS284MFJvZTNwNklhU1N4a01YcEZVNkRXLXNHVTVmQ1Nkd2doV0cxTUNseHhzMDBoT01fWk1jZGpfQ0trN3NnM3k0SXgzOXdScTRvMFR4eG1IN1hMZnJnVE5qMzBUUFZSaWlHZ9IBjwJBVV95cUxOSl8tYmdwZGhRcS1wWU01X0hCQmlQS3pRRXlOZ1JMaDYxSzdhNVFrdVNSNTkzVW1ySk83dmF5bHM0bnRPaldvWmNLTGdxWnZUUnJPTmhRNzBiQzRndF92dW5sUEdsZXFSX3lHdTh6a0NwYW8wRElwX254RU9LU2RyVzZFWVNzMHZSdDJkNDlRZnA5Z0daYVNMTVp5bk5uZjBvUExnbjVFT3RMa3lEUXZ0ZE5GR2VzdjJ4RFJrYmZfRG5LV01NazBmZXViallaOE5tbkZ3UWh4SEVRZGZXcXY1c25SaVhMbmlsS0pJZFpOVHhDN28ybEMySHRST0g5YVprNFNfdmt1RVRYTDEtUkFZ?oc=5",
+          "published": "2026-12-21T10:42:00+00:00",
+          "source": "The Times of India",
+          "related_articles": 1,
+          "sources": [
+            "The Times of India"
+          ]
+        },
+        {
+          "title": "Poland works to secure NATO's border with Russian exclave - The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR0hlTlR0QzhpVERPa3hkeDU0N25BN2F5OVBCMWxvZnlnb1VLSkgzRlFtOE90a0wzZTNtRlRGQS1oS1dpOEZHdUZLZ2hvOGFwUW05Qy1iX3JNNS1sRDd6OEI3ZmNmOTRnUXJJdHhScmIyMmtieDNZZDFNNFo1RGVneXNWOXJWSkRSN19VcGplbTV0cWNzLXRkekJTYWh2cEE?oc=5",
+          "published": "2026-12-21T12:17:00+00:00",
+          "source": "The Straits Times",
+          "related_articles": 2,
+          "sources": [
+            "The Straits Times",
+            "Internazionale"
+          ]
+        },
+        {
+          "title": "EU pours €61.2 million into defence amid Russia-Ukraine conflict - The News International",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0duV3JQdlVPRUd0MG1tZ0pxemkyNG83WE5CUEt6YTZCcFItbXBDZE5jNDNQd2lYdlZsLWU5cnhQd0paVWRyUnpHbmY3TXF3czhCOFA0R3FKZzF4bW5LOGFCLTQ4UTJFcUN4NEVrOTBVbFdqdk1EVHQwTUxkRUF4cGtLUlJrVDUycUdjbTR6SDI4eHFBTHZMYjF3Qk02LUZtT3ZoSE1Ta9IBowFBVV95cUxOYlhpQjJsei10ejJWd3dyNVVxMGNlSDhQbXAwRUFSTDlhNm1EOTVaMHpaRFBUVTVJeUkwdURLWDJtVUFXZ3RVRVdvME9GeklNUENuQUJPSEx1S0VvSWdCQmVhcklPNmJCeHpKRlZqWGQzQWNTX3hib3Z1N2FaaHpLcTNhX3FrNWg3VGRYdmJpWFRIWTBtczZUUUVVa1lxQTVXSDRj?oc=5",
+          "published": "2026-12-21T09:44:00+00:00",
+          "source": "The News International",
+          "related_articles": 1,
+          "sources": [
+            "The News International"
+          ]
+        },
+        {
+          "title": "NATO is urging large corporations to prepare for a war scenario. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkpONi1LczBqQUVpOHRyOXFLQ3ZucjF3WjBtdEJWNlZoVTBnelVEcE1tYU1oMVhJLVFISFhjc0NuNVBqbDVIZjQ0Q3lCdXdXVW55U2t2dkhORXFMRXphbGd2aE9mZ29LVlFYRG5lc0E3Z29DMFBLMzFLU2NWRVBHUUdPbTVHX0ljR0ZsV2g3TXhLSkFOU21nYlZjc2Y?oc=5",
+          "published": "2026-12-21T00:10:16+00:00",
+          "source": "Vietnam.vn",
+          "related_articles": 1,
+          "sources": [
+            "Vietnam.vn"
+          ]
+        },
+        {
+          "title": "The \"electoral truce\" trap and Zaluzhny's resignation: why the power transition scenario plays into the Kremlin's hands - 24 Канал",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdEdTalRia2Qwcmk3VktFa3VRekxRcXVhT3otRFlBUG5fZ29pWTBVbzY1aE5jSjEzUjIwM2llWlU1TzJjRDVCbkNwRFZlVTFtNDluZG5lTEtWNklTYmMySVpuM0JQcjJTUTJWQUhVbHkzdFYxTDl0YmE2N3pHZUFxOVJUNjRhYzFBNkc4M1BtVXZab2s?oc=5",
+          "published": "2026-12-20T18:00:00+00:00",
+          "source": "24 Канал",
+          "related_articles": 1,
+          "sources": [
+            "24 Канал"
+          ]
+        },
+        {
+          "title": "Forget the US – this is where Britain’s strategic future lies - The New World | Substack",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hOXpLZ0NjaGVDazY2SVNrb2ctWXhGMEQxRkZRd2pJRDNyRkRzWk5Cd0xOemhsY3Z3a0duTldaN0RsMmFNc0xZcjRDbjh6enVsVWpZcGV6XzhSNDU0RDdtNjR0NTR6SkFGb3RwQzdlbkY5OUdBc2pzdXAyYw?oc=5",
+          "published": "2026-12-21T10:18:01+00:00",
+          "source": "The New World | Substack",
+          "related_articles": 1,
+          "sources": [
+            "The New World | Substack"
+          ]
+        },
+        {
+          "title": "Bodyguards, Burner Phones And Secret Locations: Europe’s Defence Firms Brace For Sabotage Against Russian Thre - Times Now",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlDYzU5eVpSVzkydkp3TktoQTRHQmZSZENOZ0pDQTZHandfREZGVHpjaXVuZjQ5RlVFQTNKQURNQVNaSUpvb1hhVnBIbW5PSFRDaGN1XzFuZ1NFQWJZdDV3ZmhaVGlCZ1pWNWllYnNpUzFOUFhXVEJiX0g1QUlXaGJ0dVpPakZKQ2R0TnpPako4NEJ4dDh4TDFPdzNUOGRraWNEUmE0V3p1eU5qSm9vUHRlcm43Y2VudHdzS3hPZFB4WG9yQTJsdjNNSkJoczV6RTN3UjJCREZDd1VHUXB6elBQX1lucTQ3WU81eUNaWFM5M1Z00gH6AUFVX3lxTE9KeVlQWDhZN3ljejZSZ2l2bjZWVHU0QlNGdEk0SXM0UHhLOGotekVaVGJQX0RKN1hfUGItV25Yc0hZMktzMzJtWGJyYnZmUGR0ZUV3TzFUeGpfYWVGak9JbVlDN2kwQUp3V2ZaQ2w5V1lIOFRLSTk0VmlwWHhyMU9Ea3NkN0ZwQm5QSElINjh5Z1dfdC1MSnotR1RseW90THViNTNEOGVzRWl1MGVVdHRILWJsT01MV0dkYXAwTV9FWkFBZnBCbjdDRnZKckowVkhyTUNWckdyWmktSVpXdlhOcUJwdlIxUDNKV216SHYteGdKUE40cUZ0Y2c?oc=5",
+          "published": "2026-12-21T16:03:16+00:00",
+          "source": "Times Now",
+          "related_articles": 1,
+          "sources": [
+            "Times Now"
+          ]
+        },
+        {
+          "title": "Stepping Back From The Nuclear Brink: The Case For Non-Offensive Defence In NATO - Analysis - Eurasia Review",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnZWVEREamZMaVhKcDhFZXRBNlhaeGhzZUNRN0hUT1JjOG5WYmlyem43WUtKaFhHVHJaQWpUT1NzRVlLTkh5TkcyV1ZtbC1uSlM1UmgyNE5vWkhLMU5vVW52eFFrRy1wejh2UmIyNDI2Qnlyc3RtRFJJQXYzWThQQ0k5eTZqZnIwRkJMeFRkYjhQYWY3aTNldzVnUnc4S0ZaMi1CcEhYWWgxQmNWSHBNc0JNVVZldFk3S243MjRuamM1elZMRHRN?oc=5",
+          "published": "2026-12-21T01:59:20+00:00",
+          "source": "Eurasia Review",
+          "related_articles": 1,
+          "sources": [
+            "Eurasia Review"
+          ]
+        },
+        {
+          "title": "Defense firms ramp up security due to Russian threat - KOHA JONË",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmlpa1F6TEpRdXRCUGFBcHBLQjZLMERLai1nQVlXdnBfUk9VLWo4dW9RdHVFVkV5bUdQR1VCcnU1dlktTmhiaE1nZVZKVEd5cHdJU2xzVm9uNDlqcWtGQmViUzNqMzVvMzdPdkx3TUR5dkl1NUVmMWxDTENBT2pEV2pkbURyQjlvMUU0?oc=5",
+          "published": "2026-12-21T08:31:19+00:00",
+          "source": "KOHA JONË",
+          "related_articles": 1,
+          "sources": [
+            "KOHA JONË"
+          ]
+        }
+      ],
+      "count": 27,
+      "raw_article_count": 28,
       "count_is_sample": false
     },
     "cyber": {
-      "status": "error",
-      "error": "HTTP Error 503: Service Unavailable",
-      "articles": [],
-      "count": 0,
-      "raw_article_count": 0,
-      "count_is_sample": false
+      "status": "ok",
+      "error": null,
+      "articles": [
+        {
+          "title": "Portugal's Caixa Geral de Depositos targeted by cyberattack - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVS1peG9JWUdWZXZVNnNLVXVlQVhBNjRNQW1aaHd4WVBJTmd3NnZfblNSNkVuWVlRMVZybzRIdWxhSHUyR2dlb1VBMXJsRUQ2MTkxVlVLWnpnUWphM1pkSTRwRDBNTmV4SVBycGRWV0NBcnVBZW5lM0ZZUzV5alIwNnB3RjlBd0cwLTdGcGtFN0VHSTI0QkpHdXktbS1ScXhTakE?oc=5",
+          "published": "2026-12-21T13:35:19+00:00",
+          "source": "Reuters",
+          "related_articles": 4,
+          "sources": [
+            "Reuters",
+            "SRN News",
+            "www.marketscreener.com",
+            "CNA"
+          ]
+        },
+        {
+          "title": "Cyberattack targets Libya’s government websites, disrupts services - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0VWQkM0azlmaENRWncwRFcyc0E1WktqM05fY2V2MW5uNFVRcm5vNkpRcnVod1I5ZzB4dzJUUkZEN0p3d1pQcWtMTTJEa0VpRWZYcmNWWHJ1RUJOQk5GUy1ZMFU0UnE4cTlhOXBlUHdXeUVxSEE2bXYzbi04STBjUVUzR3RKR2NJb21Hd2hsRjFVY1ZaeHNqNEY1TWd1ZU9PTm1IQU1kREVLUdIBrwFBVV95cUxOcU9nQjdQRVVoSmNoUUs5a0ZQTkNWVFFvd3NOQkZ4aVFuaUdOZ3hfdmV2YjNacHRobkhWWjhBSnlJUkV2SHVtWnZMT2N0Y0lFREFKN1ljRmdQNG5JV2xNdTZ3ck9nTWZCWHh2QjBfR0hhWVEwRzR0MFhVVTlJMmRVd0d5ME1rTmZ6Y3p1WUNOVlRuS0VQblIxQVQta3NZZE5MWi03RGtOUTVZVGp6V0ZF?oc=5",
+          "published": "2026-12-21T00:41:20+00:00",
+          "source": "Al Jazeera",
+          "related_articles": 1,
+          "sources": [
+            "Al Jazeera"
+          ]
+        },
+        {
+          "title": "Eurostar suffers cyberattack affecting customer data - POLITICO.eu",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUzhpdGZ0SThoTHFTSkREYjl2RGtUVzNDc2hBLVdSMnJ4cUctdmdKako2bU55WEJfN1U4VXQ5ZEZvSlhndUJ2dEVGY0Eybkhjam5sT0dodGltbzRzS0hwdWZYWE1PYXVEZGFfRnRYcWhZLWt5YnluY2hOVWJjSk1zYUdJWHJHZDN2QU5vMzZn?oc=5",
+          "published": "2026-12-21T11:22:00+00:00",
+          "source": "POLITICO.eu",
+          "related_articles": 1,
+          "sources": [
+            "POLITICO.eu"
+          ]
+        },
+        {
+          "title": "'Cyberattack' disrupts phone lines and electronic systems at Baptist Health - wvtm",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXVFX203UXFkR3gxeHhwMlY0RWZtZDZUTjhCZmk5WnI5MktEWGlnZlhIVUc3ZG90NS1DR3R1QlQ2S1Y5WUtCbEZkUjQzQWZKU3MtSW5KUnlELUpaeS02czZwVFFZREtwNE9vNk1XaFgtenJUUkN1TmRXWXFOaDZzYWdUeUpJUndiS0xSak56VmItUTBt?oc=5",
+          "published": "2026-12-21T14:53:00+00:00",
+          "source": "wvtm",
+          "related_articles": 1,
+          "sources": [
+            "wvtm"
+          ]
+        },
+        {
+          "title": "Cyberattack fears multiply over AI-assisted hacks - Semafor",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0VBQVB2blRINU8wa2RBQy0tMDh2bUtkRVp1QWp3MnZJOUliYWtXWnIzb19HWFllOEN0dEhyMzEwN1R1ZDVmUTFENTd4MVlya2QzSW85dDRXZ3lnQjNUZUNtNjlvVkExa2N5bXBVMFdmVDZvQ2JOaHVSc0FWMnVxVUdDam9iaDVNYTVxWnpseTcxV0MyaDlV?oc=5",
+          "published": "2026-12-21T11:32:00+00:00",
+          "source": "Semafor",
+          "related_articles": 1,
+          "sources": [
+            "Semafor"
+          ]
+        },
+        {
+          "title": "Arizona on track to process payroll after cyberattack outage, officials say - AZ Family",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkdocm1ZbGtGczVlUGFlcVR3R3M5eXpsUFpOd05DUklLY1Z0T3FHaGNWM3pOTFVMNHUwb3d6VHJJaXNKaW00MDdKaUtRWUZMV05UNWdzNS01OXdnTEJTRk5WeWkwNTdaMlBQek82UC1VcWtpYzl6TTJCTGxwekdSZklacndxY0F6YUU2WEVvRUlYY3V2THJQV1hjQ25tMHdGdVFCRkVxNVY?oc=5",
+          "published": "2026-12-21T16:15:00+00:00",
+          "source": "AZ Family",
+          "related_articles": 1,
+          "sources": [
+            "AZ Family"
+          ]
+        },
+        {
+          "title": "Suspecting AI in a cyberattack is easier than proving it - TechTarget",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU3QyclZzbnBLTmMwSVFEMWczQ2dVZ3pYWFM0THA0aGhhS3Jxa2JXaUI2QlZ3a1pWNUg5ZGpZVElyaldGaUZuQm93eWNjLWhsa2NxeC10YWZtaEsyNWJ1VDBsbm0xcF91TWVrZ2JHck9CdlFiTG9pb0lxcUFsazl0czNqZENWXzl0RUNTY1YwbnV6RmxwNUpTd183clY?oc=5",
+          "published": "2026-12-21T13:55:53+00:00",
+          "source": "TechTarget",
+          "related_articles": 1,
+          "sources": [
+            "TechTarget"
+          ]
+        },
+        {
+          "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people - The Record from Recorded Future News",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xM0dTMHBjc1Z6OTRCYmE5RDRHZmpmZWlCU0I0ZEZRVjctNVpsS0FlT2x2ekFoWWFhWkdYSlc5b0ZHd2o2clN0TUUwbXprU2dER29kYUJRSVlBbU4yelQ4?oc=5",
+          "published": "2026-12-21T16:11:03+00:00",
+          "source": "The Record from Recorded Future News",
+          "related_articles": 1,
+          "sources": [
+            "The Record from Recorded Future News"
+          ]
+        },
+        {
+          "title": "Poloncarz: Erie County subjected to cyberattack over weekend, significant damage avoided - Buffalo Toronto Public Media",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbWFpaDk1ampBY3dFbHVieXIzaFpuX1Uwbi1pRHpDU0tFR2R4NlpDaHRmSXNNMV9XcmZPcVpiWFR1SUFPdFZkSjlXbmNOMzUyOXAzRlJwZVM5T2JzWDNacUtZenN4Q0lyMDlZd2gtR09MajBVYUpKLS1vRVkwS0FWTkV2bDlCY0pCMzIxVUhHT2NZZUNMTkpPNzV3VmFnU2RVTlVDazlQMlNzM3hYSjdTYXRvQ1l6NnBZV1N5VnFhOXRJQQ?oc=5",
+          "published": "2026-12-21T15:01:00+00:00",
+          "source": "Buffalo Toronto Public Media",
+          "related_articles": 1,
+          "sources": [
+            "Buffalo Toronto Public Media"
+          ]
+        },
+        {
+          "title": "Canada Deposit CEO Apologizes for Confusing Post on Bank Cyberattacks - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWUo1OTFuU0VoTU1vLVNZZzM0Y3ZqbzBHSEdCOUxJbExVQ05PemVwM3RvZDJnQlhoNnJBWHZDUDhTRW04WGdwaEsyTDdabDZSbWF6TVhUZTQ5RExWbDQ3cUFTS2lLLUZjcnhlT2xkV3dpQWUtVTh3TzVHOXlYNGJKb3NrUjh2YkVhbWJVMy1DQzVPU3c5TklqaXdFdnlnSWJ6RHBjeU9wb3hRRzV5R1o2UE5STGdoelFmLU9RSDNWSnZuNUlqTWNSNTh3?oc=5",
+          "published": "2026-12-21T15:03:18+00:00",
+          "source": "Bloomberg.com",
+          "related_articles": 1,
+          "sources": [
+            "Bloomberg.com"
+          ]
+        },
+        {
+          "title": "Carnegie Mellon University dealing with suspected AI-powered cyberattack, email shows - WPXI",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVHE3ZXFJSE84WXN5VzFyWnNZU0pCcllYN0E2V3VXWldJX2JMQkJZbHNJempSUzRHVEZGTlo2RTJpQ1dLVldsWEdyOUY3TDBhZWszODJfVHNuU01BV0t5RlgwTzlCcWxWTFFWN25MekdETGw4U3pxaXd2RGJxMEhyWjI5TjJXNzFJOExnVk9WSllELVZ3SmxrNnZ1eFdfR2NGdVJoU01vUzNsdlo2WUZwVUZ0TXk5ZTMyOG5pT2duZWdqNmo2SnFCR2pzX0YxRWVjMkFZXzRVSTRJWFZl0gHwAUFVX3lxTE02NVh4SDBjOGp0eG1acVNxWkZSUkx2STdZTWU3MXc5Z2VuY0FJck4wdDBONGlWdEY3bWd5SkFHV0IzM3lIcHFiWDBwUVU5c2lSbEtLRHRjOXMwaXdrdV9fdGctMHZ2WDNITWc5Q080TDhEYnRWd0dQVEVfeFlqdzIxX3ZXYUcyLXBQQVZwQ25ZUWQ5dG9vQUVBTE1zMmhKa3RyMTNCbjJXQWIyQVN0RGhEV3psMlp0N09rX29BemtvTFRvQlZMUlZvSWlMY0NWdjBmanJ1XzEtbXVzeWg4M0tib0lNelAzQ3p6YWdjYzVRRA?oc=5",
+          "published": "2026-12-21T02:40:00+00:00",
+          "source": "WPXI",
+          "related_articles": 3,
+          "sources": [
+            "WPXI",
+            "Hoodline"
+          ]
+        },
+        {
+          "title": "Czech cybersecurity agency warns of growing AI-driven cyberattack threats - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOFNXTzMzN256R3M1dzdVVnhwRXVVQlUtRWRDV2tuTVpja2tYeDlWSGlkcF9UeXBUanBMTzF0b1JnWnU0MFU2X1pvRXVScjBnUXlmejAxYUswNnYtd0h2aGk0a0hQaHJtSk1qcEdsNEwtM3FNYUNZdnVER3ozOW8tUzBDMHBiSVBBdURpTFF1YkI0NDBOZlE3bV9RcFlNZmF2Q3NVNU1jUjFpSHFZdEE?oc=5",
+          "published": "2026-12-21T13:48:05+00:00",
+          "source": "Anadolu Ajansı",
+          "related_articles": 1,
+          "sources": [
+            "Anadolu Ajansı"
+          ]
+        },
+        {
+          "title": "Kansas cyberattack leaves some people waiting even longer for unemployment payments - Kansas Public Radio",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQWJhcHNpVG10TEFQQkNRUE9Rb1NCVlJ6ZzZreVFRZzdqbUxSbmJyLW1idnhIakNZQm5Ham1WVjVieE9hNUM3YXc3TU1HUmRXV2phTjlfa3lFbk9ZcldKN1kwOGtUVlRWTkdCR2wzc1VUbTZqaWhBc3VQcDFaYkVLY1NsNGdzU0YzV1NkWVIteVRsNF82eDh2Unc2ODFkcEtDbzRXcXpiazMwWnVoZ3NSUFRpZGVYRzNKeV9MeU9KQ0plNDBjMmctNUp5Yy1fMlNkcHpXXzByNA?oc=5",
+          "published": "2026-12-21T10:04:46+00:00",
+          "source": "Kansas Public Radio",
+          "related_articles": 1,
+          "sources": [
+            "Kansas Public Radio"
+          ]
+        },
+        {
+          "title": "Royal College of Surgeons scrubs IT systems after cyberattack - The Register",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0ZiSkUzckVfM20xYUxfdVJZNHZuSWZpZmJlV1dwaEZjLVdEektCTjhRM2N4eXJta2ROMTZURURQM1JjaE4yODg4eDIzd2ZiZGFiRnpmQzdsM0hvOFBJR0ZuR2E2Wm13RkpzTTdac3FQaU05WXhVNWZYems0blRrX1VHODMzQmNRb1VUaU5sdkNxN2JmLUdlQWxyMmhDUkZkcklQY01NNHNHZlZJSS1jZ0RfazdCemJlOGZ3Ng?oc=5",
+          "published": "2026-12-21T14:28:00+00:00",
+          "source": "The Register",
+          "related_articles": 1,
+          "sources": [
+            "The Register"
+          ]
+        },
+        {
+          "title": "New Cyberattack Detector Keeps False Alarms Low in Tests | Newswise - Newswise",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHRFY1lUbU1jMDdjZWN6aDhlWWpqYkhIb2EzWkdCaVd2Ylg3M0ZuU0NwVEo0NmoyREhIczFXZWVESno3MU5LdURUX3E0YUJ4bGJoa1J2MFJFTVowVm9MOV9GQ1J3azNRMFBybmdKNDZFNjZWM0ZBODFEYnE3cGhCeWZaVkVPQnZDZkdHYWVQQnZwTXpX0gGUAUFVX3lxTE0wdEVjWVRtTWMwN2NlY3poOGVZampiSEhvYTNaR0JpV3ZiWDczRm5TQ3BUSjQ2ajJESEhzMVdlZURKejcxTkt1RFRfcTRhQnhsYmhrUnYwUkVNWjBWb0w5X0ZDUndrM1EwUHJuZ0o0NkU2NlYzRkE4MURicTdwaEJ5ZlpWRU9CdkNmR0dhZVBCdnBNelc?oc=5",
+          "published": "2026-12-21T05:45:00+00:00",
+          "source": "Newswise",
+          "related_articles": 1,
+          "sources": [
+            "Newswise"
+          ]
+        },
+        {
+          "title": "Carnegie Mellon University in Pennsylvania restores critical remote access after cyberattack - DysruptionHub",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkbDdyQUFKQTBFRGVmN0o1T3pRbnMxdWhXcnh5S0gxdzBuSUVMU0JFRUI0aGJVcm9VeXl4bzBMLUd4cjFqOTIwd1VQT29oVjFxMUF4LXRCSjV6bmxidDRhRDRvWkVDeEdjY2pYME9TdDBCMFk?oc=5",
+          "published": "2026-12-21T13:00:00+00:00",
+          "source": "DysruptionHub",
+          "related_articles": 1,
+          "sources": [
+            "DysruptionHub"
+          ]
+        },
+        {
+          "title": "No financial losses or personal data leaks after cyberattack: Cathay United Bank - Taipei Times",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YMHRYWUE2cG93allRY3RXR1ZmeFRHdFhoZWR0SmxvdDVxX2J1YXkwMzhmbHo2M1dmNFAzMkdKdl9BU0QwZXZSQnNPYkExQ2lJbjZqSGRwRWVxWlVYQmdsUzdKSkxNT1M0cXNCQ2xpdWwwRHRyd3c?oc=5",
+          "published": "2026-12-21T16:00:00+00:00",
+          "source": "Taipei Times",
+          "related_articles": 2,
+          "sources": [
+            "Taipei Times",
+            "Focus Taiwan"
+          ]
+        },
+        {
+          "title": "Dutch passengers may be among those affected by Eurostar cyberattack - NL Times",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcnF2MzJpelpLY1ctWGJzNkxpbE5XSzk0MXZSV3RfVmtua2tKbUxZbENidlhzMGNhVmtnX3Y2bDI3c3BELVNpa0xiVzNHRHZkOUhneVdIX2ZzM01iQzM1SFhjMThPc0VKNnFjTkZYTTRtMDEwYzVybWFkVlo4SmY0WUJPWWJEV3R6bU5GNFFkOWdOZw?oc=5",
+          "published": "2026-12-21T06:37:32+00:00",
+          "source": "NL Times",
+          "related_articles": 1,
+          "sources": [
+            "NL Times"
+          ]
+        },
+        {
+          "title": "Belgian tax authority hit by cyberattack affecting 600,000 people - Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1dKcUZBd3VZU3RVdDNNT3pPRUNDYm92ZElPdmJNUk5MZWZQQXRMN2d0RHFBeGx0aEhtMVdDLVRXZ3M0azZNaWJxX3NublNteldLVkk2ZzZnZFNFMWZXdHYxUEppUkxFaUhBVkNqOTltdk1OTTRlQVh6dy1NQ1FlMjA1S2UtZXliQVM1aGRCQnI1N1M5UVRuS2w0V2J6V1g2UHc?oc=5",
+          "published": "2026-12-21T08:25:17+00:00",
+          "source": "Euronews.com",
+          "related_articles": 1,
+          "sources": [
+            "Euronews.com"
+          ]
+        },
+        {
+          "title": "Rail operator Eurostar discloses data breach involving third-party software provider - The Record from Recorded Future News",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nTEZSQWlZOVBfTnd6WmI2REJVcjVmNHpfS0hxcjlVVUJIU3lOekFSMzh2QWdsQWRCdHhOb3BabkJOS2ZTMlU0X0haOTNMMk5IdkUtVmNrdUVPVjd5TG9YaGlpbkdXeWNMRWc?oc=5",
+          "published": "2026-12-21T13:21:17+00:00",
+          "source": "The Record from Recorded Future News",
+          "related_articles": 1,
+          "sources": [
+            "The Record from Recorded Future News"
+          ]
+        },
+        {
+          "title": "What is the CSG outage? A cyberattack on a billing company is stalling bill payments across the US - Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSldkbEN3RDVhZ3h0bmdBQkNWWDJad2FOdEFWZXJvMUVFS2REbUtvcTF3MFg3bXBuUkM3VFR5eFNaQ1gtZmdmWnY0LTNTTmFTOTBFNnMxdFRjZ1NkMmY1YzV2SnNoTTB6Zm5ucXVFQ2ZVZHd6d2dUN1djTnVCQnFkUnlDX2MyVklrMF9fMVZqN3VTejAtdUdRRWhrS2EtSk5ma1VOTzRzeEtPN1lVdjZJ?oc=5",
+          "published": "2026-12-21T14:28:21+00:00",
+          "source": "Nacionale",
+          "related_articles": 1,
+          "sources": [
+            "Nacionale"
+          ]
+        },
+        {
+          "title": "Eurostar Was the Victim of a Cyberattack: What Is Known About the Incident and Should Passengers Be Concerned? - www.unian.info",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOXzl5dFB4YWk5RmtCR1pSVkp5U0VRZ1kxQ0xiZDRlNUFlOVJhQjNoODJqU1VveUdDcjRoUzEycXZCamFZTndNUjNJbTY1c2Rzcy1ySzRSZGZ6ODE1ejhLcFB2ZmI0dGN6SXprUXBvVzJoWUFCSHZBV2xjUUtBTVVKMEljSndiS2p0dEg0bWY3S0tYUG1tck4xWlVfWU1uZU0?oc=5",
+          "published": "2026-12-21T15:33:00+00:00",
+          "source": "www.unian.info",
+          "related_articles": 1,
+          "sources": [
+            "www.unian.info"
+          ]
+        },
+        {
+          "title": "A cyberattack every week in 2027. Hotel software is already on the list. - Hospitality Net",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeE0yT2t6YUF0UUdvQTNWdjV2X1Rwd2EwaVJMeWtaeTdEY0RNbVlLamd0cEYtT2tRSkNOQzdHWk0zUC12WDJuM21FOFpDQWJ3dFRNVFpDaThyZkJ5QWZWUWtnRnpHR2MxT1cyOVNMRmR1OEVwUEdQa3NtejNQUUVraGtfd3dKS2U5dnR0bXNOZm9odzVMSGF0V3lVSFlRMUx2VDQxQmR5SVhodjRNMWVXM1oyclFoeGN2?oc=5",
+          "published": "2026-12-21T07:00:00+00:00",
+          "source": "Hospitality Net",
+          "related_articles": 1,
+          "sources": [
+            "Hospitality Net"
+          ]
+        },
+        {
+          "title": "Nova Scotians consider withdrawing cash amid cyberattack warnings - CBC",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWTNHbTdMZ0xTbDJ1eFh5aXplaV85ZWtnQWZlU2pJY2VsTVByRnc2bTlVRFVJNF9YeHFUUDExLUEtT2Z0QVBYZGNLYmZKVUU0Smw3QnNPem1HYjItQlRpdXhUYTBRLVFFZURfTXhONi1ybk9VN0J5NFFmV1BGYUo4ZWp5azBZWUNYMkg0UTdQNDZQS1ZXX1RvUmFGNm1yNUthRXVxS1FJTlhnOWFrMVRtQW1FLWlkX2s?oc=5",
+          "published": "2026-12-21T10:04:11+00:00",
+          "source": "CBC",
+          "related_articles": 1,
+          "sources": [
+            "CBC"
+          ]
+        },
+        {
+          "title": "Eurostar hit by cyberattack potentially exposing passengers’ personal data - Travel Tomorrow",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0duZUJ2UTBBU2x1Sjc2VUowa3JFcVJrZ3c2M3JlRjl6UkFFQUhzODhDRlpqakVRX2RfYVFfTDNCUUltRUxmZUMzSW9sekhNa1AxTUdLandzZDhzS2tZOVptX0NDTVpNRktYaTFvZm9aMXlPYlJCUFJpX0hUOUFDX1NrY0NqWi1xZmpJSGd3bFlVU2hrX2h1cmFiTTNILVRpeWxr?oc=5",
+          "published": "2026-12-21T12:40:35+00:00",
+          "source": "Travel Tomorrow",
+          "related_articles": 1,
+          "sources": [
+            "Travel Tomorrow"
+          ]
+        },
+        {
+          "title": "NCP calls for compensation for cyberattack victims - New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeWd3SHJWdS1jUER3NE9OWldXdnN4aWZVZE5VM3duRVJHekd5MEIxYXFYSTZKMjVHcF8zRWhYZUhCV1pTQmt4QXNDQzlwLXZuTUlnbTRQRTdCc1ZKeVZ4WklmcDBUZi1Ndmx3M2VkTzZ1YU1XSm5abjhndlpGNGEzaFJrN3J3VjZicG1mdEFROFpmQ1R3dUcyRldSbHE?oc=5",
+          "published": "2026-12-21T13:43:00+00:00",
+          "source": "New Age BD",
+          "related_articles": 1,
+          "sources": [
+            "New Age BD"
+          ]
+        },
+        {
+          "title": "Dutch gift card disruption expected to last into January after cyberattack - NL Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcDF0SDNER3NtRmtlelF4WTE3c25wOC14TWluOVB1a3JPZFVJQ0ZmV0Z1Z2lXQmg2ZnNGcWs1NzVRMWczdE14a3IyZTJmNzh1WDNuTEFhM3ItNl9JYU84MGZmd2xybzVJVjJvb1ZZZmNMTXRSTHByd2ZmYWV1WFY4VGxiMUs3aVlGM3ViWnJtcExuWHMt?oc=5",
+          "published": "2026-12-21T15:10:00+00:00",
+          "source": "NL Times",
+          "related_articles": 1,
+          "sources": [
+            "NL Times"
+          ]
+        },
+        {
+          "title": "Caixa Geral de Depósitos suspends app after cyberattack - The Paypers",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTktQR01BMW9hckY1QjZsZDJza3RHUHpKRGs3ME4zSEJocC1iWDRQUFlnNWlwVDg1c3dPbnhsRzV4ckp5NzdhQzdySWtlNmF2RjNwcGpicnF0N3Uzb1JRcDNNMGpLZ3c1Y0RhSEdsLUxsWDVuSkRmRVJGUTBEeTlqbTBOcDNWTzlOTFVsZWdPMmtxYUgwNGhBWTZTbGNhRVppR09Seg?oc=5",
+          "published": "2026-12-21T15:12:16+00:00",
+          "source": "The Paypers",
+          "related_articles": 1,
+          "sources": [
+            "The Paypers"
+          ]
+        },
+        {
+          "title": "Feds, bank representatives assuring Canadians on money security after cyberattack warnings - CBC",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFl2SURMWkJVbjQ1M05mc3ZDelpQMkl6NUxJSlppWW4xYkppMWRMYjcxbVN6SnAwR1EwdzdPR1M4UGRWSWt4OXRrV25aWTlfUnVEQm1BRmpxVTJGdXpzLUpJa0tkTWVvcDFuNzN0VGdWMkpWZGlIRzhxSmVMV0w3NHhSYUZCRndTZUN3UUNDampFWjhNUVlYaFc4UnFmcjJiUThleQ?oc=5",
+          "published": "2026-12-20T23:55:57+00:00",
+          "source": "CBC",
+          "related_articles": 1,
+          "sources": [
+            "CBC"
+          ]
+        },
+        {
+          "title": "FBI talks to 3 News Now about cyberattack on Omaha, Douglas County systems - KMTV 3 News Now",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcElZQ2trSV90cDRHMXpoc1FmNGtlMHpYZDNoeXJWdGNZVlo2eXVuTXM4ejlIYWRTWWlpbGVxaGQ0cHBPeXhNbG9jR2NHWHVwbTBrWmdSODNZYnNfNUdpT1RUblNLamlSVUVUTGJ1OHFqeExScGtzNHdDQWxpSTJRQ1AxbDBzNzBtUS00eUdGQk9TTmlHNnNVbzRnakQ5bHh3czRFdWtjajRESGVHLXJrakdlR3A?oc=5",
+          "published": "2026-12-20T23:48:00+00:00",
+          "source": "KMTV 3 News Now",
+          "related_articles": 2,
+          "sources": [
+            "KMTV 3 News Now"
+          ]
+        },
+        {
+          "title": "Wyoming takes state websites offline after cyberattack - DysruptionHub",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JTHNJbXNtMDVsdDBtQWUwdUt4WUkzYzBfRmdsLWx1RUtmNndtb1FSX0ZvRzZTMEUtZEpnVVltVHRuTjlRTmVXdmtrdl9MSWRRa3FDb3ZodkN0MjlydUJfR0Q5alNWcURNOXdSVmt5TVA?oc=5",
+          "published": "2026-12-20T22:29:35+00:00",
+          "source": "DysruptionHub",
+          "related_articles": 1,
+          "sources": [
+            "DysruptionHub"
+          ]
+        },
+        {
+          "title": "Wyoming State Servers Hit By Cyberattack, Second Hack To Affect State In Two Weeks - Cowboy State Daily",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUs2bjBBand6dHc5R0FLc2cybnVzMFJfNFN1Y1cxVV85U0tabkUtd04yVEw2SzU0S1lYU0pwTEpGOWNMRXdQNGhHY1A2c1BVVE96MEJoT3NnRDE3ZjJ6cURZaHpBcjJ0VlRveWFCbW5TcWtDMURtekRKZ0J3VkthZ3pYakctc09ZbVk2bVhvRXBLc3laejFaNGZaODZaOVlMbVBtNE03c3hGZ29sZU5oRU9SUE8?oc=5",
+          "published": "2026-12-20T22:24:00+00:00",
+          "source": "Cowboy State Daily",
+          "related_articles": 1,
+          "sources": [
+            "Cowboy State Daily"
+          ]
+        },
+        {
+          "title": "Eurostar hit by cyberattack: watch out for phishing - DutchNews.nl",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0dqVjVXTGJDVUhnX3lvek9DbWFzd3pCd0ZqZ2VnMjJWMDFiLWZPUE0xbmJmbFBTb2xqRUJocWU4d05hOEdHcGttTF9ZYUdLUXFCRFNLUmNjOUlIMXlMcW9CcGgtb21UdDJvNDFmSTQxOGlVcjZiRGxzSFZmcGNfOFhqSmx6NUg5VmpIRg?oc=5",
+          "published": "2026-12-21T08:17:50+00:00",
+          "source": "DutchNews.nl",
+          "related_articles": 1,
+          "sources": [
+            "DutchNews.nl"
+          ]
+        },
+        {
+          "title": "Eurostar hit by cyberattack that may have exposed passengers' personal data - The Local France",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSXFxd1gwTXJtbHBqdjZvR2xzdW1jQzJIaWtvdTBrWlpJaUJ0QTJpRmV6SkVnbzJkQ0ZEc3ZUckxnQU9Kc0hTcUhDX2h0a3dHZ3JpRkYzOF85Rl9YdFU5cXFLd1ZocURaaEhwUFR6a1lPNFJsNWxCQWZJak5EOTZYZFA1MWh2dGl2SzJHZ21HcHQxSExZcTdIakZiUmhBeXhpbFBhQXJoVkVJWnc?oc=5",
+          "published": "2026-12-21T14:52:12+00:00",
+          "source": "The Local France",
+          "related_articles": 1,
+          "sources": [
+            "The Local France"
+          ]
+        },
+        {
+          "title": "Week in review: A cyberattack Christmas for fashion retail - Just Style",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYjFZZlRGUDBSNWw0dFBGanlXQVlvZUdFOUlROUxFNmYxLTZ5bWRqWW5ab0dSTHI4aVVTbm1DbXV2Sy1iWWJ1QkI0dWljYldkZDJCS181M0Y4YUVkcGpHUThqS0VCd2lsbXlPeEh5dE16NjI3SThMcUdFYlBhcS1QVlRQdHYyN1ZIUFREZ3RZOGdwZ3dKMXE2eg?oc=5",
+          "published": "2026-12-21T11:05:09+00:00",
+          "source": "Just Style",
+          "related_articles": 1,
+          "sources": [
+            "Just Style"
+          ]
+        },
+        {
+          "title": "Bpost resumes parcel service after cyberattack: Christmas seems to be saved - RetailDetail EU",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX2RUWDlZcHdiSFhzY1lxVXc5akxVWGFWdXI2ZkQ5MXNPS19VdWpMTkktLW5HWnFEcEN2NnllQlRkeUtnbEdqclFnNzYycDFXelhZSFlOWFNNbldUcXVSVmlNX0V1cThJVTJFQldKdXBWMnFCQzBBVjdVN2htQXo2U1lxajY1Vk1kTkdnRU5Qd0dfU2Z3RHlFU0NvVzNiOTRLQWtTMU52eE9BTXlfSUV4Um5FSEdKU0t4VXhhMjBwSDBYZ0hsaGFR?oc=5",
+          "published": "2026-12-21T13:42:38+00:00",
+          "source": "RetailDetail EU",
+          "related_articles": 1,
+          "sources": [
+            "RetailDetail EU"
+          ]
+        },
+        {
+          "title": "BKash, Nagad suspend certain services amid cyberattack fears - New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2Rrbl9GbkJLdWMtTzhtQlQ1WEVCRXpaUFRvRjBqTFBJM3Jtb1FRNUtLZVlBblA4aF9ZdHphVlZPalVUWXhtZDRDamRuQUNITXZTWDZXLUJSVnNqdmNVLUJrQXdxX3ZBUC04QWpzTHNwWTkxYkJLM0tHV0IzS0lINU5aSXJMcEllM3Zlc2VJbURTbGZCcTV3RmhtSnhhdjUyRlFnUGgyUUNOanl4VGc?oc=5",
+          "published": "2026-12-21T13:04:00+00:00",
+          "source": "New Age BD",
+          "related_articles": 1,
+          "sources": [
+            "New Age BD"
+          ]
+        },
+        {
+          "title": "State-owned bank hit by cyberattack - Portugal Resident",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZSXR4N3RLQ3NpY2VfRkF6TVBKTHhwTnpEMmZFR0szM1d3UG9vV0dIdGV6d2NSRThydXRQSnIybFlJVDlsN2NHRU52QmJrT2F5T3JFYjNONEVaNmxZdG0xeEVhWi1SU09xNG5hTG5qM1lsb2pCVzNpVw?oc=5",
+          "published": "2026-12-21T15:10:06+00:00",
+          "source": "Portugal Resident",
+          "related_articles": 1,
+          "sources": [
+            "Portugal Resident"
+          ]
+        },
+        {
+          "title": "Caixa Geral de Depósitos confirms cyberattack behind multi-day outage hitting 2.6 million clients - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ec2xETGFkcWtfWWhqYVV0WFpKQmh4VGRnZ1NIQ0NhOEQyYWstNVkwVUk2eFN3M01XQlZmemhQS1N0Zk5DbGgyMk1SVkFJeGdHeEx5WlhQSm43dGMzaHZiMlIxRk9PelVRUXBVYVhTdHNhQVVpQXAyMzBiSQ?oc=5",
+          "published": "2026-12-21T15:34:47+00:00",
+          "source": "Crypto Briefing",
+          "related_articles": 1,
+          "sources": [
+            "Crypto Briefing"
+          ]
+        },
+        {
+          "title": "IKEA says cyberattack on review provider exposed customer data - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DTTVHQXhFcDJrLWpzOWZCU0JlOUxQbnlnOTVrYU9neEtPUU56OEFib0wyUU1vREZRT1R4LUdjLVI5ckZWSEIwVUNySWRXNGFpd2djM3NWbmpqbEZJZXZON0JqU3NLd3FDaEtwZU9vcXEwODNIT0JXVU9LdTM?oc=5",
+          "published": "2026-12-21T15:18:34+00:00",
+          "source": "Crypto Briefing",
+          "related_articles": 1,
+          "sources": [
+            "Crypto Briefing"
+          ]
+        },
+        {
+          "title": "Connecticut unemployment system expected to reopen Dec. 22 after cyberattack - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1lYeHgtbjN6emo2MGYwb0pMNnN1MXhjbHZQU0U5aVBCclR2ZXNHYy1zbXRscmJHenlUcU9DTjZoaERjV2FkRUFzUGlfV0x4WENGRGJKZE1sSmx3ZVpkMDJYc3U0anRWMUJNeU1hVVU0Z2I0dnlBSHl2TXhCbi1HaWlsdHZFZTlMTU9JVTNNOXl5NlRJTGpqWFA3VDU?oc=5",
+          "published": "2026-12-21T14:07:53+00:00",
+          "source": "Yahoo",
+          "related_articles": 2,
+          "sources": [
+            "Yahoo"
+          ]
+        },
+        {
+          "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORjh4azJZMHBOalFSRnNpemdFQy05Q2JJU3pKUDB3UG9iQWpsbl9ac25WSTlRejFCRmE2ZE1CeVZzRl9yaHRwbmp0aEF3UkRDYjRIdWZCZ2duVGhseERCR3J0R1pjU3paSFZSNFg0ZkxqZnhLY3BYaFpONmxnR3kzdEl1Zjh0el9aM016cEhhb0hPTTNxQnlWMThIUERiWmljenp0Skg2X1JZajd2MUpla2FZQlBMaUEyLWlXYg?oc=5",
+          "published": "2026-12-20T21:54:49+00:00",
+          "source": "Anadolu Ajansı",
+          "related_articles": 1,
+          "sources": [
+            "Anadolu Ajansı"
+          ]
+        },
+        {
+          "title": "French bank cyberattack losses could reach $235 million, prosecutors say - Cybernews",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUE3TGpjSDR0dG41NlQ0MjAwcmRad2xOM0FnaU54U3NnVV9aN0F3ZWFzSzV2NlJjMm91NEd0TE1JSlJTbkcyTjhTMnRTMnZXcWhfNXRranpmbXpaOXFnUi1TTW5UZXBGUnI2VkswMzZuRVY5VGYxR0VMSnVDWHdpTWR4ckQ?oc=5",
+          "published": "2026-12-21T08:34:02+00:00",
+          "source": "Cybernews",
+          "related_articles": 1,
+          "sources": [
+            "Cybernews"
+          ]
+        },
+        {
+          "title": "Govee has fixed a major cybersecurity flaw in its smart devices, including my Christmas tree lights - PC Gamer",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYXU1R2xVUS1iQmYweDY1aDV4dFlPdkE4NzN3SUtjTDdSVEpFaHM3UWRCN08xaTZhdFVSLWdVcHJpWTE2WnhXZERVems3dWJRMUFvRDFrdEM2aEswTU5QT0lveVZPenVtb2FJeEZEUHlFOGg5UzBHWVhNMkI2WVFjdmJYQldMdmI4NlhGTTVEQU1nZDdIQ2hiM3FDeWpsNkFESXBoQXp6VGhlYXNrcmtlSXpiak03dVNsV1E5TjdBLTRERjlmWmc5VWpaYlhNS0VmTmd2aEFJTC1pOE5CaDBSZW95RTJoSUtiUnE1VkVuZXJzZWR3N2E4ZW4wam53dnM?oc=5",
+          "published": "2026-12-21T11:30:39+00:00",
+          "source": "PC Gamer",
+          "related_articles": 1,
+          "sources": [
+            "PC Gamer"
+          ]
+        },
+        {
+          "title": "Bangladesh banks go offline following cyberattack warning - Asia News Network",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNck9rbzNPWWZlMWxfZUlJa3FnS3RzZjBrdHNmbmFrNTUxVE8tcmtmelZzMktDOEhBMk45Q3JYNFoxVFoxSmFEemxxX0ZRLWt4OHFjcTJVVmdWTndDSkpFSDFvbXNZTnM0Rmw0RkxlaHpncnVYX3FTYXd4bTlpRFRfZ3RMWUpCS1BtTE1V?oc=5",
+          "published": "2026-12-21T01:40:20+00:00",
+          "source": "Asia News Network",
+          "related_articles": 1,
+          "sources": [
+            "Asia News Network"
+          ]
+        },
+        {
+          "title": "Officials continue to work on service restoration amid Omaha-Douglas County cyberattack - WOWT",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0RtcnZ1aG4yNy1yU2N3M1JCNnAyRFFqQ2V6bTdLREFCejhiYzhPSG56R3JuQkc2ZFY0ODlVWUx1c3VHS0h1NGdkOEhrcmhVWVhNdWxfaHhnMDZaNm9CY0hRblRhd2dYd0JPMU1wUDJuUnJOSnN3ckV3SXQ4VmkwNWdyeUtYR19xcUw1VGhnSjcyaDVhbS0zdmo2UFo3THg5bGxNTlY0UFZtazlXVVlLWHpaUkluLTVJOTZubg?oc=5",
+          "published": "2026-12-20T22:57:41+00:00",
+          "source": "WOWT",
+          "related_articles": 2,
+          "sources": [
+            "WOWT"
+          ]
+        },
+        {
+          "title": "Cyberattack expected to keep RCS England trainee surgeon platform offline until January - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hSWY1RHVUeXlselFOamtSMWRHdjE1VnRMTTJZekNRcjVMdmsyM3hDOTdqeF9vMW5PdEdaVU9SdW1PTWEyaFdYSGh2NGRYMEhwNl9oU2dJSHVTMzkzNzRZU2g0Y2hJREVEUjh6LWFZaFk3Uy1GNFBpc1FGY2Q?oc=5",
+          "published": "2026-12-21T14:31:36+00:00",
+          "source": "Crypto Briefing",
+          "related_articles": 1,
+          "sources": [
+            "Crypto Briefing"
+          ]
+        },
+        {
+          "title": "Letter from a reader: 32 fraudulent charges after the cyberattack on Renfe - Observatorio Blockchain",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFhjRkZod2hlQi1tdVZwUUxtNDd2dEZzcTNHcEVxNG1pMUJWLUwzLThNN3pFcHJwbHRWaTFyS0hJSURUSTlqZnJxZWd2ZDBLb2RoTkVMWlppR1N1RXJ4MnpHb1paN3l0QWQtamtGR3FxZ2dsWWdiTmMwMnlrRzZXcURkeWNjeG12b0lBWkt3dURISGFzME9DbmlMT3V6OVE?oc=5",
+          "published": "2026-12-21T08:44:14+00:00",
+          "source": "Observatorio Blockchain",
+          "related_articles": 1,
+          "sources": [
+            "Observatorio Blockchain"
+          ]
+        },
+        {
+          "title": "Douglas County court operations change amid cyberattack - WOWT",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnZJR001eUl3UExwOHVVeXQ1dHJJU3B6MWJRaWdHbzNVS1FvYUNpMm81Nmk0M1hhbTdiSXYyZVVTOWl4TGpJVXVaSk4tYWNuVTc4YlBsUUpMYTlLVmQ4VFZKMFJoY1VhZ0l2MXhGM1REd1d5bERiVGRNcXEwZ3J5YlRQdEllNE5uWVFsTl9razFPSkJmSl9sWkhn?oc=5",
+          "published": "2026-12-20T23:08:11+00:00",
+          "source": "WOWT",
+          "related_articles": 2,
+          "sources": [
+            "WOWT",
+            "KSNB"
+          ]
+        },
+        {
+          "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft - Help Net Security",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdWhjcU1nN0VYT2RQazBwMVA3UVN1NDBaWm9OUmZxU2tId3I3dThlVms5QVBsRlduLWZqc0xha1NLaW1XSi1wSVBtYXZVdVlSYzI1QlRZRXFWMHJFRXZvdE9ObG02a2ZqMjdBLXllVFhUY2htSzVaeUVKUE80dnpCaUdsNGREb1kzeU11VHNObEZqSG1hN2dWZg?oc=5",
+          "published": "2026-12-21T12:59:31+00:00",
+          "source": "Help Net Security",
+          "related_articles": 1,
+          "sources": [
+            "Help Net Security"
+          ]
+        },
+        {
+          "title": "AMP Bank Data Breach Exposes Nearly 4,950 Mortgage Applicants After Simpology Cyberattack - Crowdfund Insider",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTVBIR0ZmNmZIN2VyUGZyNEZFX2lFY0RoV0R4S245WVl4NjgwdDg2YTdSbTUwWTd1dS1rVXptbVc2TUJ2RHZPSE9jUFJld1hhM0U3c2hCVVpkZHhnc0VWOGo3TURyVFlUN0J3al9DcVFVR2lkb29MQnBMSm5nNHctYlJuUk40eUhoN0JKS2VLclFUX1U4Vm1jT3NWSEFsOFhBMVV6SEs3RmNrTGh5VmktbGV5WEhQQW4tMGQxTGJDbXcwWHBlSTBwYzJraUJTQXBJbDFB?oc=5",
+          "published": "2026-12-21T09:34:29+00:00",
+          "source": "Crowdfund Insider",
+          "related_articles": 1,
+          "sources": [
+            "Crowdfund Insider"
+          ]
+        },
+        {
+          "title": "Gordon addresses cyberattack on state servers - Rural Radio Network",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUFSZy1qRkNDaU9WRjNLTWFPNGIzcnEzbXNRQ3hMN0xpVjVfa1lJcm9OLVAzNnlBXzhYQzl0Q1Zpb2hlelpIeFNRYXZrLUtGRFp6QktNZVRoLXlOTTk4Q1lTVExYVVN2bjlRTTk3bTZaQzNTOWJsWjVxek1qeHdwRGZSX2Zfdw?oc=5",
+          "published": "2026-12-21T02:13:40+00:00",
+          "source": "Rural Radio Network",
+          "related_articles": 1,
+          "sources": [
+            "Rural Radio Network"
+          ]
+        },
+        {
+          "title": "Microsoft CEO warns AI puts nation-state cyberattack capabilities in individual hands - TRT World",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PSUhvY1Zwbm9LdUUyWUdiQUEweFNFU0xrbzRnU2pQR2VFQ1l6eWRUWU8tZW95dlYzanh6U3Z1OGVGeHhvSFhhNFV6MDJjS3RBajU4SERoSHE?oc=5",
+          "published": "2026-12-20T22:57:18+00:00",
+          "source": "TRT World",
+          "related_articles": 1,
+          "sources": [
+            "TRT World"
+          ]
+        },
+        {
+          "title": "FBI called in after hack of global payments giant used by 175,000 merchants - FrenchBreaches",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91bk5oYTZseWNVaHdaUTlGWmx4VWp1RFVuaTBwX2xLNmJrTkJVc0YyYXR2WEEzUjlrcU40azlCRkNtSXh1cE9oWVFTYUxBdk95Wm1DNHdJXzE5SkV0RHotN1JlY0VwbEttNWN5cjRwcDN1bGJCeW50RHhCdVhodms?oc=5",
+          "published": "2026-12-21T01:29:00+00:00",
+          "source": "FrenchBreaches",
+          "related_articles": 1,
+          "sources": [
+            "FrenchBreaches"
+          ]
+        },
+        {
+          "title": "“They wanted to paralyse the country” – behind the scenes of the cyberattack on Orlen - EUalive",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSi1iU2tJOVJaVS04UEtUX19URXpCdGdrVEE5VE5EVVFHczlnaEZSb0F0ZnNtWkF2V0k0UUE4azBmNWVaTGlIUEtyRzJCTDNwaGhORFdVTXY3WVZVNktRTnZiTHByZUxxaml1VXphUVNJTkp6LUx1a293X3ZvMk5Vb0FvLWY1ZnI5VUVjY3ZHZldJdnh6MUY0am9lQ2V6VGdpTm1sYQ?oc=5",
+          "published": "2026-12-21T07:52:11+00:00",
+          "source": "EUalive",
+          "related_articles": 1,
+          "sources": [
+            "EUalive"
+          ]
+        },
+        {
+          "title": "Andorra’s data protection agency joins CASS cyberattack case - La Veu Lliure",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVc4ZEFiYkFEQVlqY3hvOTBmVFdhdS1mRmFnd2QxazkzdzR6aGhpVlJJSzJKRzU2U0t1V2JDcGVKNGVOSHFuZGZ3Z3k1dUVCdFNMY3NYWFVmYkZDYWFQZmYwaC1rTDNVYUhSSFk2Y1haZ1FRSkROaDdOTEstYVlrUndXeDhNSzhxY2V2V0JkZ3JwZw?oc=5",
+          "published": "2026-12-21T11:32:35+00:00",
+          "source": "La Veu Lliure",
+          "related_articles": 1,
+          "sources": [
+            "La Veu Lliure"
+          ]
+        },
+        {
+          "title": "Massive Cyberattack That Impacted Comcast, DISH, & Spectrum Systems After a 3rd Party Vendor is Targeted Is Still Causing Issues Even As Systems Come Back Online - | Cord Cutters News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSVFpZHI3NWlURFNFT3lSOEE3NTlkYVkyNDctS3pSLXMxRFBXVVc2Y3VIOGVUN1cyMjI4anJRMnVrWkNMX29mSkhaeTU1eXJNckVZeFFKaks1VkF4a2FkM2xCbjVIYU1oLVlvUGhvbkg1clRyMkc2YkJ5enUtMW5naHl6Nmx3c1F3RkVuejlHRmFJWDhoNVlMMHN4X0REQzVzYVIzMTVBQXRFV0t6Y1lPc2ZRRHhEY21kamg2cGdBZmphUDlkckJ5dDZkczJINDJ3dnfSAdoBQVVfeXFMTjRBM0MyY2RnQnNPQmR3OXFLdTJRU1RDUmNZME0zbFpHZTlhcFUxVG1Zc3hMSndhRHNnNWk0SFJXdXV0RXJaSXFxZTZTSWhSTWpUNlNUZHVnVTZTUk1Gd19TNnBla0hlalpyVmNMczlSaFJkSW5OXy1oR21uWUE2ODllSXBERU5ZMmFtU0xjdGJOQkN4bkNvMkEyRklsSTREanBQY01mMFdPZjA0NDJaVmc5RHM0c0VSeXRrcV91Yl9qZ1lxcXdwbWFJUGZGMDhBVlNTWEtHTUFCbFE?oc=5",
+          "published": "2026-12-21T12:41:02+00:00",
+          "source": "| Cord Cutters News",
+          "related_articles": 1,
+          "sources": [
+            "| Cord Cutters News"
+          ]
+        },
+        {
+          "title": "Could an AI cyberattack shut down farms and threaten our food supply? - Genetic Literacy Project",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbUtQN0paUW9sWGNWbTFsN29oc0lqV2RFUjVnT3pnc010TFFieWdpVUlSQWNnQ3lsUTM5R0RTZXZQRHRuZEozZnY2Mk1qTjRxZnVqcFlvY3BHU2M1c2V0ZC1IcjNienktWE9GQ2xwc0IwRGZsQU5qWEx5V3huelY1RjBmTWN3S2N6WjhEQXRmbi1BNEg1YVVZdFlhejVBb0xKRl9MaFFRZmNMQzgxbjlhVHFxczBjZw?oc=5",
+          "published": "2026-12-21T05:05:38+00:00",
+          "source": "Genetic Literacy Project",
+          "related_articles": 1,
+          "sources": [
+            "Genetic Literacy Project"
+          ]
+        },
+        {
+          "title": "Origin Energy (ASX:ORG) Shares May Be A Bargain On Cyberattack Concerns - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUZLdG9kRUZyOXEtTlcyZ3JZbzJka1lSbWFTdlJyOVBSTmlFdGFoaUNnLW5OQUQyR09rNDl1WTZodXU0NnV2MmgtdUp1RmZZMWl1TjU4MHFxR2x2U2ZEUUZHU0VFV0RfOUgwbWJEY28td1ZzVElCdzJLcklXbFNoQnJ5MGtEQ0tueFpENGc4UEFlSDRub256cA?oc=5",
+          "published": "2026-12-21T02:07:00+00:00",
+          "source": "Yahoo Finance",
+          "related_articles": 1,
+          "sources": [
+            "Yahoo Finance"
+          ]
+        },
+        {
+          "title": "Allstate AI-cyberattack claim: what its SEC 8-K says - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3NtNk5zbHRwdldGQzhJNGlTeHpGRE9EbnFlY0hnQlU1N3htVXc2aUdHR3I4TV9rNEVzQ1dmeUVMU19hd0ZhUlNFWG1RNzA4WHFNYU9MeFZuYkFTbVZTVk5iSnRQZ0N1UmpxTjR3TV96aWNvdktZd0NPUG93ZDUzNFFn?oc=5",
+          "published": "2026-12-21T08:27:29+00:00",
+          "source": "OrcaRouter",
+          "related_articles": 1,
+          "sources": [
+            "OrcaRouter"
+          ]
+        },
+        {
+          "title": "Canada’s Deposit Insurer Apologizes After Post Said Cyberattack Losses Aren’t Covered - the deep dive",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVNHYnNDRHlkQ3pJSDRQVm5nOExWNzY4Qk5jbkE1R2ptNl95SkFQTGFWRW9Qak82cjBIU1N5TmozelpvWU9GZ3FWTmgtVWhmalo2MlNJaVBxYXRTdzVWNG9FOGdCMFlxZ0puVFc0Z0tKSUxPdUo5ZVBoRm1DMzFjTEp0YVF1UnVfNTlYU0hIZmpNMVpZM2xxaHBLRm1jVzdlZW4tUnVoY3JXYWs?oc=5",
+          "published": "2026-12-21T04:27:56+00:00",
+          "source": "the deep dive",
+          "related_articles": 1,
+          "sources": [
+            "the deep dive"
+          ]
+        },
+        {
+          "title": "600,000 Belgian taxpayers’ personal details exposed in cyberattack - Peoples Gazette Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDVCZ0xkVmVSVDMzeENJUGZnUXFlNjhfb0tVdU0zNXRGT3RZeVQtQ083VU05dkM0RmZqbWNLZjZVTlhvM0UxbG1hUGZlT1l4MVNzTEQzNmxHR25tUWFOZ1VzTzE4ODZqdmljcjU5aVBZbVFqMTFVQ19NU1RZbHROS2ZVbEsxSm45U2tnMjJ2QXZPQQ?oc=5",
+          "published": "2026-12-21T15:19:37+00:00",
+          "source": "Peoples Gazette Nigeria",
+          "related_articles": 1,
+          "sources": [
+            "Peoples Gazette Nigeria"
+          ]
+        },
+        {
+          "title": "Gov. Gordon says cyberattack impacted state servers Sunday morning - wyomingnewsnow.tv",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONnpTUkZvN2h1U1RjR2dyWmFQaG1RV0lyNXpRR3RmbFlHMjlhaFNjMmp4S1RZMHdjQlM5aVRLa0h2NkhGdXJKNDV6VVhxeEhZLUNSa2xqa04zT3BfenlReVJodV9hQWNXNjFobWE4MXRHZ3gxam84YTNlX1FUUlEtemRTMVVDODZOYzlJUldwMk1iZEE3c0ZBRVotNm9RLWF2RjZqc3ZMbUM5TEEtT3RraVNFM0tNLWoxd1pVYzNjMmNRVjBHX3BPWWF2RFJEX05zeGowTEM3My1PSnQ2czNhQldydmE?oc=5",
+          "published": "2026-12-20T21:26:00+00:00",
+          "source": "wyomingnewsnow.tv",
+          "related_articles": 1,
+          "sources": [
+            "wyomingnewsnow.tv"
+          ]
+        },
+        {
+          "title": "String of Hong Kong brokers suffer unauthorised trades amid cyberattack wave - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc2xHcWF1ZldOQ2tNX2xaSndfWlBMSVBHcHVGa0s4M3E3a00yQ3dmRVI4TW5YSUVTUnVVR2w3NVBKdWNISmxlTE5OQ1F2dVBJSlB5WkJKOXRoNDV3MTJUcUhCOGRma0liUUtoVmw2V3ZsckNGeEh6UTJuT19QS3FpTDNlR1ItM2NkLUphWXBmV3lFekQydVUxWWpHa1ZHbGFRQ2JyaHlzejQ0cTBXYzRURzVBTkZSTE9FT2lwYmpPQ2stQXNxS053UTlMekQyRlVY0gHQAUFVX3lxTE9lVTVndW1uTlBrc1lxUVZBYmtUZmFxOVVyNHFETFRsMHJVOEN4Rzdubjl1OEhFcnY3M2J4RUlLLUFRT0Q1cjExN2JXVWNfSGJjVE5RZWhlMlhRcnNsVGdBeTFTUFkzWFNTeWVUNjBQalByek1ZSHcxWEhYcFkwb3U3STZGVVdMWWtKdW1CdWdEa0VJZGVlS29ZeWRzNllTd29zcnFxQzlDd1NqbmxZNndfOGNnekFEbzY2bkhFVUtNb0ppY01uVHZBYm5teFJhems?oc=5",
+          "published": "2026-12-21T13:41:01+00:00",
+          "source": "South China Morning Post",
+          "related_articles": 1,
+          "sources": [
+            "South China Morning Post"
+          ]
+        },
+        {
+          "title": "Canada AI Cyberattack: 125,000 Global Affairs Files Compromised - ClashReport",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2h3OHVKMlZjU1ZaVjJVTTJRdk1ZUFE5VUVWVFk2UkRMcENWMWNDajRDWXc3LThkTDBEcGxQbTdwRnpaV2VEUjZCbmpkT1FaMXBJY21POW1lYmxXbVV2UndiaXNwX2RoT2luNEVDdGtuTXRKOEN4TmRYcm1ZR29mdGduUzVWNFh1M25TV19DTXo4TExPa29nOHJtS2llbzl6NDZwQncxcDRzZnhJSnU2c1U1T0ZXSWJkbUhsQTdrSHA?oc=5",
+          "published": "2026-12-21T04:29:00+00:00",
+          "source": "ClashReport",
+          "related_articles": 1,
+          "sources": [
+            "ClashReport"
+          ]
+        },
+        {
+          "title": "Nifty PSU Bank index tumbles 4.3% as cyberattack fears add to sector woes - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMVZocndaZHRGcDdSZS1qZDN5d3EyYktESzF4d2dzSWQtZmNyVXpFRV9fTHU5WFJwc202R1R6YlRXWW9LcXFodzJDUUxpWHUzWWhybmkyQTFHS2E2cS0zVGFOZVY4VXlCencyYXR3ekNaSEZXOUhuUEhocTFnRGZFR3pRX2xrUjRLN2RLRWI5YUM3cFd2MFQ5UDlRMDZzUi04cm5HcG50bm1qdTBvdlhqYzd5X2xGN2JiN0huRVRUbTR2MXJTMmRFTEs5cDN3ZXNDbEItN0Zn0gHbAUFVX3lxTFBGLUNVaG1ZRkR3X2dvTnZ3Y1ktcXYtMjEybTF1U19sMlVTZVVJWm1JOG9CVHhZUXk3LWlBTXFlelJaN0MzZUhJMVhQelcxajZiMmV3Ui1LblFSOEp1U3hYRWpsYWVLUDlYcXkxVEJHQlhUNHE2R2QxM1ZVajRBenJhczVtLUxjYWRsbm5yekdxSXdpdGQyWVlHclppcjJVX0psXy1hVnZsbExyRktHLUxDZmpsZDdnX0NfUW5JRWhPOXc2c0dMUUUzN3F4Z2c2YUdoN1NDeUdmYlA1UQ?oc=5",
+          "published": "2026-12-21T14:43:09+00:00",
+          "source": "Business Standard",
+          "related_articles": 1,
+          "sources": [
+            "Business Standard"
+          ]
+        },
+        {
+          "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBfdjhlUS1tUllmMFhGcUx1c1lXY3MzWE12ZDhRUXZXQzJES0hDb2c1eWxoczJRcGRnV2lZ?oc=5",
+          "published": "2026-12-21T10:45:37+00:00",
+          "source": "Howl.link",
+          "related_articles": 1,
+          "sources": [
+            "Howl.link"
+          ]
+        },
+        {
+          "title": "Bpost cyberattack: Christmas gifts stuck at online stores - RetailDetail EU",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdEN5aU9yZWpkb0V4LWEtc2hCUVRma0Z5ZjRYOFAyNFlHOVBYNXFCNml2UkFXSUdDekxtc05oYUJzOXo2RDQ5Q3RqUHN3RWsydmV1eWpGRWN4dW1QN21PZDRnYjZiX0V5NFhGZDBESjRBMzAyMk92ZlEzN2RFMEJzNFQtNVRQTXg4M3U5bWs4djRfdmpGZmItd0lsb0wxVDkzSnkxQmE2cWRzQ29xOHlzQ3hPU1V1UQ?oc=5",
+          "published": "2026-12-21T11:32:29+00:00",
+          "source": "RetailDetail EU",
+          "related_articles": 1,
+          "sources": [
+            "RetailDetail EU"
+          ]
+        },
+        {
+          "title": "Eurostar Hacked: Cyberattack Exposes Customers’ Personal Information and Booking Details - Cyber Press",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqbXJvRWkzOHk5dFVFdjNQYjloRjRBUHVjdnFrcnFubFViQUN4Q3AySVQ5cWlmVnFBNXc2UThPd0JiWnl6ajQtWW00ZHpwakd0WlpTVGhYZ1hSdm5CTlpCTdIBYEFVX3lxTFBqbXJvRWkzOHk5dFVFdjNQYjloRjRBUHVjdnFrcnFubFViQUN4Q3AySVQ5cWlmVnFBNXc2UThPd0JiWnl6ajQtWW00ZHpwakd0WlpTVGhYZ1hSdm5CTlpCTQ?oc=5",
+          "published": "2026-12-21T05:38:26+00:00",
+          "source": "Cyber Press",
+          "related_articles": 1,
+          "sources": [
+            "Cyber Press"
+          ]
+        },
+        {
+          "title": "28 banks suspend digital services amid cyberattack fears - New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZFFfWE80Snk5bmZmQms1eWVJcXVOWllKcU91U0hIQVNla2UxZlVuZzRfZGE1REtTY1BJckNvM2l0NjI3QTctTFdQR1lDcTJFbXB6Um04dWZ6cnRJRjFwMFdIRFRodGczeEhTTFZJMkZxbnZGbmZnVkpmbVNnQXRTcHNLWWVjazlBWk9uV01LN3g3S1hTNUVJNTdDOWNRclJPUmdv?oc=5",
+          "published": "2026-12-21T06:48:00+00:00",
+          "source": "New Age BD",
+          "related_articles": 1,
+          "sources": [
+            "New Age BD"
+          ]
+        },
+        {
+          "title": "Cyberattack at Carrefour: Bonus Card customers affected - RetailDetail EU",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGxBaXFYeGxyWFRyWkN1T1M4aWtOa0IwNy1KX0RWRkREZzV3TmMyWU42SnhCdkxMYkhNQWhESUVRRTIwYlY4UzlHTjE2SUxIRnJyckExVDlTMGpod1kwWEg2cjNtNWYxYVZGV1VtcjJhTVJNOVExWmlsMkdZSXdLRnd3bTZqd2RGQldIZURiMUIzZnBiajM1YQ?oc=5",
+          "published": "2026-12-21T09:47:16+00:00",
+          "source": "RetailDetail EU",
+          "related_articles": 1,
+          "sources": [
+            "RetailDetail EU"
+          ]
+        },
+        {
+          "title": "Australian watchdog in talks with Woolworths, others over cyberattack supply impact - MLex",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR001SmphOGV6NWxoRHZPcUo4ZFBYUEtseEZjanYtOUJGdUNYM0d5TjBzdkFVV3F6WFN1V3dVdnA4RFFjNEVCZV9xeWJGWno1UnE1Q0cwWVNldDVUM0ZkMW1PN1ZvbWJIUmRxRHFodzZoZUhIYUJEX2JqZnJpNTVyQ05qVThzdUZEYjU2SXpMbG9GN2NoWVIzRWR4bjNDNEQtM0oxSjdick5vclo3SnVDWENhb3BmbVpZUy1CdGU0cURpUmPSAVpBVV95cUxQTmZBVFlsWjBKaWZPbWZhU3FEVWd2TjViMER1dmpuLTFsdU1kOERRRGwtRmtsTG1ZdnNVM0dlZGxxT2V6dGxiVjRjV2E0M25Yd3FNVVRDQ0RJVnc?oc=5",
+          "published": "2026-12-21T06:29:26+00:00",
+          "source": "MLex",
+          "related_articles": 1,
+          "sources": [
+            "MLex"
+          ]
+        },
+        {
+          "title": "Bank of Maharashtra discloses ₹92.54 crore cyberattack that bypassed OTP, maker-checker controls - CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR29SbHhvYWJ3UUg5S1NOVnFReHduU1JORW9OTmZPajdrX1Jpd3NjLVFiSnlPc2lzekJyU2ttbEpjeTAzeU1kZ3BXa2Vlelk1TDlucW9TWUZ5TktRaWdrZDJDZzZBQllNeVl4V0FOMTRUUjZuaU96LVkyQmRNRExkQXFnSjhmU29iVU9WcVZYZVUzeVQ2UWphY01VX2FIVkQ5S2Jz?oc=5",
+          "published": "2026-12-21T14:01:31+00:00",
+          "source": "CEO Economy",
+          "related_articles": 1,
+          "sources": [
+            "CEO Economy"
+          ]
+        },
+        {
+          "title": "Cyberattack Detected On Several Wyoming State Web Servers - Sheridan Media",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWm5iVklBZzJtNWFvMTdfSTBNblVSbTVzRWM4d0FDTXp2RmdKWXNveEJSTzlOTWRFb2l2SzNDd0t1OFY0VnpKZ0RNV3U1dmJTYVFpT0dyLUl0d2NPWnhjSDZKMmhRYTUwRVpMc1o5WjluTjJTSmdsMHRpd0s5WDE3RmxVYUFUeVhJYXE4NUlYaTV5NTByaUw1dTVoT0g?oc=5",
+          "published": "2026-12-21T00:03:05+00:00",
+          "source": "Sheridan Media",
+          "related_articles": 1,
+          "sources": [
+            "Sheridan Media"
+          ]
+        },
+        {
+          "title": "Does CDIC cover cyberattack losses? Yes if your bank fails, but not theft from your account - Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmtQbE1vTWdmUjREaV9jS3VyakdSUDNkbk0zdU1GclN4QWxYNmxCT0NsWGxwc1JQcjBrTDByR2NHMEJlcmZjMDhOcWlaZ1lPU1EzcE91LWJBVlBfWjFadktTSURJMTU4VzVZYUFPc29CN0s5OEYzRXNZUkw1QTBvNkxNOXZsUkxyUC1GVzRTWkpTLU54d0Z0ZkFlcngwd21jOG1lb0JwS2RROTNLbHc?oc=5",
+          "published": "2026-12-20T22:30:53+00:00",
+          "source": "Nacionale",
+          "related_articles": 1,
+          "sources": [
+            "Nacionale"
+          ]
+        },
+        {
+          "title": "Artex Security Tool: What the Cyberattack Surge Claim Shows - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb1dQZzE2Qnc3Vk1LenNVdFJxX1R5UW1CUnd1LU9ia0FMallSWVdwa2F1b3Atazc5d3JBcnFIeFNRYVVnbXFuRGxtNkZDLW95bUpyY2Q3c3djVVZKRHFoLVJSanRrbHd0ZUtKQTVubTlWNDV0X0RZVXhycEM2eTlPbDJVMmJncXhLSS1Lai0zUGJqLUMzVEJnSFJ0U3JWdUE?oc=5",
+          "published": "2026-12-21T11:27:55+00:00",
+          "source": "OrcaRouter",
+          "related_articles": 1,
+          "sources": [
+            "OrcaRouter"
+          ]
+        },
+        {
+          "title": "Weekly Recap: Roche responds to possible cyberattack and Lunsumio combo cuts progression risk - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN3UtRDlqR1lmaVhaLXlZVTYyTkV1eTdqRTFhbmF2RDNwTEZZM25obTJoZGlCbnpzbjlPVVFMZl9JeURWWWd6ZU9qTkNfX0wyeEFkenFjcDZpR3dkazZFaUdRRk5yY1hWUmszWWFDN1ZlMFg4NnlCb2FlLWFCS2x1NzdpY2h1eXp6ZkdFdkVkUTFPNURpNVZHeFUweWg5dWtjZWdsdk9sNTB0aW85aXg3czZXRFMxVWxCa1FtVXl4WWN1c18wV0ZqZURoU3lyV084NzU3cWtEbDVBcFR6aURGdHB2dGNZZW5wNFE?oc=5",
+          "published": "2026-12-21T05:00:00+00:00",
+          "source": "TradingView",
+          "related_articles": 1,
+          "sources": [
+            "TradingView"
+          ]
+        },
+        {
+          "title": "Libya Telecommunications and Technology Confirms Cyberattack - Libya Herald",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UelBCZVlMNWp2VGVISlVpdnpSWU1HSG0wUnhUZWlRc2R6YUtYTWhrRmdMcS1paExPazZ2bW9ITXEtcmVpVWxfWWZDdzk2dVY1TV9wTjFPYUVSSFpYSEJYbWNPWjA1eEdfd0JJT05VN3oxUnhaaVhoRVppMGc?oc=5",
+          "published": "2026-12-20T17:42:00+00:00",
+          "source": "Libya Herald",
+          "related_articles": 1,
+          "sources": [
+            "Libya Herald"
+          ]
+        },
+        {
+          "title": "Armed robbery and cyberattack put Portuguese banking security in the spotlight - Essential Business",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSjdSaHhrVVZrV3U1NmdBMWRUMTAzMTJ4bzVfRzlGUm5FbDR0WnItTVFYdGFuX3VtZElOZ1dmemViZWRpSTJ3ajNmZjd1ZGFIdUhnbk5IcTdWRmJkS1E3TVRVa3h2WGpaS2lXQi1sMkd1dHlzVjMtb1BtUlB4VU43ZkVXdm9PUjhEb3o4TnpOWEdMdzFrSnN2bmVBSGlRU0ppbFFacFhqNEVfUkdEVS1DMzVTTk4xZHBteC0xMDVnZ0tOZw?oc=5",
+          "published": "2026-12-21T12:30:07+00:00",
+          "source": "Essential Business",
+          "related_articles": 1,
+          "sources": [
+            "Essential Business"
+          ]
+        },
+        {
+          "title": "Hong Kong Broker Hongsheng Securities Suspected of Cyberattack After Unauthorized Client Trades - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRUk4Qnp5bkdaTFJ5dUhscDlFcllqUlpnQjhCbWhUbGkyOWl0SmloM21jWkxjRnRyVWUtZHJKbkNpSHVXMkpjTHJacDhLekl3TzdabnI1YjEzTzhDWUsxYUN1MTVaTjFtWnZXcjVlNFJLdll5SFh5c2xUN1Jwal85M04xZ3NNU2pEQnNBam9JS0hoZTdCZFFVWDVpX01hMU5nbzJtcWxoaTF4c0lTa3owSm9kZUhncjIyblltMFc2YV9HczlnaXBORmd1NUsyc0trTVlJMUc1Tnp5cDJTXzU3MUhQRmt6bnhwYjdQN0lOdw?oc=5",
+          "published": "2026-12-21T05:15:00+00:00",
+          "source": "TradingView",
+          "related_articles": 1,
+          "sources": [
+            "TradingView"
+          ]
+        },
+        {
+          "title": "Satya Nadella's AI cyberattack warning: Is Big Tech making the world more expensive to keep safe? - Open Magazine",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT3B6V0NLaFRvOXFlUUhGUUhsaEJOTXVaWFMzSEFoeE9UTV80Ny1HbVdMOXM4N1Bwa3lrTmo4OEJIc2l0UVUyVkpJTHJFX3ZqZ3JKZWU0OG1TU0hMbGFrcFhRVzQ5UjBuXzhLWWtIQktkWUdRTGhMYU10T280bWw0a0o3X0dEQVNMQ3dHLUFqN1hrSWhERm9fYVVmYnFCVFMyN241SkRibjY1dDg0VG15T1I1Zkc2Y3ByTEpYdFppTXVwbXJ2NUtiNkhGbk93Zw?oc=5",
+          "published": "2026-12-21T04:57:19+00:00",
+          "source": "Open Magazine",
+          "related_articles": 1,
+          "sources": [
+            "Open Magazine"
+          ]
+        },
+        {
+          "title": "Riverhead Town in-person services out after cyberattack, officials say - Newsday",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMnlnRlBVNlhhS3RvdFRuc0hJWjQ1aG1PdXc0OHRCUlRZWTU0aWlpM3M2V1NqUHRLbXdJdWkxbEcweUJBUDB3NzFtQ0dYYmFVMjl1WDNKMUY0MzgxY2ktSHlQZXBMMFl6TVZ4bExrWm9iYll5d09IaVgwV0F1OU1EX0luRlgzUQ?oc=5",
+          "published": "2026-12-20T22:35:27+00:00",
+          "source": "Newsday",
+          "related_articles": 1,
+          "sources": [
+            "Newsday"
+          ]
+        },
+        {
+          "title": "Weekly Recap: ORLEN hit by cyberattack and Lithuanian unit agrees €150 million contribution - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNWM5Z0oxeWkyUmFUZG1KcHdpRDdjWjVObTB4dFBUOFJZTUZhTGlETzlsMnB1Z3BrYk01aW9jb0toMzBaNUY4bWp4VkZxWXpQWkRreWVEdDZmanFhTGFKVjVQTHdHNDNsXzB6YTFRSXA0SG9sendzaTZLQmE5d3lneTZYNkQ0aDEyYXBkM29iYjRMN3JTRlY0OXd1U3NlOF9uZ2VEYVZfUVU1a25BS2tRZGRKVjdwT1BQSXZRU3dQdDVJNmU0QVRXUWNoTUg0elN0VlY1dEhVaWFXSjRfZmZNRW83cXg0Zw?oc=5",
+          "published": "2026-12-21T05:00:00+00:00",
+          "source": "TradingView",
+          "related_articles": 1,
+          "sources": [
+            "TradingView"
+          ]
+        },
+        {
+          "title": "Orlen cyberattack disrupts energy trading and fuel distribution across Central Europe - Digital Watch Observatory",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KY3lpUGhvbnpBZUpueGhtRUF5V04tQ3JHZUN6QTAtUG94dEZCZWVpXzNlN29OSmFIaGQxVDhpN01ZMjlrZl9SYzFJQlZLUmJyM3dvNGFyamo5SFRwN0hIanpPUlZRWDJnVDhRN0hTaUUtUkw1U0ZDbDU0Sk5rdw?oc=5",
+          "published": "2026-12-21T10:16:25+00:00",
+          "source": "Digital Watch Observatory",
+          "related_articles": 1,
+          "sources": [
+            "Digital Watch Observatory"
+          ]
+        },
+        {
+          "title": "Some Canadians stocking up on cash, others shrug at cyberattack warnings - Forex Factory",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUtySzR2dW1IWjdyR2xYd1lVeERwRmFwV0t6SzAzX1pFdkpFMkE5dnMyQnJmcEZ1Y3JSdzRmZXUxQkJ3RzdYM2Q3cWlEZnRwMFJOa3BFQVl4SDdWSm0zQloyMERrQWJCT2p3Q0JDQ094UEs3dDUwOFdfYkpSRlh2WXh3SjM3TnJQd0hTMVJzU09YUUXSAZgBQVVfeXFMTWJ0ZjMwUmRtZ2YwcDFVeHhNZ2loZk1aR3p4dWhfd0NnR3hqRmtqRHJvUzhPb2Z1QmpERzZGSVQ4eDNNQnRLM0ZFbUI3YmhGTEdVckZtZGpWZU9jTl9TaWFZOEJtUHhtTFpudkl1VEN4bmhlLUxYQzdGTkg2MzNRbXVtZzBYa1lnT3daeWdTZXFtLV9rOVpuS18?oc=5",
+          "published": "2026-12-21T12:01:00+00:00",
+          "source": "Forex Factory",
+          "related_articles": 1,
+          "sources": [
+            "Forex Factory"
+          ]
+        },
+        {
+          "title": "Woolies hack probe closing in on attacker: Court documents - The Nightly",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd21NUkpyT1U3MjZNUm5jaUdyWjY1MWhWTlpTbWdtc3RSc3JuU2hoUGU1SHZGakZwZTZGa0VDOUhHU1dnTEtTRHVNVjdJSVEtYVBNT3BxUXFMeW9XR2RwOWdvejQ1ZDBiRzlhLTZHbmY3MlRGeENUMlZFcTFSdGpvYy1QR29wWWhJeHhHamdkS0EtUlo0b1hyeDJ2QjZTVXFkYTU1S3FXVHBGS2lqZ2cyUUs5WGVUcHZqbTMtRzZvXzJpVzZER3EwV2RB?oc=5",
+          "published": "2026-12-21T05:37:52+00:00",
+          "source": "The Nightly",
+          "related_articles": 1,
+          "sources": [
+            "The Nightly"
+          ]
+        },
+        {
+          "title": "Portugal’s largest bank suspends online services after cyberattack - Free Malaysia Today",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjYzejBkejF3eDhxNUswMVJuX2pvRHAwRFRzbEFTc19SRHprX3VkMWNDd2lkMHNZRERNd2p0c2h6b2lFNGtqVWFtYTRvcE45bl9fVWc5aTJnZEQ0b3RhN3lpV0VVNFNONTZRdzduSFVEemNOR1dJWXRlWXowU1pxWkFOcXowSFBJZkF3UFBiX3AtclRELTlqc3p4eXoxVWlTLUExVGxMeWNucHVOYXkyelBHeW1sQUQ5eFgtRFlkcjhXMHg1UV80WA?oc=5",
+          "published": "2026-12-21T15:55:16+00:00",
+          "source": "Free Malaysia Today",
+          "related_articles": 1,
+          "sources": [
+            "Free Malaysia Today"
+          ]
+        },
+        {
+          "title": "Eurostar was the target of a cyberattack / Some customers’ data may have been compromised - Informat.ro",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMmItVzBGcU1qa0hWZ3FiOEtWdGNGbEZiaEVULTN5QlgyS193aTZQUi1vdlVUNWstREE5T1JmV3FlREp4TjdGRGNITVZWZ3FTU20zOE9VdnE2SmVqc0xjSGR6dy04OE1TZVdrXzlrWjItT0lLbVJad2tWUkQyVUtFMDFBanRJUmxCVmlEc2FnQkRtSWtJU2doWXNORQ?oc=5",
+          "published": "2026-12-21T09:59:52+00:00",
+          "source": "Informat.ro",
+          "related_articles": 1,
+          "sources": [
+            "Informat.ro"
+          ]
+        },
+        {
+          "title": "Poland tells state firms to boost cybersecurity spending amid growing threats - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa2ZIeDlCcDBmak5xRERXSjBndVZwWF9GOVVYVXBpQnJSX1FORDhHZnRYTFFySmVLSHpUZmFlLXhnZUZwRktRbkUzTmk2bzRFWW9IWVNkdlpkUXl3SThYMlJvb0tqOFlNVWJBSXJuQmlVODlMcTFWY25lZmVHOUFNMjBBX0FYSWtsNE1oN0tSSWpsWTVFYVNzcUFLbWMyWG94YjJDUXdRLWUybmhSajE1S2NoUWRvMnFpUUJwNGZ3?oc=5",
+          "published": "2026-12-21T12:02:52+00:00",
+          "source": "Reuters",
+          "related_articles": 1,
+          "sources": [
+            "Reuters"
+          ]
+        },
+        {
+          "title": "PSU Bank Stocks Tumble Amid Bank of Maharashtra Cyberattack - Rediff MoneyWiz",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRWEyYlpyaDZLVmtacTdQYk5GSVRfSTlTRGFkUWZRRFhYcFYza2dsUTNWa2stZWR6cEN1NDI3S0JkQXVtN0pUSENKTzZTVW96T01XT2x2cGdPVDlMSU5oUmM2dmJFMWhUYXRfUWIyMllDMS1NY3dCUnU3SlptSkVWYUFWcmhzcHBsVlQ2X0c5WnAyYWdROHphRmZSMnVFb3ZoLVdYVU1GQlVrdTdaMUpJWdIBtgFBVV95cUxPcndaQVhGaGZ3WDZubWFFcUpreWRXQzFXeV9kQWt0SUMyU2l3NC11STFfZ2FMVlp6Ym5DRHhxZEJuSXZWejJ0NkdadTVERHlLQmRtQ2lybHEtVzNONkxtY1BRT2pQUmVITVVXZXBPZm1WMkg3Sld6eEpsZ0ZXbmwxYm5MZUY0bEo4VTNsVDVKZ1UtbXRHdkg0Z0U1LXM0UUR6V2lUeWdkcGtnakQxQ19yeC1oc2hvZw?oc=5",
+          "published": "2026-12-21T12:00:00+00:00",
+          "source": "Rediff MoneyWiz",
+          "related_articles": 1,
+          "sources": [
+            "Rediff MoneyWiz"
+          ]
+        }
+      ],
+      "count": 90,
+      "raw_article_count": 100,
+      "count_is_sample": true
     },
     "weather": {
-      "status": "error",
-      "error": "HTTP Error 503: Service Unavailable",
-      "articles": [],
-      "count": 0,
-      "raw_article_count": 0,
+      "status": "ok",
+      "error": null,
+      "articles": [
+        {
+          "title": "Severe weather, possible tornadoes, forecast for MS before Christmas - Biloxi Sun Herald",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nUDZfeVlUUlhhVzd1SWJoNWJWMTBscE45cjRyT1dVWFYyZ0JqRlRRZG9QRXZHWmltY21NLXRkUzdLdEktWmRTeDFXV2M4Zll1bFN5cmNycEs2X0JRc2tUVnRUWG1qZGJ0aUIxNUZ5RjJDVEhuWUx6VmJR?oc=5",
+          "published": "2026-12-21T12:05:55+00:00",
+          "source": "Biloxi Sun Herald",
+          "related_articles": 1,
+          "sources": [
+            "Biloxi Sun Herald"
+          ]
+        },
+        {
+          "title": "Greece issues severe weather warning as heavy rain, thunderstorms and gale-force winds set to hit - ProtoThema English",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQckVUeU1iZVJiSjhlc2lmSDdCMXIyT1pCRDNWN2NOUHJCVXpfUWIzWEtTeDJWbTJBTUNNVDdDLTZMOWxhX3oxWk9qZUJ1V1hoR1lPVEhEQnVJS0xfajBWcGdnYmp3NklIa2ctbDJlWVpGN041T2VGUDlJcE9nTHdhLVhERDlINGd6b2tUNDUwcG82MUxLZnkzdmhfaE44aC1JR2RURkNNMXlXUE93b2hnLWNEY3d2RmZtX3ZVOG9ZWmxyZ3M5N0JpQmF2WHVKZw?oc=5",
+          "published": "2026-12-21T10:02:59+00:00",
+          "source": "ProtoThema English",
+          "related_articles": 1,
+          "sources": [
+            "ProtoThema English"
+          ]
+        },
+        {
+          "title": "Severe weather warning ahead of Christmas - The Citizen",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RbE9objBDOHBlXzVwR01nN3hwajZEalBJRzRyYjJheUwzcHhidTNvYnZSTnhaeXo2Z29XWmVqQllfaDRXU2ZuaEZyc05kRXphOWdnME9wY2xleFJTOVZEVkdYZDhKRk9SNU15VFJqdzcyUV9UdFVvNkpweWRKUQ?oc=5",
+          "published": "2026-12-21T05:05:33+00:00",
+          "source": "The Citizen",
+          "related_articles": 1,
+          "sources": [
+            "The Citizen"
+          ]
+        }
+      ],
+      "count": 3,
+      "raw_article_count": 3,
       "count_is_sample": false
     }
   }
