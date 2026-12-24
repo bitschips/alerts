@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:31:22.949779+00:00",
+  "updated_at": "2026-12-24T14:31:39.253666+00:00",
   "source": "Google News RSS search",
   "window_hours": 24,
   "categories": {
@@ -16,69 +16,99 @@
       "error": null,
       "articles": [
         {
-          "title": "Blank Rome Welcomes New Business Litigation Associate Pedro Ramos in New York - Blank Rome LLP",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2JCc21MZlFLRHNXS1BpTGxGVXh6c3NWektvWVlNUG0xcEFwSy1uVEFWSG5qblRDX3NOQ19tYXVjdlBaRWtTN3hFcWVfNnpwMDEyT0JJd2VydUg2NzBCc1RzSUV5VFBDZXJkX1I2SUlMM3dGTXNvSWtLakNxbXpjTjJDS2dJT0ZzZVVpZzdscm1LcjNYYVV1TW5laUlWSllQRjgycW92TVBJdDhwUUduSVN1czdkZW9ZRmxFdg?oc=5",
-          "published": "2026-12-22T23:15:40+00:00",
-          "source": "Blank Rome LLP",
+          "title": "Grand River Health CEO faces civil protection order following alleged workplace assault - Post Independent",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcFBzU1B5X29ueHJlTHYtM0pkRzhCZ1o1Vm9PenhfZ2FTbjdKeDVaZTh2dTFVdXFKcWozZ1RkMm9fVVlHMkVYT250U1N1MGxMMkdKb0JXa0VIMVRXanFjY2NXcGFWUzFnZWdEZGZzWUd3NXhrc2dNREpNNHV3OTROQm1zMTJwNEFTNURRWHFDN0ZKYnZtVXFMSWhaYUlOZjRWWEFYaDlMQ3Y5bHg0bXFGaXJFVDFiUXRRRHhxRU84S3g3YW8?oc=5",
+          "published": "2026-12-24T00:30:35+00:00",
+          "source": "Post Independent",
           "related_articles": 1,
           "sources": [
-            "Blank Rome LLP"
+            "Post Independent"
           ]
         },
         {
-          "title": "Vélez-Málaga opens applications for Civil Protection volunteers - Sur in English",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc0k1OFJuY1NNZnpUN1o5aF8tSnYxX1VSZzRBVWJVaU1LMUtBMkFKNlduWFNtSFJDT3NHcHNqczROQXpoQ1FXOEY5dUx4VEtfWC1vWDBVcFpvVUx0cHFxZmhoeFFrbzVFQk1feUFkaVRubE5CQTRUU0dLRVBvaUZDcU4yaVl4OFN1TXQzamtrLWFnU2tHeTFmd2M1QnhYQlU?oc=5",
-          "published": "2026-12-23T05:30:00+00:00",
-          "source": "Sur in English",
+          "title": "Juárez Civil Protection Department prepares for a drop in temperatures tonight - KVIA",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSkV0V19zaWpuYWYyV1lEcXcwRGR0RGswY3V6NHlnd2xzUDBTT2ZFa0FjWV9tSDRPVmo3X2hPUXR0cTRQMDgyRWdXMTZhYkJvN20wcDNOSUh6emFaNnBIYnFwWGdDRW8zQ0JCU0tzQnBVSUpGdG5UVWVRdFBrQmh1QkNMNTFSODV1RGltQTgxVkRkaEpFdEQ4TTFZRFdFTlNnTmd2VXAxUE0zZmtqZmFWMTNB?oc=5",
+          "published": "2026-12-24T02:55:25+00:00",
+          "source": "KVIA",
           "related_articles": 1,
           "sources": [
-            "Sur in English"
+            "KVIA"
           ]
         },
         {
-          "title": "90M€ awarded for C-5 Cercanías Madrid tunnel improvements - La Voz de Madrid",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnBOY3pPaDhieHdWWXY0S01iZW93dGs3bEtUc2ttZ2hGN05UVlAtX0J6QlZ4aE5qY3BZUVpyVnNodjE5MFUyS2JJdklOZTA3VkZQQldGeVlnMTVKT3kySmdxOUMwbGFUYnpXdDFfZ2g5NWdMaG1BRXF1ekhwYmdvYjEtSy1hb29kc1dfQ3Y5cnFhTTlPRTdnampuTUFGdS1sVnZDdFNmMC1KNGQ3VDBROHlydFQ4UQ?oc=5",
-          "published": "2026-12-23T12:29:52+00:00",
-          "source": "La Voz de Madrid",
+          "title": "‘Dangerous and life-threatening’: Alert tells Fairfield County residents to seek higher ground - Stamford Advocate",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbS1OTkQxU2NpVzhpUXNsSXNBbUs1RVR2LVBRMjFRQjdBcDl6MkdoR2MtMXlWUmNxNnB3RDZ6THBXdnY2a1NYVXNlNHFlOXJJWnctcUk1b0luSjlKNU11ZnQ1X3ItWHJrUVlSelJmUE5seEhBamlhNHkwdDNHdGhXWlJJaHNra3VaUHduS1RQSnFNRHB3VkY4aktiS1E2YnE0c1lxTDBQVkF1SFhsUE1IZg?oc=5",
+          "published": "2026-12-24T14:26:05+00:00",
+          "source": "Stamford Advocate",
           "related_articles": 1,
           "sources": [
-            "La Voz de Madrid"
+            "Stamford Advocate"
           ]
         },
         {
-          "title": "Figueira Champions Classic introduces pioneering GPS tracking system to improve rider safety - CyclingUpToDate.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGM5Q3JzT3hkREJ5SU4yU1FOb0xjWU9Pd2k1NTZoSnFacjZMa05oSzlHOFJzZVA5cjJNRzBjU2dMdEhEN1c1cEk4QUhCckVwSERGYkFFM0d1Mzczbm1nUzZ2UjNHanNTQkEwd19wU1RYTVBOYTllNVU5bWlXUkV3NFVwdm5hbUtzTE5feTh4U2hNUy1KM1d5MFU0U1dubmVSRTJnMW9hbk1TZTRVWUVSNld5UUhndkRQeVN2dHUxT2h0OWtERjVZ?oc=5",
-          "published": "2026-12-22T20:15:00+00:00",
-          "source": "CyclingUpToDate.com",
+          "title": "Turkic states institutionalize joint disaster response cooperation | Daily Sabah - Daily Sabah",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQemZqd245aVJfVXZyTTBnaFZxeTVQeU1qbjZ4elhXVi01clNmWFFnOGh3Z29KR2xZZ1dDeUc3cFNyVmtTSzBIM3BhYW1haEhRaXlaTlhaTl85Q2RBSEVMbFNrOHI5UjlOZG1qR2lLNXFzUDJaUjFVZjlsWS1kT0FTa1ZUZ1ZJcHRQTVg5X3UyQXVsMDB4Z3RMYVdLVk1JdkRkOFUwdlhzQ1ZkbjN2WVV6V0x6QTHSAboBQVVfeXFMT1d3alBTTnJwbTg0WWUzTUg5Nm55b3J6ZHRsVkREVWJpeDdZRnU5M1BnTllEWW53N2ZQRnJlNm41ZDAzRHZQYlFMMjJBMnBnUlI2R3JvcVdBT2cwME0yVXFVWEpvNEpEX2dhUFNOVTJLUFNuX0N2eTN3Z0ZYM0w1WExMdnRfSmN4RDlYRDAyWTR3R0w0MGxDQWRUbjczMVNIcjJ4cThKMUcyNkx3QU41Zm5HVG1sT2lVTFVn?oc=5",
+          "published": "2026-12-24T08:40:00+00:00",
+          "source": "Daily Sabah",
           "related_articles": 1,
           "sources": [
-            "CyclingUpToDate.com"
+            "Daily Sabah"
           ]
         },
         {
-          "title": "Australia issues emergency evacuation order due to extreme weather. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUFlsNFBETnVPakJDZUpGQWJBRThpSzh2SDVyeUg1RlVrLUN1MUNWeFpub1JFUjgxalhYemdMbzZrczJGc1lJWWVUaWFJcHpiRlVMUlJfaDNyMXlMSm5oVDRQLTdlNEVGYXlDUkNZcWZQaFhsS2RTakoyYklzaElUVG05R2V6VnlLbHZ0VGhB?oc=5",
-          "published": "2026-12-23T02:59:14+00:00",
-          "source": "Vietnam.vn",
+          "title": "Emergency alert as evacuation order issued at building on Capitol Hill - AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnk4aXVLWjRKa3ZnWFhFUUZtYjljZHkyVXNXbldPTm15bi03Vm1aOFNWOVpmN3R5MXlzX1dKeURJajV0RXJVS1VFS3plOVJZbFY4YXZFei1Ydkk3MVNybTRtTjRldjlONVdmVzlIOFltSEozWjE2eDNWMmpHSDBVd19DVEs2WEFnMnI0?oc=5",
+          "published": "2026-12-23T23:46:08+00:00",
+          "source": "AOL.com",
           "related_articles": 1,
           "sources": [
-            "Vietnam.vn"
+            "AOL.com"
           ]
         },
         {
-          "title": "Civil Protection issues warning over rain, thunderstorms and hail expected this evening - TVMnews.mt",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjdaUlUwSXktWnhsLUNQV1UzektlSVNPTUhtYnE4eUp2LUd5WUNmUDNBQTRyeGlPUVA2S0NHYlM5RC1TQWtNTlk1dTdUWmNGWnM3Z2h6aVQxUTdvc1MyLWwtRDNGSWZNSWtIVVl1MGM3UHpPZFlpblRySUlrd1IwZV94Z1NuMmJuTEl2eFFhTE9qODl6Z01mUDRzN1lmeWhtZFlZVGpqaGo3X0dSdURLNzUyb04?oc=5",
-          "published": "2026-12-22T18:26:48+00:00",
-          "source": "TVMnews.mt",
+          "title": "Saving lives from above: Kazakhstan’s AI-powered rescue revolution - Qazinform",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRGxiY1NDRVRrNWpYSlFJWmtidi14eTlXSkFJektZUFE5dG9TSUtXSU5HM3BMc21EUUhQZk5veHFSUldMZU9zXzAzSVJFRUFUS1htSXpBc29CbUNKR1hLSmh0Qk5rTXRsS29VeUxKZkpLNm1WRHQtcEdsVlFjTjgyRTBOYTdwZE94eTVDTXZ5TDY1b29pSXJTdzB6eXdMNDjSAZ8BQVVfeXFMTWc1SFlJbER3UDZXMWxxaF9NQ0lYNXJTYTJicFdmYkhPSVFJN0UtUWZudDRhUGEyeU5kazRES1k3TlJOT2NkNjhFSXNySHpTV1d5WjZfdXZINlExcEVkV2lENUhZSHU5a2NmTllPc0R2VTVlcGVQOVJfWWh3ajdoU2xfZDlrME85LTByTWRpUmdKLU9qMWJ3N2tmN2dpeE9V?oc=5",
+          "published": "2026-12-24T11:40:02+00:00",
+          "source": "Qazinform",
           "related_articles": 1,
           "sources": [
-            "TVMnews.mt"
+            "Qazinform"
           ]
         },
         {
-          "title": "Querétaro Evacuates 95 People After Flammable Substance Leak at Illegal Tap - International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91cUU4WVdJNEl1Vjc3S1ZaaDBpbFZIZUZLNzRMcE9PM001MG03Y3U2eEJOYlpyM2hyTlFZTUREOHdqNXpfOS1Ma01LVzRvT2Q0NWZDczc3TlFoZ2E0Mk9qcmtDSU1xdkNRcS1r?oc=5",
-          "published": "2026-12-22T18:34:36+00:00",
+          "title": "Raging Utah wildfire prompts evacuation as crews struggle to contain it: Officials - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkJ4VFA2b3VHemYybGlvaHl2VkxXZlQ3RkdrOHNHNXBLWTRfaXl3ckFtTE1oeXFreU1MWkZjbjB6cFgtd1RhMXdTdjlkUEY2VmgxNUVEMEF4ajdfM2NPME1JMlc0UkFYVEdKX1RKVDdnLU51S1YzNTJWM2FLTGt0bkN6aHNGaDBVaHlTRURjcjRTX0NzbUlWdnNzRTJvZXFESmFzVGhjV1IyQdIBrwFBVV95cUxQSWw1RVNPemdWVmxCNHlPU2FWSUJQVll4Z0YxOFJwQjRiYnEweDhmbHBqRnhPQXBzNDNpbTI3UGs0YWt4RlJTZFNQNkhYSVIxMmFMT2J6T1NqRDVoY2F4c3UtTTg4bXhwYng0STBkVWtFSkJORmZmUGRqUHE0Q1psbU1HVVRnN2tqLUlWNnJaUzU0bnRIU1BZZW5NUnBNSmJPRGQzbEtFbExzU0l0UnNJ?oc=5",
+          "published": "2026-12-23T19:09:25+00:00",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "related_articles": 1,
+          "sources": [
+            "ABC News - Breaking News, Latest News and Videos"
+          ]
+        },
+        {
+          "title": "Futaba evacuation orders partially lifted, but too late for one family’s home - 朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZDF1amZ2SEFzTnBteWVlMGkwbVQ1NHgyV19nWEZDWU9KVXlRT0gydjNOVTNxT0FZZDNfU091UlhadkVwYzRMVnVZNUlfd3FXM2t6OVRuQ1JubmxEOFE?oc=5",
+          "published": "2026-12-24T00:50:26+00:00",
+          "source": "朝日新聞",
+          "related_articles": 1,
+          "sources": [
+            "朝日新聞"
+          ]
+        },
+        {
+          "title": "Update: Flash Flood Emergency Issued - Wiregrass Daily News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUnlLenRLT0JUN1lmVEtXcC1ZNk5JZ3V0djRYX3dLUmNPSFpIenRCendCSWJVSm5YWUZiNVpkWmg4Zkk1YzV5ODlnOUlhMDNTT2RsYV9aS2xLb1kyX0hPbXkxRUIwZl9nZWpxWUpLdjc4Wjc2cDlIelpNZUF6ZFMzQlFsNnFMNnU4VjhreEVHZG9Fd01iNFdyM01rWGRudllKT0pBV2xfYWptZ3c?oc=5",
+          "published": "2026-12-24T09:06:27+00:00",
+          "source": "Wiregrass Daily News",
+          "related_articles": 1,
+          "sources": [
+            "Wiregrass Daily News"
+          ]
+        },
+        {
+          "title": "Frozen Christmas in Chihuahua: Temperatures Could Drop to -13°C - International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4teDBWN0tlaEw3SU05VkxqUDI4SFZrREVNb1R4ZmNYamU3LTRoSTZTTmpMZUg0bHNQMzhpcjVkOEYxWEV5NEVRZklfU2Y1STV4MzhrNHlEMkIwejZ1NF9kdlZjUnhjWWxhdHN1c2xn?oc=5",
+          "published": "2026-12-23T23:26:36+00:00",
           "source": "International Business Times",
           "related_articles": 1,
           "sources": [
@@ -86,30 +116,61 @@
           ]
         },
         {
-          "title": "MC Alger Supporters Arrive in El Tarf for Medical Care Following Road Accident in Tunisia - الإذاعة الجزائرية |",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85VFZhSlowZThnVzlwZkxhbnBoT3MzOG8tV0hpRWdzXzk2bkViUmFGa0hCam1fUm1LejRRZG5NSkJEM2ZIdVBtRW5XSzZMcjRiZTVzanBB?oc=5",
-          "published": "2026-12-22T20:05:57+00:00",
-          "source": "الإذاعة الجزائرية |",
+          "title": "King Tides Bring Minor Flooding to King Salmon; Humboldt Officials Brace for Christmas Eve Storm - Lost Coast Outpost",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSjBWV0JxWEJrMDBOZTNJT0pKXzdHaWVnYS1kbFJ5UU1lVGY2S3hpZDdyYXU5b3JES1hpRm1QYXRfZVlmSFBaeEoxVWRMdm9tV204Z3VIV2J4X3A2M05CNXRRcEhjUmozdkR2TVkxV2xlRnZiR1BELWVYSXZwcUFqQmtGNV9iTjFyTHR2djRCUnUyaHF6STVZ?oc=5",
+          "published": "2026-12-24T00:26:00+00:00",
+          "source": "Lost Coast Outpost",
           "related_articles": 1,
           "sources": [
-            "الإذاعة الجزائرية |"
+            "Lost Coast Outpost"
           ]
         },
         {
-          "title": "Orange weather warning issued as heavy rains expected - Newsbook",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaC1jZWRadDZEWXZjNnlsUmVYc3dXUnpsWWtYTTRHNGFzdTVjYmduaEcxdDVIeHdwWk9YcGZGLTBmS0o4dXVjeXoyWlNsem8xQ1BwUDRsSHJoYjNBLURLNEhpLWZpaUYyLW42TXRVaVFnN19sckR1YXU3LTdaWnRxQ19BMVp3WjNw?oc=5",
-          "published": "2026-12-22T17:05:44+00:00",
-          "source": "Newsbook",
+          "title": "Woman and dog rescued from kitchen fire in Santa Luċija - Times of Malta",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONDNSMXV1aUs0bk5ZcnlUXzRtQUxCQ1RwTXdpTjQ4MzI3aTNrb29pTFBPZ1VOeEp2UlRKRE5neUZRMFdaaGNqajI3dlA5dHdGeFZsNW1nUmNqaGFhQWZVdGl5TUpQY3J3WXlSd011THdWREs3RVFGQVhXUnBSS1NCX1lJSG52ejd4bmw5Zg?oc=5",
+          "published": "2026-12-24T10:20:00+00:00",
+          "source": "Times of Malta",
           "related_articles": 2,
           "sources": [
-            "Newsbook",
+            "Times of Malta",
             "The Malta Independent Online"
           ]
         },
         {
-          "title": "UCPM and CEMS activations for wildfires: 2026 season overview - DG ECHO Daily Map | 22/12/2026 - ReliefWeb",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYVR1STFBOTZ5bzRsam1Ic3VjN3lKVmRqM2hRZFVJNEhOUzlrQzIzZ2N5cHI5OEd1UVNlenJOQUR0OEJiSHVHOGJTcF9fQ2QyRDZkZG1kdE11OVBsR1NwSDROVlRHM0p3djQ0QU1TSmdVLXdkYkczSjZ5X0RCb3hPMGF0cmNRMVg5NDUtWktRN25tc0hLMTB4ankxY29pZy1ER0xSVk5DOFRjM1FvOVhXazVmVHR4Zw?oc=5",
-          "published": "2026-12-22T15:17:22+00:00",
+          "title": "Capitol Power Plant evacuation lifted, reentry authorized - FOX 5 DC",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaUlvX2ptU3BuYXRmMEpTeWxlUC15QXdJeC1xdDMxZV90eEhHV3BzcldUZzdoR2NaZEQ2Y1JWSUZZTVlILUFTWE9uRGh4S3M5TG9Za1kybTFfV29FR0ZEcHB1NmpzMGg2SG5wODRaLXNVVG1LYmYxSnc2bEJVN2RZNVp4bjFFc0tG0gGOAUFVX3lxTFBySXRZV2xleEx2cTJteGhkU3pxMFVnYWQzTnZHdW9pRUF3V3gtMmYyZlFFb2RkVXFKZnliZnRRQkJaNms3U3RMWWQyempSUk9QTHIyVUthdEJaanlWVTFoLXN5WjlJZFVEbWJobHZuV1FQd2pKOTIwT2JZcE1fRGszVXB6eVdvb3pScUlwWXc?oc=5",
+          "published": "2026-12-23T17:57:47+00:00",
+          "source": "FOX 5 DC",
+          "related_articles": 2,
+          "sources": [
+            "FOX 5 DC",
+            "AOL.com"
+          ]
+        },
+        {
+          "title": "Flash Flood Warning issued December 23 at 6:52PM EST until December 23 at 9:45PM EST by NWS Tallahassee FL - Forth.News",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpUWZlV0NiVFd1V05lY1VqYTdVNUJkZHZfQlV5bVplUkFxWTlJNms2WkU4YkhsckpiM3c1T3RXN2dnMjFGcTN5NnNmNS1jd3oxT1NYWUhjSTA3SEdGR0szMTVjZERLODg?oc=5",
+          "published": "2026-12-23T23:52:26+00:00",
+          "source": "Forth.News",
+          "related_articles": 1,
+          "sources": [
+            "Forth.News"
+          ]
+        },
+        {
+          "title": "Bus accident leaves 13 dead and 10 injured in Mexico - Myanmar International TV",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVU5kNGNUTWN0a0JkRUk0clpoWm90RWVtVS0wekVqUHR1Y2JJLVdvX2hHNjlIai1pWUtpQnlVcmJaaEF1cHY2UHNzRG5TcWVaMVFpa09hajFtYWRXZHBmcEVMREZtWmNBWlpVcFBGUVgzZ3NHMllPQXlqc3VscTc5Yi1UR2FqRElz?oc=5",
+          "published": "2026-12-24T10:41:14+00:00",
+          "source": "Myanmar International TV",
+          "related_articles": 1,
+          "sources": [
+            "Myanmar International TV"
+          ]
+        },
+        {
+          "title": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 23/12/2026 - ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMTdXQkRSQ2NVOXBzMUtjT0Jrb0NaNHdsNmFzMUVKaTlCWUI1UUJTcmtyQlctdmYxT2JEQVJCUk85RzNGVkRqaDkwYk1lSGxILVphamR3blk2dF9GWXFnZnpONV83OVAtQ2lHdHhLcm82dW4xSFJoVVExbjhwVDl6WjYybzd3UUlUZmNFNEdFZnBTeDkyaGZ4eGtPM3FLS01lX29iSmVEdXlaUWFqVU9tN3ZB?oc=5",
+          "published": "2026-12-23T15:17:22+00:00",
           "source": "ReliefWeb",
           "related_articles": 1,
           "sources": [
@@ -117,39 +178,139 @@
           ]
         },
         {
-          "title": "Haiti - Diplomacy : Who's Austin Kenneth Holmes, the new United States Ambassador to Haiti? - HaitiLibre.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM3Y5VGlsMHRsNU1ITGp0dktrSHU3ekZvTHpCUlQ5QkI5a1RrV0tzQ0F2Yzhvb1FnbDVFQlU0REZsY3NDc2paQkgzbGd1UmZPeTR2OXBMMUZzOHZsV3FTQWtpam40MmVCSW1WbHQ3MVEyQm1nQlVBcXJTVXN0VVVWT3AxdFpHRVNpRXY1UGRkaVdrSGZwemJ5NWpCN0U4OGxzVlNWemlWeFJtX2V5SG1UVHpRSHFLbUpVSWFNUFI4M3ctLTZRRTZ2N1loOA?oc=5",
-          "published": "2026-12-23T13:17:52+00:00",
-          "source": "HaitiLibre.com",
+          "title": "Tens of millions of cubic meters of rock may be moving above an Iceland glacier - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeHRqSjZ3RldVQjJfdXNfSEJsMUR3SWdwb2hLZ0NDa2FtY2xmSEJaSVF5dFFTaEpnZDAwUGFYWnBxZURFZGJfd0NOVk9RUS1tbGJUOVhkX19sUEpUQURiQTFHU253TUNveHd3M0ZRalBnVF9GV0F3d05VOGV4VmxZU0tqR18wWXExb0EzUVVteUZHdWgt?oc=5",
+          "published": "2026-12-23T17:20:00+00:00",
+          "source": "Yahoo",
           "related_articles": 1,
           "sources": [
-            "HaitiLibre.com"
+            "Yahoo"
           ]
         },
         {
-          "title": "The government sets up a humanitarian corridor in Carrefour, announces Emmanuel Ménard - lenouvelliste.com",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQi1XX1FrejdDWThUUm54Z2ExUDZTNWZGdy16Rm1STjJldFBiQXlZMER4bGZvRmZZaS1xUmFEeUg0UEhtMy1HTGVlUGlwZVJkRWRFRml2djdrMkZjb1hkT2t2YW8yRDZQdEM2NWpiZE9zc1R6RDlfTm15bzBaVVl1SzhtQXlRSnQ5MGxwejFNbE9Rd2xuNW11ZzhjcXg2YUJuQ3AxRlRtTDFFVF8tVi1scUR3Y0x6U0hhaUxBOVN5c1JYODhEbjVERg?oc=5",
-          "published": "2026-12-23T02:57:20+00:00",
-          "source": "lenouvelliste.com",
+          "title": "A million Catalans live in areas at risk of flooding: is it your case? - Diari ARA",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY2hpTEVheWRCaEVMRVJQaFVoOVhKQzBvb1RMaU1XSDEtXzNZSlZMR1Q5U2pLeEFwUV9xb0oxTkVING9qWm5uWkpHeWE0ZU9sT2gtbDNTaFhxQXoxUzVSbUlrSUtGSkNsT01pd01XbkRJVGU0ZTR4RE9qREsxSlVuOGg5d21obU5idXV3enJtOEdGQ2VYOUFCbndB?oc=5",
+          "published": "2026-12-24T07:48:48+00:00",
+          "source": "Diari ARA",
           "related_articles": 1,
           "sources": [
-            "lenouvelliste.com"
+            "Diari ARA"
           ]
         },
         {
-          "title": "Car overturns near Spinola Bay, causing long tailbacks - Times of Malta",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMVhPV3Jqc1VLUmtId1lDRXVYSEE2Rm5xM0NMNkItVnhjRk53QUNpMzYxaXk0RmZ2eDZCMWpCV2dTb0NraUpVcHJBaUU0bEZOZXptd0pzNkY5ekpwcVdLdXhFbFBqbHBlTzZ2LVhvVjJaaEQ3UGhJMFkwZTFSRDJyQnlpTmRvMnhn?oc=5",
-          "published": "2026-12-22T15:18:00+00:00",
-          "source": "Times of Malta",
+          "title": "Flash Flood Warning: Life-Threatening Conditions - Wiregrass Daily News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdEhQVkJURmhQZmZYRUViR0ZUQ1hodE9NaHJic0x2ZkNXTTRPdHRvelRtOFgtMnBCX1Rva0NsXzZDbzNuN0NweTc4ZG5pTmR1b2VQblhyTndORU4yX3RpZFJaeFJoQzJWQ2I5d2ZWUk9HZDFhZXBncGR4aXNSM3pRTU81bkQxYlBJMjVSdFduX3pCQnZabkFZRlRaVEw4SVdkaWlvSUR4dnFtZ21ZaFI1dzZ3?oc=5",
+          "published": "2026-12-23T22:08:47+00:00",
+          "source": "Wiregrass Daily News",
           "related_articles": 1,
           "sources": [
-            "Times of Malta"
+            "Wiregrass Daily News"
           ]
         },
         {
-          "title": "Senate Greenlights Campi Flegrei Emergency Decree - Il Mattino",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX2t0MDB0T2tpdXdYelVZdU1LcHFhc3ZPcU40ZVRLY1d2MW9xazRYYlRaekdlTVZ0dmRMb05vczJ3djBQN1ZISFBxOWFKb1BaME5GYWo0eU4tM2QyMFBIdk5FeV9MczN5OXNNUzkzdDVqZTlpdHZtSkNsYUdvVzNOamRkUTJsWUJ0ZVhlcWNXc2FyRzdt0gGaAUFVX3lxTE10N2M4MS1talhNbWNtd2MtNVpTcVBYa0R6elJrZE9rM3VzM21BR0xpUS1JTFNNNENRMjhVTkdsT2pCb3M4aDN4V0wzRkhRbjdMREl5elBsbjJ1SXFTMGpWMUVtaXd2Ti16RFZlVVF1WU05cGhzc3JOVkJPSG5iTG96LWsyQWtvSnhRZF83OExSejRzTWxzX0hVdmc?oc=5",
-          "published": "2026-12-22T18:45:52+00:00",
+          "title": "11 Killed As Minibus Crashes In Mexico While Trying To Avoid Potholes - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOejBBcHJVX3ZSeExHYTlMVWN1ZWotTElpSklkWGdncVl3NVo5aTBqTVk0eHB0c25WSzdmS1h6YXNIQXZ0ektGZEhNQkJjMURmWkhDNzZ0S0FrRXVoeWtaMW44Vm14UW1VbU1CNnh5R1BDZThYa3RRcEltZTluT2xFamNXLTByZFQtSXVQZVRvX1Rhd1JjbVFmQkpaRXZISEdaclBTb0VBeDJ0OGtqbVJma3AtZllxU2hVWWfSAcIBQVVfeXFMTTlweVItcUtDZFgyWmt5SVgxd1ZFRGZkcjVrQmI5QzRFRzN1ejFEMzFSRE53TXk0MURVNGs5TnZoeGlPWFRoUWw1Q2YtUXhlRGZtTzJjVnJ1dFVrMVpyZHUxeU5PUUxaeXBwcnhmQ05NNVc0XzNVRS1kQk1iLU5UUDBLcHVkNVNUNFlrU0l5ZkFJWlZxYWRoeE1zNGg3SnFXLXRwRTBRYnVMTHZqeDZrd2RaMlJfNXNrOXFZM2k3d1FWa0E?oc=5",
+          "published": "2026-12-24T02:55:10+00:00",
+          "source": "NDTV",
+          "related_articles": 1,
+          "sources": [
+            "NDTV"
+          ]
+        },
+        {
+          "title": "Despite the war, Ukraine joined the 19 countries that helped Europe fight wildfires - Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjFZUTJ6cl9IdW9IQ1FEY3dnTVZadDFIRWpDTkFTUUd2dEVRZFNNeDVHUU5VUDhvQ3Q0Z1IxLXh1a0dhejZDc1hIMVVzYTlNZktNUkZXRTQ5cWp1aWdwUzdPb0J3VWtnSkZuUFNPVGJnTlhXcEVaeUFDTHNvM3JGTE9NbDR2aWtvRXhUTGplR19xWXV4WTV4LWU5ckhtaWlEX3lsTkVQaHbSAacBQVVfeXFMTy1OdHRqQzNGMWdvazU2a3FQWC1jODNtekVqeXNWVWpoQWhYY0JIVHp4UGE0VlV6WnFzeTVSR0R3amdmVTMxYWZiems5dUEwZXdRSkJsamNrMnpVRHQtNVd5UGE4eUJFWFNtOHdTNXptQzhFZUlQTUdjbXpyVnZ0TE9hTnV1aERHc1VVWThsR1huUzVWZmNHTzhJbFNiNDVVSkYxTkZBUUE?oc=5",
+          "published": "2026-12-23T16:19:58+00:00",
+          "source": "Українські Національні Новини (УНН)",
+          "related_articles": 1,
+          "sources": [
+            "Українські Національні Новини (УНН)"
+          ]
+        },
+        {
+          "title": "King Charles ‘Genuinely Worried’ About Prince William Taking the Throne — Insider - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc3dqVm4yZ2NaSVJVWWZmWWlWMW1jczdRamwtd2R3TjhhdUlKSmd4RlRLdjd1X2dzdWE4V1hJLW1pQlN0MXdyZzBkTHZ4QWlSUERjZllObXRKZkNCU1dNUzNRRTlVZGhCTy1LSW54bzNscFV5TWJMUDRoa2x0NWtTUklxSmtMdUpVZmNQV3h2RzhWUlZ5c0xmTkdyZlNmdnN2VzJxbWNNS3RsNklUbHpRSFZQV1BfUkFCeXY1aExvRkJqUGJaRlJCb0MzYy16R1NqbHFr?oc=5",
+          "published": "2026-12-23T15:07:32+00:00",
+          "source": "NewsBreak: Local News & Alerts",
+          "related_articles": 1,
+          "sources": [
+            "NewsBreak: Local News & Alerts"
+          ]
+        },
+        {
+          "title": "11 Dead, 8 Injured in Chiapas Minibus Accident - Ratopati",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObTNnWEhPb0xwVW1aeFJkNERzaGs3dkJXODZmY2oyZk5NMGJNUVdVZ0MxYnVEODFWMnZRa1hjYWNyeWYzeEpfWHQxTWxfbGY3QS1YbkZfNUU3dGRXM3h1YTVwdjhtQjN2c0laODZmWlJHZUlrLU1SQTJvQVk5T2NqZm1vaU1OQlFxamN6WE1faEhENW5P?oc=5",
+          "published": "2026-12-24T04:29:50+00:00",
+          "source": "Ratopati",
+          "related_articles": 1,
+          "sources": [
+            "Ratopati"
+          ]
+        },
+        {
+          "title": "Road safety observatory issues alert for motorists - Nessma TV",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeHlSYTQ4V3ByeEdhZEJBeElMcF9YSEcxU3ktRHVISjVVbThlbE5hSVU1OGJIMV84RW1iSGF2ODRrNlZUaWlYQ2VQNWlKbU03YWZiVTRfRTNmSG5pbUY3WFJiRlBKQU9FR0FQRzNmVThIVmJBRzgyVEYzSGRSRVNSSFZuSFU3UVdxY3hNQzBvcXNKZktDNkVhTVJpRdIBoAFBVV95cUxQUF9OeXJUdGVsZGc0ZVhYZm40dGlMU19sbFJySWk3b1RjWWJLVEpXcTQxdkRjemF4MjdsYUJUV2RCXzZkVXF0eUZsV2JPcFJTVFh0Z2RmNkUxQ0NGQ3ZzTzV1YUpFUDIyX2RhOWVfQ1pIeDdIUk04QWlzUGNfOGlMTFd5N3UxSk5PamJMbWM2NGtPNG5GaWNtWEM0S3pOQmVO?oc=5",
+          "published": "2026-12-24T09:19:00+00:00",
+          "source": "Nessma TV",
+          "related_articles": 1,
+          "sources": [
+            "Nessma TV"
+          ]
+        },
+        {
+          "title": "13 killed, nine seriously injured in Mexico minibus crash - Report.az",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjM1T0lqNm9zX05XNWFzREZWa2h5WHg3b1VYUUN5RHdHMTZWXzhvX1ZHeHJ5REdxblhnTWFfWDM1V2t3MERhZUxxWHlOemZqa241clNrbTN5dy1zRE5xMDdWS1B2eEp6azdvZ1d3em8zbkpPN2tZRDZUYjIyWnlQbVJKSkVOb1JCeFZLYnlCN2hudmF1dTk2eA?oc=5",
+          "published": "2026-12-24T04:44:48+00:00",
+          "source": "Report.az",
+          "related_articles": 1,
+          "sources": [
+            "Report.az"
+          ]
+        },
+        {
+          "title": "European Commission's 2026 review: A pivot towards independence and defence - Ink.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DaGhoTTA4OTkxS2dBMTFfUFdYQXIyNGJVSU9QVnFkQ1ZDRlNiTWtkWDZmaURoVC00OHh4MkMzc1djSkVLR3h6WEYyX04ydGN4XzJfUm1QMXgyTzVKZERYWGlvSEl6UlVNaDZGdXZpbkgxc0JWblE?oc=5",
+          "published": "2026-12-23T17:15:11+00:00",
+          "source": "Ink.com",
+          "related_articles": 1,
+          "sources": [
+            "Ink.com"
+          ]
+        },
+        {
+          "title": "Drill Assuming Imminent Attack Eyed for Okinawa Isles in Jan. - jiji press",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6YlZTb0l1LXl5OWIyYjJxNURLRDhNd2tOajZBc3ZBR0dydTM1UU45UV9BYS11SUluOThTeUwtNzYxcjlxMTRCSjNsZW5RSkt5bjF0cl9JZ2RsaXlSRXBz?oc=5",
+          "published": "2026-12-24T08:41:00+00:00",
+          "source": "jiji press",
+          "related_articles": 1,
+          "sources": [
+            "jiji press"
+          ]
+        },
+        {
+          "title": "German tourist dies after falling several dozen meters on a trail. - Madeira Island News Blog",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGNBNWYtVjFiUnV4SjFKak84UFNxTjhqdDdmN28tcWpyR0IyN2hPNmE3U3c4cGRzYktsa2lvYkYtd1loaXVzTmVqX2xQbzhsVmFCOFRjTmpYbzROTEg1MDE3am5Cc0dxSW5oeS1BZEVVbWhqTk8wVkdMdm9mUE03Vkt1SVExS1hhZmo5MHQyMU5DdHFIYkEyU0ktMmVnMW1CQkZzU0Ryb2tBZC1BUGFST3FR?oc=5",
+          "published": "2026-12-24T11:45:27+00:00",
+          "source": "Madeira Island News Blog",
+          "related_articles": 1,
+          "sources": [
+            "Madeira Island News Blog"
+          ]
+        },
+        {
+          "title": "Eleven killed in minibus crash in southern Mexico - Kuwait Times",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY09xQXNmeE5JWUVPbGNaajNtZG02RThpa2k1MklLWEEwaTcyUmI0UVMtY3MydVNWdk1OVWUtY0RRSXdDOVF6Y05CeVg3eXJ1c3RxRmFza0JlOUZqcDFEUTBqRVdxR0RkcnhGaUlXbXdoRnVIOTg1al83SWVYbDAya3J3aDFuV1ZSd0RpWVNQYnU1S3l3MlA4MkhR0gGeAUFVX3lxTE44NHp4NGZtaWpjY3FhTk12cUdhX1B0SUh0eFk4WHlMTm9YRWdFYUVaRUo4bC1ENVp0TGpvME9pTmptY0ZhYUNhOWlQZmZRREF3ZkktZXY3WkVRbUZsbDRKejJ2N2tPdGlPT3VDZk44TGFEZUNnNjhoM0x1cUhvYWluUm5PSEFmalhTbEZpeDdoeHljUW9BTW1UVUpfcWNR?oc=5",
+          "published": "2026-12-24T03:48:18+00:00",
+          "source": "Kuwait Times",
+          "related_articles": 1,
+          "sources": [
+            "Kuwait Times"
+          ]
+        },
+        {
+          "title": "Campi Flegrei Shaken: Fear and Damage After Earthquake Swarm - Il Mattino",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRm5lT2QzZVBHZ05EVEJnT2R5c29HbWxHN2R0cDdYQlZmcGtXMkEwZ2J1ZFo0TV9LMFpabU9qWlN5Q1pwOUVZOVM2TVFKaWpZOXV5NklpQ1h4UkdZa01HZF9zbTJCWGc1M1VwaDhnLWhwa2EzV0o0SGxucW52TnhpTXY3OWItcVo1STRyTEpBb3ZvckZUd3l1RXMzel9lSHNqOWfSAacBQVVfeXFMTk1GWXc5Qy13WGFicE5FYjl3d1Q1SE5OejhKS01HTHZ2aEVYU2huYXA3TFBwQmhzSnBpZGpqOHNQUXVfanlzZXhXZHpfb0VUajQ3TnZKbHFmc0xVZ1JoOG42ajJuN2t0a2xrUUhnN3V2OEkxSGRESnUwMlBKR0dPUmE4cHQzNElOQ0FHVl9HdEdzX1NCUTdCMXI2TmpHMkFuZUl1YmRkVE0?oc=5",
+          "published": "2026-12-23T22:50:04+00:00",
           "source": "Il Mattino",
           "related_articles": 1,
           "sources": [
@@ -157,46 +318,397 @@
           ]
         },
         {
-          "title": "Humanitarian corridors being established in Carrefour to facilitate the evacuation of civilians, informs Emmanuel Ménard - lenouvelliste.com",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSUQzc0MyWmM0Y0EyTjAwV0VUdUdiV3hzSW5NUVJjc2o1ZDYxWENwelRUZk5NVmFRenE2akxPWEtacG5RSEI2VTBxS2s0M2NBX0lKbk9tMnJ2Q2xMNkZhTnNzWjVqbUF6b01iZDZTM0xHV1U0ZTlDa25Gbm5CNjNiWWZ6MVl3eDlhdXhCenBuZVJVMlMxdWFEeWxoYmppM0F0ZGk1T0s4X0E5b0RiWEJqTnJvbUJXaHpuVWNhTW9UbFJYX2dUUkUtX0FGdVlJNll2WkxMQnV0OGlXeVZ6aFBMUk5wMXdVWWJCdEpmTUVWRUVFV2tsR1E?oc=5",
-          "published": "2026-12-22T16:36:12+00:00",
-          "source": "lenouvelliste.com",
+          "title": "At least 11 killed in traffic accident in Mexico’s Chiapas state - Roya News English",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE50NV9PZ3NoeFNELXM5dGpVZmJvYWVvc3hjNjJMRzJVUndVYjdMM1lWeFBLNjZqWjR1ZzFjZW43WW1ZaHVhekJwbQ?oc=5",
+          "published": "2026-12-24T03:52:24+00:00",
+          "source": "Roya News English",
           "related_articles": 1,
           "sources": [
-            "lenouvelliste.com"
+            "Roya News English"
           ]
         },
         {
-          "title": "Venezuela Activates National Prevention Plan Against El Niño - teleSUR English",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tODVGa25jd3lMeVZaWlFNMjY1ZjZLVXdqekZoS0NidUpPNW9BSjczOWtVNE10bms1TENSSExLN2hyU0RrSUxKOXhXdDR5OU93OGh1ZVdac0pJaUEyTGlwd1ZNb0M5M2k4MzRvRUVWNFFQSzQ?oc=5",
-          "published": "2026-12-23T08:19:23+00:00",
-          "source": "teleSUR English",
+          "title": "One killed, 17 injured in serious road accident in Guercif - Yabiladi.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnIzWjNXQVNCR1BoT3NwaFJSeG9ILVZQUmxfU1laV0xTYnJjMDhBdmJlampsc09mRW9qNXJhbnhJQkVWTDJrX1hEZ1laLUNVekE2TWI1NUlhVFhvbGxWdV9ONS1fMHhQSDZRUjJ4c2hubkM5M1VQTnB2YXpWUUJfSE13d1AyX0dDc2N1S1hxZkFVaU0?oc=5",
+          "published": "2026-12-23T14:40:00+00:00",
+          "source": "Yabiladi.com",
           "related_articles": 1,
           "sources": [
-            "teleSUR English"
+            "Yabiladi.com"
           ]
         },
         {
-          "title": "Wet Christmas for Zimbabweans - ZimEye",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1U2tieE5hR2o5M05wNHpuZEVpZzFId2llZ0d6ZzJJdm5fbTZYaVBvOVFLRVYwcnpUcVFrMXBVSFVpbzFVLXdvUkllTnlsUVh3TWdfOGdEc3AydThxSU5ET21OMVJteDhSazlUbE4zMzRaQQ?oc=5",
-          "published": "2026-12-23T08:15:57+00:00",
-          "source": "ZimEye",
+          "title": "4 Women Killed in Sidi Bel-Abbès Crash - www.horizons.dz",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUZxNENheUZfbVBscEhCVUwzLUxhUW52NHUxd0VOaENPWUp6VEJYVEpubjBUNV9NQXBkUUI5enA3TXRPTVhhU245Z0lCaTlrNXZYZkFyaGJUTE9GQzBUdDh2dXh0S3lOYzI1dldkeXIyRWRLa3FrSWVZaXdhcmx6UTc3blkxTGZDVk1F?oc=5",
+          "published": "2026-12-24T10:11:56+00:00",
+          "source": "www.horizons.dz",
           "related_articles": 1,
           "sources": [
-            "ZimEye"
+            "www.horizons.dz"
+          ]
+        },
+        {
+          "title": "Eagles name Tanner McKee starter after Milton injury - AOL.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQREZDLUVycXVpLWxXdzg3bHNqRVB0eE84Slpmc3huSkx3VUdBdjVHaVZ0MmhGLU5WMFpJdi1xVDdOTHNZa0pfMDlweHVMbEwzWGNhSU5GNGZmc0FyVGpIMUJ3SHYtNC1ybkpLeWtscWg1SkdhT0F2VkhUUXB0UFRiQmJlbGY?oc=5",
+          "published": "2026-12-23T19:03:49+00:00",
+          "source": "AOL.co.uk",
+          "related_articles": 1,
+          "sources": [
+            "AOL.co.uk"
+          ]
+        },
+        {
+          "title": "Livvy Dunne Serves Wet Glam in a Fiery-Red Swimsuit for ‘Baywatch’ - AOL.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfVUlCT2E0c1Y1Tm5FV0dYNVI3Q1RSczFZOE4xeHEyQmNmcDVVdFhscUFza0NpVHpQbWprdlRKVlJ5TklEQnFnQlJYT0pCTGJQeTFrRl8zRjNZa3gtTlhfekhibWlFSmZYVFhKY1ZoTzVLXy1KRGVGTmVNZl9VQQ?oc=5",
+          "published": "2026-12-23T16:49:18+00:00",
+          "source": "AOL.co.uk",
+          "related_articles": 1,
+          "sources": [
+            "AOL.co.uk"
+          ]
+        },
+        {
+          "title": "First Ordinance Signed for Campi Flegrei Interventions - Il Mattino",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQXzF1VjIyRzBqWVJaQS1vazJ2RDdDTFFHZG5aNWJPelgxTTRjYzRHZi1LazU4R1R6Tm16cnVhY2d0TVRNaEt6bDNZcU94azZoSWhvTVBkZ1JLYjZQcGx1WjYwSXEtOGd5RGRQZlZUcG53LXJoVnpzQlNTY1lGbEJjSlRpY1dsNFVLdHhFV2RmMVZMRU5hdWxnMzV0b9IBoAFBVV95cUxOR3lhbF9TemNfbnBKc3lfSmZTS3BEbmZGd3I3MEJDYjRvU0Y1aXBLdnNvYUZGOHgxZVpKNDdXTlpOZm02bkdWM1p5QVdmTU9KNU1VdjN5SklWOU9uU0hNWk9KYUJJbHZQZFVqQl9DMEE3UG1ubzVQYUFqWXFvRmlUTFlYaFFsV2JBTGtmWV83eDk3MDlZVkFPN3R3REk4UTBD?oc=5",
+          "published": "2026-12-23T15:56:33+00:00",
+          "source": "Il Mattino",
+          "related_articles": 1,
+          "sources": [
+            "Il Mattino"
+          ]
+        },
+        {
+          "title": "Greece Appoints Athanasios Balafas as New Fire Service Chief - Greek City Times",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYkU4TTZ0cWFDd183OTlhUHk1MFNfZm5lLWs1SV9NaUlOYzVCakhMQjhROVNxT3RCS0txNk0yX1hrNnlBaDZwbUZpdkNOUURmMy1DZXhsOWV2RzJzcmM4WV94WDgwVHlxc3o1WXItT19HSEFSVHo3NkwwcTZZcWxYMVVNdTc1a3V6WVVsczh6Rk1wTENSaEdRR05pMHNLYm1r?oc=5",
+          "published": "2026-12-24T07:32:13+00:00",
+          "source": "Greek City Times",
+          "related_articles": 1,
+          "sources": [
+            "Greek City Times"
+          ]
+        },
+        {
+          "title": "Greece Moves Disaster Housing Aid Online as Paper Files End - Greek City Times",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Bc1JDZmJ3YkJoeVFDc3RwVVI4MFNLS0I1MTNPb1ZUQnk2Q0VucEQwSmNiLUdpYmdicUJ5VlYyYUFBX2xtWTBKSUVtQTl1UFZCZjZWQmRudzNMb0FkNXY0a2x0MExpNkVUVlI0?oc=5",
+          "published": "2026-12-24T02:47:04+00:00",
+          "source": "Greek City Times",
+          "related_articles": 1,
+          "sources": [
+            "Greek City Times"
+          ]
+        },
+        {
+          "title": "US Capitol Power Plant faces emergency evacuation: report - Raw Story",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMEo4YU54My1GdkZoeU1TalJzNHNZbU4xWmsxX3ItZDkyQ3RzVHFGU2pEZm9ST1h5bnBjV09abjZtdTZDRTFTaDdmTUNZSFlSbExiODgtVlRoWXBDM1VvVmFTWk0yd1nSAXpBVV95cUxOQWVtTWNUMlNTWXB0aExXNXNLeHZROUI1VFpVVjlSYWhTY1EzazZWQy1VSW1TckdaQjFsVWhTOGVYZnFyX2ZiY3dGei01UURwVWFwRE1faGJFaHJ6OF9ZWWRpUG5xTFVqSmI1ZkFCQUY3MjRVYk1OUVNrQQ?oc=5",
+          "published": "2026-12-23T18:05:00+00:00",
+          "source": "Raw Story",
+          "related_articles": 1,
+          "sources": [
+            "Raw Story"
+          ]
+        },
+        {
+          "title": "Florida chimp Roger, 35, is first known of his species to receive lifesaving pacemaker - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONmpYOUVoQi1sS2JUSXVCUWM5cXdaTVRmdUc3SEp5NnY2RDRieXBRWmNtR29yb2cxVjV1eTQ0R0RtR2x0anlYZmRLRWVXV0xBOVRiLVlVM2YwdmdSWU5XbGdHTEhnUDlJZ2k4QmY2eHl4d2E3YVYtX3VNWXZaX3k3dU9JWU9fbW1lbW0zM19uYW1CVGlCeGwtSldGTFNHWDgtNkhYRlZmLU92Sk5XSmNNNE9KU2pHOXJ0YTdDT09LOTg1RVd4OHZ1bm5QbUQ2RVZYbVp0S2UzMzBGOGxLZzRyRg?oc=5",
+          "published": "2026-12-23T18:49:36+00:00",
+          "source": "NewsBreak: Local News & Alerts",
+          "related_articles": 1,
+          "sources": [
+            "NewsBreak: Local News & Alerts"
+          ]
+        },
+        {
+          "title": "California Town Gets Evacuation Warning Ahead of King Tides - NTD News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObUJjWDRqVTQwXzRVdWJIbW90cl80S1cxbUN2bF9zR0g4RjQyazRrVklwQ3hxLWtWSWljbkQxTmc1alZNQXFybHFvVUFHT3I3VnhTZk9ycWhjV3ZWT0V1bTRIT2JFQm83RHhEZnBVRkdPRXVLeHNuWEV2VTJNcW14Z2RRbzZjXzd1SnVKNDBHZDdSWVhMYWEw?oc=5",
+          "published": "2026-12-23T21:07:28+00:00",
+          "source": "NTD News",
+          "related_articles": 1,
+          "sources": [
+            "NTD News"
           ]
         }
       ],
-      "count": 17,
-      "raw_article_count": 18,
+      "count": 41,
+      "raw_article_count": 43,
       "count_is_sample": false
     },
     "terror": {
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests",
-      "articles": [],
-      "count": 0,
-      "raw_article_count": 0,
+      "status": "ok",
+      "error": null,
+      "articles": [
+        {
+          "title": "How Kwame James saved America from another terror attack similar to 9/11 - GhanaWeb",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcV9fZ3ltUzRWb3pQTjlHU2N5VnZodnA4QXpSV1hYWk9KRXhKWEYtTEZiNEkwZEU0eWJYVThYYzl3b2FPeGNWUERxVUwwRUE4N3RJM3RCNUt1VXhRYW9UZEJEVXlKMi10M1BxS0IxSFJuZmdMNmZnbDFNa040Rjllak1TWl9ockE2U1hkaTg4MUlZQjMxa0xDcUlYM2pCdkhITm9ZdmZnZHd0SE1RblhkYkFwZFo3TktwYlUwc3gxSDFXQmxHSjZITFVVaGp1Q3hNQUM5ZUpPMko?oc=5",
+          "published": "2026-12-24T07:24:22+00:00",
+          "source": "GhanaWeb",
+          "related_articles": 2,
+          "sources": [
+            "GhanaWeb"
+          ]
+        },
+        {
+          "title": "Kenyan authorities foil major bio-terror attack - Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ21BLTJlT2tOZjhUVkFQOTdrM1RfSms1dWNUenoyUFZFSjFsNC1wNDA2YkgtbmZYWU4zaFNpLWhhS3BoSWhCRUFlV1ppNm1yVktVaXo1cHFPVDQ4akRPcGt4Nl9OQkNieUV4aEdIQ2U1REhwWnRxWjAyY0NTbzNjM3lSV0pCNXlRWFNVT1g5dw?oc=5",
+          "published": "2026-12-24T01:59:10+00:00",
+          "source": "Yeni Safak English",
+          "related_articles": 1,
+          "sources": [
+            "Yeni Safak English"
+          ]
+        },
+        {
+          "title": "Middle powers will regulate platforms if they don't stop hate, antisemitism expert says - Politico",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSS1JaS1pRGlvTTVwR0N4MGN1aDBDWjdzZjAyd0JlWTdfdXE1emZCMzJjaHNUOEtQSEZyMm85cjhPazJ3VHZjY1hpczRlaW52d3Y2a3Y5cHZqWjlHY0N4VzY4bmFqMzRJYlZVQ0NXdHRPYkZoZVpYQ3BCWkRNZXo4SERQTmVKRXZINFNqRHNpcTZMNFY3VGhxcC03V1J2eTZFZGgtMmJVQ2tiTHQtYno0TnN5bW5ITjZra0k5MUhzejJreW9LVlhJM29KWDRtWkJ4TWNVblNpZmZrQQ?oc=5",
+          "published": "2026-12-23T18:00:00+00:00",
+          "source": "Politico",
+          "related_articles": 1,
+          "sources": [
+            "Politico"
+          ]
+        },
+        {
+          "title": "17 killed, 24 injured in suicide blast near Pak-Afghan border: Funeral hit by explosion, body parts found o... - Bhaskar English",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZGVBODVTbVhLWGxiaTNzSzNKdUx0dlRzdE5UbnhqUXZ4YkhHRU5mT2tmSGNKbGtmZUZ1MzhydDhSMjktNUdsQzJJVmg0ekxGUW5ZOVVjaDlhSm1JVElEZnBhT3NJRUtlYXRFNTI0ZGNUdDhrYUV2MFJwU0U1NzRQRHRDa29fQ3p4N1BfY2Nzbk9RcVQzdy0zNEE0ak9rdDU0OGlBWG1ybWVkMU5vZXZ1ZDNCV3NXZVhlZzNzb9IBwgFBVV95cUxONnRsc0RTaVhrQk8xQkhDazduYXl3ckVYMmJOd3Q0SDJMTGc0Qk1PR19QZVJuTG04TWdWYVZlMGt2UFN5cktEQ0NMZkRxRG1oSlI1XzF4Tm5TdkF1U2YxYTBnVkRqYmloWk1HaHQ1WXpnem41ZElaUEhfNG5UQUxzY2F5Sk5zZS1KcnA0emNpaUNrdUNDR0xlVUs2ck1XS25vV3EwaXdjM0doUTE0bGNmQUxzc21hQm9WdWxWV0xsS2Vxdw?oc=5",
+          "published": "2026-12-24T07:57:29+00:00",
+          "source": "Bhaskar English",
+          "related_articles": 1,
+          "sources": [
+            "Bhaskar English"
+          ]
+        },
+        {
+          "title": "Palestinian officials, organizations voice solidarity with Jordan after Karak terror attack - وكالة الانباء الاردنية",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcnBzR09BNU5iUHAxUW94eWRMT3ZYdFM1VklHcEVfS3ZzLUQ4MG41WnlCMTlzM09hc19iTkVGZUkya1lNRVFoZGZxVzZmWnpLZE9BS2dQUUh1YnQyRXlwV0NHZDhsenRBekxvcnpGejRHSnhmOUdRVkVfdkl0XzdBZU1EWEVoM1JHNF9PMndMSkM5VS0xSk43dFloWVc1bm1ZLVAxVF9JNWRUdUF0RER5Z2hlaG5lalZuRXNyb3YxMkdPT0R4SmdUNGJNOGl3VmxOU05PTExR?oc=5",
+          "published": "2026-12-24T03:21:48+00:00",
+          "source": "وكالة الانباء الاردنية",
+          "related_articles": 1,
+          "sources": [
+            "وكالة الانباء الاردنية"
+          ]
+        },
+        {
+          "title": "Plymouth shooting may be declared TERROR attack after Jake Davison's incel rants - The Sun",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYXdleVlyRHFWVWE4ZHRPWDN0cWVpbVczN1haX2t4T3pIMld0SUtUdnVKUHk5enFnZGw1anlKSU5GOUpSQktaQ3VPdWRqTjJqa0RlTmVWLWVtSjZrQ3pub25rVnhJdjBJQ2FHTklDaldqRDNlTGJOVzRXMHd0b244cEoxalBGSGdCbmhrOGc3ZXdCNzAyMlY4Z3pQeE93VGp2Wk9rMDJ3amxaWTA3c2tj?oc=5",
+          "published": "2026-12-24T11:05:16+00:00",
+          "source": "The Sun",
+          "related_articles": 1,
+          "sources": [
+            "The Sun"
+          ]
+        },
+        {
+          "title": "Cassie Schirm - WJLA",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpUmE0Z3BGLTRnaHFvS2kzUmlhaTE1am9OdGZLcUg4Ty1BNS0xUUIxM3ZtUDJ3czR4UDR4bW5leW9WUjM0QVJJTklmd3NRVmJvTi1IeUZhTFQ?oc=5",
+          "published": "2026-12-24T02:49:35+00:00",
+          "source": "WJLA",
+          "related_articles": 1,
+          "sources": [
+            "WJLA"
+          ]
+        },
+        {
+          "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead - Newswav",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzNxRjlyLWt5T3B4b2ZjcW1JT1hHbC02dU1TeFJZRmp3WDhwdEgtallOVVFoZWFEa2hTWDAyTFpvNUxyU01CNDdCM2ZNSFhFeFhjdnowbFpENElsLXF3RmktNzhjQkE1cUZEU0dTSjBnUVBXWDdHMmphUS1fWExFblpCdHIxaDlDVlBzZU54Yy1OVTJGaU1TSmp3bmFTX2twdFZEa3pkcUszUnc1al94OQ?oc=5",
+          "published": "2026-12-24T06:11:19+00:00",
+          "source": "Newswav",
+          "related_articles": 1,
+          "sources": [
+            "Newswav"
+          ]
+        },
+        {
+          "title": "Bondi: One year on - The Daily Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeFF0SEMyRVB4bWRodE1xX3dWS2Qybm5xeVZiT0VFN2w4bUt0UG1vVkVMa3Jzc1RpdUJyN2FSRV82WTVzSFRaS2taODI4X3MydWQ5clZkV19SY3JHSjRPVDd6QnZJc3puZVpoZkhFV3pEeWZvLVNXUGRmR3NqVHJuTnJwU3ZRenk4TzlmQ3pKOXJqRHNGUHhjc1pfYW4wYjU4U2ZuckUtR3cxVXF4UVI2RVVSVldKMWNxazV0VW9XM2dXcFNEUUxXTEtrX0duMFQzSmFyV3I1SHFSQThwR2p4dWxkWnU?oc=5",
+          "published": "2026-12-24T05:39:42+00:00",
+          "source": "The Daily Telegraph",
+          "related_articles": 1,
+          "sources": [
+            "The Daily Telegraph"
+          ]
+        },
+        {
+          "title": "Tasmanian woman shares sister's Bondi terror ordeal one year after attack - The Advocate | Burnie, TAS",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVDkzdDlfbnNRcmx3NWJKOVBlR1J2YWdYYkdzeUZfT3hzOVZ3SDZha0RVd1cydVpzRUVUWGx6NkZ5QkRnX1FxSU1ZeEVHR0ZrV3VHM1RIcmVfVHlvNDlWdGp1TW0xOVlCTzZlZEJsNXByVkJDOEVoaUxTeVhRUF9OREJKM1htSGtGSmlSd1ZnVFpYY2lCWmFJVEF5SEZrOUZEUVR1RlZMTQ?oc=5",
+          "published": "2026-12-24T07:49:54+00:00",
+          "source": "The Advocate | Burnie, TAS",
+          "related_articles": 1,
+          "sources": [
+            "The Advocate | Burnie, TAS"
+          ]
+        },
+        {
+          "title": "2027: Makinde Suspends Campaigns In Solidarity With Plateau Terror Attack Victims - LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN00tWkdlZm90NldyWmZlOW5ZMkVaWi01RVA4cnpITFlEd1Z1NlNDaGZEQy1lQ3JXNmowSW96REUyY3VDUVV2VEFjdkp1SHQ1LTdsblZ5em8yYzNPV0k0MGdzdGVoemZ5dlBzLVdfeXBlNGNxYWJhOG5WbkNBV3NRdzlLTDZ3aWJ4WXJMNGE4YnIzMDM1eTEyM3VuUTcxWXZpb1kzMW9n?oc=5",
+          "published": "2026-12-23T20:11:28+00:00",
+          "source": "LEADERSHIP Newspapers",
+          "related_articles": 1,
+          "sources": [
+            "LEADERSHIP Newspapers"
+          ]
+        },
+        {
+          "title": "At least 13 killed, dozens injured in suicide blast at funeral in Pakistan - Latest news from Azerbaijan",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcFBHLTFIcF9oTEtXSmZmR0VkcThoNXNmMnozX2VNSVplR3ltMDlPbUdQS3VJaUZrbE5za0lSMERhajJjRG1USHBoQ1JUcUJ0b1RnVkN2Yll2NDJoLThQQmNDOW9XblVFQ3EtdVUtamtnN3BiTmRsOUtOZmx2UThtM1pHNjRVVWZMS1dsSkdIWlhzN2FkcENXaEFn?oc=5",
+          "published": "2026-12-24T07:48:36+00:00",
+          "source": "Latest news from Azerbaijan",
+          "related_articles": 1,
+          "sources": [
+            "Latest news from Azerbaijan"
+          ]
+        },
+        {
+          "title": "Afghanistan Claims Retaliatory Strikes on Pakistan - Tempo.co English",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRS1TVXcwMWhlYUtaQmdqN1pSR1owTFBIdDBMQ1FBdW5EMzA2ejJnaElYVGZ2UmF4Zk5nNnFFOUFaVUtreHhQYzZNUUJ3YTc2VXJzYVFtaDVqWVNSTGs4dlppODZ0TWRXZDRucDc5c0ozbFl2VmtRX083VWhrQnI2RWpfcW5wLUhxY1ZR?oc=5",
+          "published": "2026-12-24T12:05:56+00:00",
+          "source": "Tempo.co English",
+          "related_articles": 1,
+          "sources": [
+            "Tempo.co English"
+          ]
+        },
+        {
+          "title": "Prime Minister Modi honours pilot who prevented terror attack on Dubai to Israel flight - India Today - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOHFNRWtidEg4Ym9CMGlORkZkSzhJZlhCTG0xWTNrSDJhYlVsLWpVMngxdWlabXJqUndua3l5NTFQXzBMSTYxR1BTd25FSHRfTDc3c1diWV9uSk1MQjJHb1JGNlJadkQ2ekczTXoyRVI2T0VxaXpoVEVqeVhGRkE3UkF1Z0pfaHlLcVV2d1hYR05RV3JYSGV3bExIS0lEejd1S3BrdG5Vb2pNMndHcVp5MmM0MWY0cXF4Z201VGp6MXpUX3Fua0N4d1NhMkdqU1NfZWwta2VpUC1hQXgz0gHiAUFVX3lxTE9aQkdaNzJJT2NPSXRGX2tmVWZFMTBsNi1JRzVRSjlmdGdOc2tDQlVVZmViRGFNOVJRZF9uaXpVMDMwdGcwbjYyQXhKblhuTTByRjFXUWhfay0xQnkyU0FUNzAtVkNsRUJ1RzI0bzNYVU9NYXE1MDBSalZKQmdyVlRmbFlseEp1ZGU1eFpyUWdzVmRPSjl2ZTVvUkFRVWVEQ0RseDF0X0xqZ2pVdjQ4VmF3eldLMUdzb1N2ZVpoTk03VmQzQ3dyQ09wakpVcHdNWnp2Sk9UbE43dE8xcDhsZmZOOVE?oc=5",
+          "published": "2026-12-23T18:24:58+00:00",
+          "source": "India Today",
+          "related_articles": 1,
+          "sources": [
+            "India Today"
+          ]
+        },
+        {
+          "title": "India: Declared dead on paper, man arrives on ventilator to prove he is alive - Gulf News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1dreEMxRWg0bURUTi1UOXFoenBQYmFWYUVGNFQ4Vy1qRDUzeldUbFA2Szl6bFR4WVh4cnVielZ2UkFoUnU2NTcxbzdUV3duZjE3M3lBME1yb1AtSE1pVGtmOVJtMHJhX0pIblk0ODVkUFZMQTlHUVlzV1VLQ29EeXNaUVg4WnFldHdvSDI1c3ZubzNVN3dIaWlUdXhuNmtEalVVeVRTWmpVYm9USGk0UzJ3R2lvY25aNVNzUlJWOTVKcmfSAdgBQVVfeXFMUEppWTBSdWpUNUNqQ2NSWUNPaWNLTE44Nk9JWlFnU0JGV0U5SlpIbGRNanIzcXJ0OGJxTXpfVmZrdDRJSEpIcFJ0eGxnTFhXWTlwZGs4T3ZnUWh0blVLZTJQNF9nZklUYjB6T1o0SXdNV205ejl0VGpFczJGeXRWUXpGWTEzTkJBUmxYazRvTk1aWDdWR2xVWTZfY1cwWDl0bDJjaWpIYnhuUmFaY0FuRy05SXZQQUU2ZHNjQXl2clpkV3N2bXR3amIwalN5cldVT3hxeVhZYXF3?oc=5",
+          "published": "2026-12-24T07:33:23+00:00",
+          "source": "Gulf News",
+          "related_articles": 1,
+          "sources": [
+            "Gulf News"
+          ]
+        },
+        {
+          "title": "Good Morning Britain - Series 13 - Episode 254 - ITVX",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52eUttRDNobG5HMjNHaWxrTkVlZkVMVy1hZV81QXNiR191b0l3eWQ0a1gzdTR5dDRZWVprazBXOUpiWGFHT3h4ZW5qbFNXS3VOeHAySHEwbjA1RmNDbGlOaFlTT1I2d0d6S0tlTE5lT2M5MVk?oc=5",
+          "published": "2026-12-24T11:02:10+00:00",
+          "source": "ITVX",
+          "related_articles": 1,
+          "sources": [
+            "ITVX"
+          ]
+        },
+        {
+          "title": "A more connected Australia starts with stronger communities - Australian Red Cross",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PTzduSFB5c0VyeDhib01KNEpSdFpVNk1WYXRwVU51dUFzdlhlYU82R2g5TGhWNFFLSDQtVnhHN0dPYmhLQzdYMGlxaEFfb1M5am44bFByUnlXYVJGREVXdHJvZ2xEOWc0?oc=5",
+          "published": "2026-12-24T02:03:55+00:00",
+          "source": "Australian Red Cross",
+          "related_articles": 1,
+          "sources": [
+            "Australian Red Cross"
+          ]
+        },
+        {
+          "title": "Lashkar-e-Taiba factional rift revives 2008 Mumbai attack scenario as ISI seeks to turn infighting into terror in India - Organiser",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNR0x4aHNiQkFWVkpMRGhBOG4wZUpqZ1Nlc1haWG9UY1RDemtWaTdvV0lIbzR2TldsOFU4NUw2VDlJa20xWE00c1M2RnQxYlE5ckJRQnlaZDNVUHhnWWhMTXJuV3d3REJJc0JlQ3pxc2o4dnJZdUoyS3Y1VW8yTWxCSmhyMVZEblN5NWp4NEhFZ0R6VTk4cXdjSHhHN1U5QndkMlB4Sld4dE4tYmd0WjFSQS0yTll2NXUwWWVCSDlmRExHS29aU3FzdHJsb3JlU200Q0pRV1FBTUVQc2g1NkFONjdQazNsNDdJeUpCZ3dMaFFvX3FQZGxoS1BB0gH_AUFVX3lxTE1WcWRvTzFqemNRVnNzQU5pT2NONS1qVW9DZEtMV1BoczZfaFJubDlsZVVoazJNQ0psSDBWQWNwLUlUNEtNSW02RTlkNHFKaENQbENTM3hDRUl0emE5RDJtNDRNWWxoZUJzODFMbW5qVHlhUU5NSWtTVV83TlpkSXZUUTVwcmVsd2hmcENKY2g4T1JKclVwcksxSUVWMlFody1hcS1qb3prbDNIckF2VjVrUkhWSmZTMlNSNEY0eVVMUlR3LU5zUlY1UjhPTldKQ1BTbEdjQmVWTGJQTnZBa0FsY0VKZlp3dVJDNm5EZW9HUUE0MDJGVzREUi1XMVJRYw?oc=5",
+          "published": "2026-12-24T09:04:09+00:00",
+          "source": "Organiser",
+          "related_articles": 1,
+          "sources": [
+            "Organiser"
+          ]
+        },
+        {
+          "title": "Aussie breaks silence after mine siege - News.com.au",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMG1mSmowX2E0LVpodnBPNERkeDVIOFRNeWdLUHg5aDlMLXo5a1ZjUjBmTU1COTJYSi1KMldXWUdCbGlIaldJWERUVkFOODdoMVpBRjVibkN2Wm9kdVhwanVjdF8yaV9LRFVyMURWTVllN0dZTXczNno2aHFhN3F6dmsyRVNjMzdmelJFYnRBbm4ydm82emFKOFhOX3NVemRYeXNaT09DdnVfWXV2N3FYXzFTbVBQbktmYTN1X3FyeWIwR1NHNnBpMUs1QVFRdnNISEptNXV1WDgxNXl3T3B5NmlvSDY5VlRkLWZNaXhENjRGUC1heHdPeW5jZmdYU0thS2fSAYcCQVVfeXFMTzFYMUs1WmNvZWxESGQ5N3NSWThuVU93RWpqdEE5UFhHQVJDTUg3dnJEbnd6MDFQWGJKdUJpNGZuZjdmTUxoRC1KNVNKQmh5dVlWTFNWYXA0bnJieXZJU0hTcTI1TWIwVDNRSEh3OWJJNHVuZ0Y3Z3FsMmhQelJsX1JiMXVJNzFIc0l3WmFnb09zUjQ3ZVNhSlo3U2E5cVQ1NV9vajRfNmRSdEIxdllaS1YyUDhubzFyQU4tdlZXcVRRaG92eVdlc040cHJvdUI4aG5aQklPc1NOYmpuSkpqWHVHZTBhMkxVUW1RRmFpNGJtazlERXJsMWpxNkNxQmtJdVEwQXZsRTQ?oc=5",
+          "published": "2026-12-24T02:39:27+00:00",
+          "source": "News.com.au",
+          "related_articles": 1,
+          "sources": [
+            "News.com.au"
+          ]
+        },
+        {
+          "title": "NIA court hears arguments on charges against 26/11 accused Tahawwur Rana - Magzter",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVDQk1XdXBCZTVURUlKOXZxU0plYUVyS2xpbkZBdzczN3ZiTFY5MEg5OVdLc1lVcnQwMXFHV0dBN3hoWTMtSmdjLTVSUjFoVTNiQWc5dUpYQUR2Z1B1SW1jVGkyYUNNb2tXR2ZxNGk4YmJ1N3p5Z0FJV3RHTnFXU2pCY29vdWNVWEVGcUwzTFpLRUp5MHdKc0w4OWdkdm9OeV9PSVdRYUdoQ2g3UzNVX0w4bC0yQ3lldEZqY3N6REJJOUM3ZVNuRVZFS2FfeEtkUm5Z?oc=5",
+          "published": "2026-12-24T03:37:00+00:00",
+          "source": "Magzter",
+          "related_articles": 1,
+          "sources": [
+            "Magzter"
+          ]
+        },
+        {
+          "title": "Blast in Pakistan Kills 27, Injures 20; Emergency Declared In Khyber Pakhtunwa - Dynamite News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcU9rbE5jZ0lJd0ZBTnFkbE1vQUJfcWVLdFB1SWpiVTlEb09zOF9oaXZ2dlgwTmM3S2hzQmZta0lwRkEtNmU4VkNkd3FrRW1mQmx6cHFBOHctbTN1WEhadFRaMG93M1dfNkNMSjdpeWktdDhibzNPeFZFQUdwLVcwS0JoTGZLQmF0MEp2dnpPOVBQdTBXemhRZkFad3pOZThaM2fSAacBQVVfeXFMTWJZR21iaTJWc0lMVl9yMGpRTC12dU5iMEFmT1BUUDlGYTJZSUc3ejZCcThUUlN6cTc0eEVPZk5aTzJ3VFRlYXJHTGMwQmlaak55b0pNRXF3bmFwQUdhZ3JKLWZQZ2xwc09SdUppZnJfQjI3bTJTVm5aemNqR1l1OEdORUhobXM3bWNZcUlVUGZXX0FWRUR2RW1LZUhCNHhOUjc4aWtNYXM?oc=5",
+          "published": "2026-12-24T12:25:54+00:00",
+          "source": "Dynamite News",
+          "related_articles": 1,
+          "sources": [
+            "Dynamite News"
+          ]
+        },
+        {
+          "title": "Bus rams into multiple cars on CTE, police say no evidence of terror attack, detain driver - Mothership",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNXptS0Nwd3hYSDFrajhlNmxEU2tzRG92aG5SVUJaVzFJWHZuRVN5NHVwYzNoSHMza2JnbnQzeG00T2tZcW5ORHpUZG8yQTZDemNVclJzNXVHVmlGM3gtSXVYcE5STHlzYmU4cTVJMUdXc19nV3M2RFQ3N2czdWI4SUxvekVLOWh6UGdSTjBWYTd6STBzTEJHdUNUMDByQ1lmMmhUa0ZkMzhuZmtIVXVJRUtFSGNTeFh2OHhz?oc=5",
+          "published": "2026-12-23T14:47:18+00:00",
+          "source": "Mothership",
+          "related_articles": 1,
+          "sources": [
+            "Mothership"
+          ]
+        },
+        {
+          "title": "Ed searches at Mohali house linked to Punjab CM's relatives spark political controversy - India Today - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRXJINExhVmFLc3J3OExkWkFlU1BWY1owVWNJQ0NMdklWRm16eW9iV0NkWEpFR2VJX1FZN0ZWY0RWSTEwYVdPdFJyUWhhZGdzd2IzdHFHTGxpZnFXOFFzMURhbDRpOUdaUm13YURGM1FoUktuc2VCNzBFejFZNnlON2laYUlrQnZXRFE1YjV3YnZmUGRIZ3MxOEszcXBscW9pdjJaemtYblZpc2tna19QZkk4eHkzSUxZLUFmUHlMYmZVZEVVcS1PdmFteFh3bkluYllnWXZyRGdrcno5TWpWQtIB5gFBVV95cUxPMXk0MklMblpwdFFJTjVFcFZkRW9BR0xLcUNERXlWTmNYS0dZRl9KN2hyNWZCQUlBRUpPRGtoeHMxVVM0dlRGaF9YR1E3SUt1ZXBSX1pqd3ZpS0MzMGIwaHhLODhJS3dWd0tMbmpnOFFRYTdJNC1SZzU2Z1Npbk9Yc0c2cjR6a2IwNUZNOG5iT2pxZXo1amc0Z25nZ0pEbXYzTHYwNHRJMThLUjVhU3N2YkVSODJKYk1yS0E2VEJFR09mdWQ5RGs1Qkl4TTA5WEdxdWFfbHUxdGN0UUczSk5ZWGFBVFNzdw?oc=5",
+          "published": "2026-12-23T18:28:22+00:00",
+          "source": "India Today",
+          "related_articles": 1,
+          "sources": [
+            "India Today"
+          ]
+        },
+        {
+          "title": "Christmas Eve horror as 27 people killed in 'suicide bombing' during funeral - GB News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeVZpZGFxdVlLekhoelhTbXZGQjRKbUIxSmlEOEwxakxVUV80VmZYNDVZdE5DWWZNMXJNVEdOaXMtZXcwU1NVUmdoZWNqOWhCWXRYcGsxWEx0UmpVZ0Z5QlcwbDlPeHNLMEt1NWh6MjZWZWxnZGxKa2NsN2c3eDlSZG0xVDdJYVk?oc=5",
+          "published": "2026-12-24T12:22:56+00:00",
+          "source": "GB News",
+          "related_articles": 1,
+          "sources": [
+            "GB News"
+          ]
+        },
+        {
+          "title": "Why India banned satellite phones for foreign tourists? The reason is directly linked to Pahalgam terror attack - News24 India - News24Online",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRWl5VTAxTHNDdXdfYkZRS2lDTF9JR3NRV2pJbHN1cmNPZHVuRWprRFFBTGExMzNSNzIydVU5V2FJQ0JNeW05bUg2Q0ZZUUVCSTJUZkdLVTl1Zi1aVWQweGcyOVVfOFJiMng2bkgxcE5IU3BiNm1nMWJ5SXkwODVVMG1obUtDRkVGR21lRktwbTZkQjlRdXdwblBGNlJzRVN3OU96ZjJhdGFJemxLRlcxa1FpWDJBVnhOS0VNU3VhOHZWd3ktY09UZ2E5UHNlN08taDgxYjYzemFlS3c0dWtmRE0yb9IB5wFBVV95cUxNNWFDVUJvdGVESmhqdUFPeFFHNE9PRzBzYmkxdi1VeUFtXzB4bDhDRlV0cUtBd19ldmpqdnh5dG1NU3QzS0ZLMndsVVJBbThqUHNJMXpJWWNzV2lLRUtDSF9VcXh4c3FLdzl4OU1FRWJ5RUZYalU3SlN5ZU84aHJCdE52WVJ6OXFTUG5hTkV6S3V0T3RiRGJwX3VYd1JibG9DWjFheWc3RTEyLTlzNVJrWFBiTURwS2VnRUx0NEtKQVR4TnEydmw3Y2QxUDlQWkhOTldtbE1Va3llcGRQZUhJa1dqY2JJcU0?oc=5",
+          "published": "2026-12-23T16:35:13+00:00",
+          "source": "News24Online",
+          "related_articles": 1,
+          "sources": [
+            "News24Online"
+          ]
+        },
+        {
+          "title": "After Pakistan, Bangladesh To Get China's J-10CE Fighter Jets Used In India-Pakistan Conflict - Oneindia",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVXl5N1hocUxmOE05Ul84Y0ZhbnJpeEczUlpydWtob1owT3J1OTNqOHRic0NxWjBJM2l6STVDSGh1ang3YTdCMVBtMndISmh2bTgyMGxsMEE3aGtHNkh1VXpSVkZOSlhGWDExSHVUZmJSNnlhZHNoRFlTYW1kWV9ReGRWcTVESXhmaDBUcFFsVEdhdWFsaUZ0VXhWdEtfQWdwa1Y2aXcwNkFwQVNNUm51N0x1Um1XWkFHbjg5ck1RV3MtNUpkbFRUeG53T2FWcFFnVDdDR0JkZGE0TXc?oc=5",
+          "published": "2026-12-24T10:22:27+00:00",
+          "source": "Oneindia",
+          "related_articles": 1,
+          "sources": [
+            "Oneindia"
+          ]
+        },
+        {
+          "title": "Pakistan: LeT Rebuilds Muridke Headquarters After Operation Sindoor, 26/11 Mastermind's Son May Attend Jan 3 Event - The Daily Jagran",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZkNUQUwxcTJfNFZvSmpZT1VtUFJBOC15akpXN3puQ09VOVlpMGhVTHZGcjNJek9aTW1lbGpjRzhKQTFGOGREV2U5Q0JwWWpYQmhYUW9SbFRwd3hOU0dLSWZTV1R2cGpJTTl4X1Z0NzJvU004TklEZ0FtSS1ZbTdRQTJaOXJzRUpEbWQyLVlMYlUyeElla25GQ1kySVJ0SEFzYjBOZnREb3Z1b1lEQTRzUlhvWjhSLUhjQmw3R0txTmNSSVZPc2ZFNG5HZHVuU3NHYUFJSVhxY3ZOTXU0bkdnM3M2RXp5WUhDVzh5a9IB8wFBVV95cUxPUDMycFpadzV5VS0xRVV1QzR5X002T1Voa1R3Wm1rMDIyLXNJcENQUGJiRjR6QmdHQl9xbkJkUmNQN2lRNldFRU9qLTRJaUhZSng2ZTdWMlFqbmF3eUlLVTZFSkN1NEFZZUNUZzZGTnAzdTl5Y05rQU05M2hFaDBnRkl3dWVaSGVEMk5mWVU3Y1VpZEMzUEphSlczVmdnT2theUN4SmlNdDBwYjE0ZU5NazV0Qi1YY3BnNkJVWVptT0loSW9MSzE1ODlXUkxrVGpxOTBBOERUS3Nvb2ZpZENveG9TOFo0eG1RNWZkbHVFYkd6TWc?oc=5",
+          "published": "2026-12-23T15:46:00+00:00",
+          "source": "The Daily Jagran",
+          "related_articles": 1,
+          "sources": [
+            "The Daily Jagran"
+          ]
+        }
+      ],
+      "count": 27,
+      "raw_article_count": 28,
       "count_is_sample": false
     },
     "nuclear": {
@@ -204,89 +716,59 @@
       "error": null,
       "articles": [
         {
-          "title": "New Israel PM Eisenkot meets Trump at Mar-a-Lago - Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmJvdnJMejhsTmpLb3VJT0c4ckVvc0tjbmZJRmMxVTY1XzM5T3FrbFRCZUNlZm1lazFyR2FJM2FUZ0lldTF0QjROQWRmckhEUjc0TGhJTGhoUDNENlNVZTVtR05SeWhCNS03Qmh1TmxGUVRiNWk3T05nTE8talhCbnVtRQ?oc=5",
-          "published": "2026-12-23T00:12:14+00:00",
-          "source": "Al-Monitor",
+          "title": "At Suez War Memorial, Herzog Says Military Victory Is Not Enough, Katz Sounds Alarm Over Iran’s Nuclear Threat - The Media Line",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZVc2alp5QmZBaEdpR2JGX3RGb2lZc1kwWmdwdEZCdUxSYVkyUXI0YWdsUVVQaUVad2wwZnBXbTJyTWZCMUhVQzB1WTV1QVk5eEZLNzNfMmI0bFQxaXAyMFJWYzdxZWtlTmRkMW5zamZ2M0Z1aHBoQTlGYml6UUZ3dWJqSVFjaUxUTWlGdDVwUENsbU5zNjNvYWVHYS1NYVVwRFYzXzlDTjhRTWdRMEhmRDZIYXhoVWFEMnItb29KTmh6aGM4aWEwS3pTT1ZjY3M1YmRzY2FDVDR4REZCSFE?oc=5",
+          "published": "2026-12-23T22:39:49+00:00",
+          "source": "The Media Line",
           "related_articles": 1,
           "sources": [
-            "Al-Monitor"
+            "The Media Line"
           ]
         },
         {
-          "title": "Trump and Eisenkot discuss Iran nuclear threat at Mar-a-Lago meeting - Deshsanchar",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeHdOZnpVVGNfTFdRd1Y3Y3Z6d3VDN1BlRkhCR1FUek8tbDFKcTZzRmo2OC1OSUxCTlQ1VUFVX3VieU50YkpHQUNLUXNiQldFcWZvdDc0aWQ4NXZSM1lwWDhnS2ZTMnFSWTRCNmg5QURWMkhWT1BmNnF4LVBNWWJiSi1ibzZVa2lSQjBtcWhObG5qS0pQRDJYby1WelNNS0F3UGJr?oc=5",
-          "published": "2026-12-23T02:54:44+00:00",
-          "source": "Deshsanchar",
+          "title": "Israel’s New PM Rules Out Iran Regime Change, Insists Hamas Must Disarm - Kyiv Post",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14ZkZJbjByMmtRY2Izak9rZXJxcGtNdUdaSGJWMU4tejVwR0lsc1RzUTNiR1hfUVlCandrQ3pHYWpuN1NvNW1pZmY2OA?oc=5",
+          "published": "2026-12-23T17:05:47+00:00",
+          "source": "Kyiv Post",
           "related_articles": 1,
           "sources": [
-            "Deshsanchar"
+            "Kyiv Post"
           ]
         },
         {
-          "title": "Robert L. Boyce Releases Site 18, a WWII Conspiracy Thriller About a Lost Nazi Space Mission and a Nuclear Threat to Washington, D.C. - Trinidad Express Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxObE5XbFdYY1p3eU5OQm1EY19lS1huYVlrS090QkE2Z3YweE42R2s4YUZ0MkVOeUhCOHRyVEhLR2tKUER6RlJGTVZIZEl6Szh5dW9pc2NUQmFveTRPTlB0SHQ4ZDByODFzbXJXUThhZG5xN1A3RmZPZHhiS2VVX0FEdVVBMS1MakdqZXY0b0p4V1BlN05iVHlRUmhsZV8zaHlyZktsQjdUcGZ5WjU4bnpNa3VvQ3ZJT3I3OWdZT1ZEMEhlMkJJX0ZWUEtESGgzT1h6S1pYdWV1dkdxZ1hUNDVkb0k5RS1kVk04Q2ViVTdkYUUzd0UzNHExMGE1UEZDdjI0MWVYUGpiQ0RITjhrWGZuVnFQV2F5TjlmTEJB0gGgAkFVX3lxTFBqYmRuMlY0SjRPT1VwaW9XWEFrV21TMERuOUtWQUQ3eW5Pd0VybG1TbE5KR3pnTzRsMHlqeFh0aUpWQnpTamJyS2lFSzg2SXV6QnVFWDNVcThSRHV1dncwckhYclBPQU1JVlR1OFN2S3lpTXRtT05HNEptNlpNdHYxd3lCUXpiZGJkTzdKQkJzUXplbGZjNDhIMDhPRnRmSU8zcjJtcTY4V05rSXlPQmNOeldZZmczcmgtbjZtY1dVQi1nMFh4RmlBNVdYdjNqME9UZTMwNDBXQTB4OUg5VTRJZ2xfV3BVQVRqdGFZTGtGYjRaMmNmbm5fTS1BeWxqaWtINjRVWnhCR1VSMlpnUEtabFBYdG45eW5QWXhGRkxIXw?oc=5",
-          "published": "2026-12-22T21:05:02+00:00",
-          "source": "Trinidad Express Newspapers",
+          "title": "Eisenkot shifts approach on Iran to align with Trump - Israel Hayom",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNE8xM21FRjZ2X0lSSk1yb2RfbS01UWJEU2ZRcnBscUFDaHd3clRwZUxFdWtjbU8zNmpta25Eb1N2LURmNEtXdEkxRzNPNnJFUHFfWVQyRXp1RHo3YW1rVmg5dGJ5YmhSbFo4VlhYQXh5MXZiYldYZEc4RjZLT01hYkhTdlE1eVJUSTNEMHJ6Umo?oc=5",
+          "published": "2026-12-24T03:00:53+00:00",
+          "source": "Israel Hayom",
           "related_articles": 1,
           "sources": [
-            "Trinidad Express Newspapers"
+            "Israel Hayom"
           ]
         },
         {
-          "title": "Arrest warrants issued for ex-minister Khadka and ex-treasurer Shrestha in fraud case - Deshsanchar",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGo4U1NNRDRRM25nSTJQb1pfSFhWd1FvZHhnVFdlTGFFT1hoZkFFZXFSMlFKaFNCbUtkckkwS183b0FRRXRVbDRsMnoycGFJTGtROWZORFVWRDlzaUJIU2FSTEluenV5WnQ2OUlzdzJZMWpGd2VCRlh0X19Fa1NhR21lbkhlWU1xa1hCdndEVnktOTJ3Tk85OGt5UjBub1hXdVNJbUFxWTFBdko1NGpGWEZxVFBYbVZPQ0E?oc=5",
-          "published": "2026-12-22T21:49:21+00:00",
-          "source": "Deshsanchar",
+          "title": "Israel needed to destroy Turkey before it had military power — Pollard - EADaily",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkpIczZsX05lNk9SSkZPRjBKR1QydGJnOGlVdXg4b1dTMDY0YTlPc0lSMUtLaThvSThzMHRQaldwaEp5bFV2ZTZzUTBnMHJaVDB4WDJiekQ1U0ZEZThWX0FwS3c4cW12Z1BfM3NDelFjRjBPU0lITWJDNmRPT2JzNjVwVHE3QlVkeDNKMkNRMHByeDAxTmhIZ3hvQ1AtRDJnRm4xRnpkdGVIY0XSAa8BQVVfeXFMTlR0OFdZWUhyOXV5ZFJnRkFhb2Y3clhVZ0x5MWR6cFhacGlsOXZXT0hZNmlBNExUem9uN1c3T2M5akh3TmhqYlpPXzRsMHdtRC1icWd3TTR1ZUxwTjFaTmlMTExBWEd5S2FmV0E0S2ZqYlRHZTNaR3hnMkZQS2FWN2VLVWFGdjkwd2xLbjhidFdzcE9ib0c1Wl90ejVXaHJhQkpwVG9sbkFKTVFVM1VWOA?oc=5",
+          "published": "2026-12-24T05:25:00+00:00",
+          "source": "EADaily",
           "related_articles": 1,
           "sources": [
-            "Deshsanchar"
+            "EADaily"
           ]
         },
         {
-          "title": "Gold price rises by Rs 500 per tola, silver price decreases - Deshsanchar",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ3VIVk1hTDluLXl2V1JjV3hoclJCVXZWRWJfNmVtNW1QcVVheHBCaTV0YnRRTDRkSGdja2Q5M0dwQlc2QkJ0WkdPREZFakh5TVVWTDlvMkRXbTZxN3hRUEY5VTRrdHFyM1h5eVJ6NFU5dWJ2OXFsT3BYYU9sNWJHcW9TODdRLThSb3VzbGlIS2dCN2FSMEE?oc=5",
-          "published": "2026-12-23T08:16:58+00:00",
-          "source": "Deshsanchar",
+          "title": "After OPCON Transfer, 'OPLAN' Revision Is the Next Issue: How U.S. Wartime Support Could Change - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiVTFEMzZaakI4elVFUkdneWVBRkRLb0ttaVgzOU5pQjg4Nmpab1FuMVNnMUNzRzQtaTgwVlFHOVhERlFYYUphTTY4aWR3TVlvbElRWGRn?oc=5",
+          "published": "2026-12-24T04:46:25+00:00",
+          "source": "뉴스1",
           "related_articles": 1,
           "sources": [
-            "Deshsanchar"
+            "뉴스1"
           ]
         },
         {
-          "title": "Parliament’s special session begins to discuss 15 ordinances and condolence motion - Deshsanchar",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPckVwYk9mcl9kWm9VNEFkdURtRnJCMF9ETEhCU1RFVXN3Vnotbm1hR0NMSS1JV0lBYXh2Q293bnZXZzhNN2JUZVB6T21DSDdnZWN6X1h3UVFwa3dvWGh5c3dLUEIwM3NZSmpwaFJjaWhfOUx4RWNFVV9XRkJfN2k3Vk5ZdjluWEFSdDREMlFzNFpNYjVJUS1rS3I0VFgtalRSOExmZWJqeXFIczBHMzlSZ3VaTlQ?oc=5",
-          "published": "2026-12-23T08:34:42+00:00",
-          "source": "Deshsanchar",
-          "related_articles": 1,
-          "sources": [
-            "Deshsanchar"
-          ]
-        },
-        {
-          "title": "Special session of House of Representatives begins at Singha Durbar - Deshsanchar",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFAyUEI3cjJjSlhjMWF1WDkzbDc5dkxtTm1VRkpIWWp5MFQzUTQ4UGg4b2F4dXpCbjNYd214Q2dCYW9TZkpGZ0JpN0ZrYmZkcVdmZkVkVTFZWGxlSHVuTC1Hbk81d1VpbVBjOHJFWnpPLWNraTNlUWRwTGJRcmZwLXYxd1N5ZGs4LUo3eFFCR040R3BLSy1Ub01BQ2dpSVR3d0E?oc=5",
-          "published": "2026-12-23T09:39:05+00:00",
-          "source": "Deshsanchar",
-          "related_articles": 1,
-          "sources": [
-            "Deshsanchar"
-          ]
-        },
-        {
-          "title": "Special session of Parliament begins today to discuss recent events - Deshsanchar",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU3FSSy1IS1dUczBRdlEtczcxM0xtWFhWbklqd0NXeTFwZWEtWFF0ZmRlRE51ZUNzNG5FRFJyVEpFME82ejMzblR0SzVGSVVFOVMwYmdkQVloVklqOHk4RnE3ME16STlUQlM2Skx3cXI2X0FVd0JvZnlVdlhJRHJiZWJpUTMtQlRubV9HYUFtdmFPS1BmdE9Vc1lPUDVJRUV1LVE?oc=5",
-          "published": "2026-12-23T01:49:45+00:00",
-          "source": "Deshsanchar",
-          "related_articles": 1,
-          "sources": [
-            "Deshsanchar"
-          ]
-        },
-        {
-          "title": "World of Trouble: What next for Ukraine? - NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnYxcklNMnRDMFFMSWpTbnU2eDNNQTZxaVY0dFJjaERmaDVYUmdwRjhoWHp0eVpJb0c4Z3h1ZXE1UV9KNjhwbGRtYkpDZ0s4a1lRWG0xSXNPbnhlQWd6MVNlaTJ5ajVhZ1dYeFBkb2JoVUNjYkVXck9EMXdzN003U0phdlBSVWpORGE5WmJvVUdLcFZwVHRXWDg1TmpjRGVXQzVR?oc=5",
-          "published": "2026-12-22T18:34:01+00:00",
+          "title": "Democrats promise new scrutiny of Iran war, starting with Hegseth - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjZSY2xMbjRMTXNfb29ULWhDV0ZSNnUzS2t5NnZfdjBrRkFMZHNyNXpYOHV3aDE1VzFxWkU3SUxRTUkwY2NrT3p2MmZIVUhic2I2UnJNSy1GWFpHTlEwSWpKLXlNY2VJajF2b1ZqWDZjQnJ5bmpiVTdlQzA1S2VHeEY1aTFMSVdoNDY5LUpZOEEtbDFIRTBtaDlXSUNWR2RLZll1Mnh3aDIwdTlnYU9yaTZhdXZwT0s2M1NSczBKZmsxSjA?oc=5",
+          "published": "2026-12-23T15:32:12+00:00",
           "source": "NewsBreak: Local News & Alerts",
           "related_articles": 1,
           "sources": [
@@ -294,38 +776,28 @@
           ]
         },
         {
-          "title": "Israel PM Gadi Eisenkot Meets Donald Trump, Iran Nuclear Issue Tops Agenda - Dainik Jagran MP CG",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONzIzaUJDQzlDbzB5SnVhQWUxYWdWVUZDMDRPVWdiRWg3OEdNcUNrYjY2TjJKTW93b1diYklRV1RNVGljcXVGZGlGOU1iN29wblFCTGExaDdZdk1CSXVqZXV3SWNTSjVuMjF2VjgyYUZkNkpBV3VXQ0IzaTNJOUZCWnN3UFltVTlXNmRiaGhxVzF2SGd6ZnI3Sklnd0hOWF9IWDRGY3BoM0NJcGQ4clpFRFppek5RQUotMk5wNG1vcmNwQQ?oc=5",
-          "published": "2026-12-23T03:38:09+00:00",
-          "source": "Dainik Jagran MP CG",
+          "title": "Trump says Eisenkot is aligned with Netanyahu on Iran, rules out immediate attack - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbGl0R01TNkE3SnVvMkxSNWwxZFlQSm9fWnAwWEV5d3ZwcExndTVpeXNEdDFWLWlrUk5SMFl3SDl5eGdYQlJFVmVrRmRaM3pjdGdFb2c1YzRCMlFobENkTWJGRkhKcjdCcFhEX0JISVJlOS10bUlKbjFIZGZrWEZJa3d5c3FCVnc3UnRfRmVhdXA1ODdzS1ZTMTlna0VPV0Fka2JLcmFjUjBrWC1FWXcyVkU0ejN3VlkydjBaN3ZPM1JxbDU1Sk84bWFnakhDLVZf?oc=5",
+          "published": "2026-12-23T19:23:02+00:00",
+          "source": "Business Upturn",
           "related_articles": 1,
           "sources": [
-            "Dainik Jagran MP CG"
+            "Business Upturn"
           ]
         },
         {
-          "title": "Oil magnate wanted by Russia detained in Europe - GlobalInfo.az",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YV25aWmtYWlg5VGJZUjl6SjkyN2hPOVl5UzdoSWJFRnBGTWhjVXZaaU9uUHVLRTBsaEJuNVpyZEZabW5OdUpDV0JpOEhRbXdXZzFJX0xzMXU3N1lldkYwR0I1aU5iMEVIclJHWjZCNHJ5UW9ucVd5YnhJX1M2UQ?oc=5",
-          "published": "2026-12-22T20:12:45+00:00",
-          "source": "GlobalInfo.az",
+          "title": "Israel signals pause on Iran strike as political tensions and military uncertainty persist - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOU9iNW1tUUdMTmpqMV9KTEhMQ3A1OWdROU5kQWMwbWRZUW5BVGFNcERjMHBMVUhJc2lzbE9nejhNSGVqd2V3U3pIWFNVd0o2eXU1Q2UyZlQ4MDQwQWFMNFA4WHIxVU9kYmdnSUZpUTVhS3VraldpaXdOTjNhRjV0a1BfMTdFVEpGZWxPS2dlWTJ1N0ZzY1JQYWk1V09MT3dwM3R3OFBIMktnWDhYLWM3UGdWeW0wV1BLT2g5TjhadWdFQmhyQUsxSjNaX0RGRThfQWU4dmVKYXJTRHFVbmc?oc=5",
+          "published": "2026-12-23T16:27:56+00:00",
+          "source": "Business Upturn",
           "related_articles": 1,
           "sources": [
-            "GlobalInfo.az"
-          ]
-        },
-        {
-          "title": "China urges US to reconsider potential AI restrictions - NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZXZ6TjdEWkNLLV9CWkxtekI2X1h3dXllTDJtb21WUVdMbkVUMGV0Q3k4WDIwcWRfSTZGT0ZtVDVBbkp6NXRDbFZKTXFEN0FnZDl5WHExdER2bzE3Sk9Nb0FYd0gxNUJrN2VOWWNNUWJYRDBnMGFSUWRGYWxDQ0FMSFdaQ2JJZXJxbWdxZG9YVElGd3o5WFdWTy1XbUh3TFpiRTdsSk52UjdGTXFZNzk3bnF6VQ?oc=5",
-          "published": "2026-12-22T16:37:29+00:00",
-          "source": "NewsBreak: Local News & Alerts",
-          "related_articles": 1,
-          "sources": [
-            "NewsBreak: Local News & Alerts"
+            "Business Upturn"
           ]
         }
       ],
-      "count": 12,
-      "raw_article_count": 12,
+      "count": 8,
+      "raw_article_count": 8,
       "count_is_sample": false
     },
     "nato": {
@@ -345,11 +817,52 @@
       "count_is_sample": false
     },
     "weather": {
-      "status": "error",
-      "error": "HTTP Error 429: Too Many Requests",
-      "articles": [],
-      "count": 0,
-      "raw_article_count": 0,
+      "status": "ok",
+      "error": null,
+      "articles": [
+        {
+          "title": "New severe weather warning: Heavy thunderstorms in Attica from afternoon, heavy weather in Greece on Christmas Day - ProtoThema English",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQXNoOG5Bb0J4RVlEcUl0UDBrRmdPOHd1OF8tbDdUZDlOOEpMVmVWaHZUWW0wWmw3NzFxUkxSZXh1OGFiMHZMdjN5eHlxdHZzNXZSQi1rZzlDRzNqbWtfckwyNjBJRzhpeVpGME13eWtmQkJLdzVSeVdOLXpoMVBJS3ZrZ3hBV2k3VG5NRVJjNmVnakx6RjN4RUVyUlRwbUQzcGM1S1pnMDEyMXRza2g1NXBWelg3dUY3Z3dUeERXWTE0c3B6M3psUGZCeUV2RF9iaFB4YWpVYkhpdEE5bENnR1BXZw?oc=5",
+          "published": "2026-12-24T11:27:57+00:00",
+          "source": "ProtoThema English",
+          "related_articles": 1,
+          "sources": [
+            "ProtoThema English"
+          ]
+        },
+        {
+          "title": "VIC Severe Weather Warning: Damaging Winds - Early Warning Network",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUERmckdjc0wtNmlUTkZiZnh4UDJndFVfRkpDVHRabDZPMmRhSUM5MGsza3czMllvQ1FXQmJVU1MyVkVlVGFpOWFCZ1ZqTmI5YUZ3WGZQRjJJbks1aTNsbHhVdlZTSTB5ekRlRWxsQmgxRHZaUzlpcnVQSFdqYXo0cnZ1OWY2N3VVUjE1NllMRmR0elh3Q1l0OGhsN3VCU2ZrTzQ0eDg5NXlwbExjR2NaSzNuRk9RQkk2Yy1jY0syTVNSMVA0TF9VVDMxYTNHZThVTGhwbk40bkZDbDdmWEltWTN2Z2pvc01XTDRGdUV2RmRSNG5BN2picjdQV1V0R0tZM0FwMkwxeHNZQnVPc3N3?oc=5",
+          "published": "2026-12-24T06:03:40+00:00",
+          "source": "Early Warning Network",
+          "related_articles": 3,
+          "sources": [
+            "Early Warning Network"
+          ]
+        },
+        {
+          "title": "Toukley: Man dies, daughter saved after kayak capsizes on NSW’s Central Coast - 7NEWS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTkdYcEVxV1BXRkhHZ2FZS1dEQ1hKb3lCZE9HekxFZkpnR0JnbW1tY2o2akJ4MG1URUkwanRjbE5vYjROWmc0RmVTX0NiTlZfMzQ5WXA5c0lESzJTLTRYRk15MXBkVjJxMG1GLUpBclU5ZThwS1pGSXRsdFpKeGtmOGF4THFfS3V0WGkxeURCVnpoTTU1MHd1ZVNVYmtvVFNBMWQ4cDdkemtrZzhDLWt2YWpvd0p3d9IBuwFBVV95cUxQNGZhOU9FSmRqZlIzb2ZhaDNYTUgyYVpFaWUyNnNmSEt1ZnowYzRreVlhSzBscHFZNC1abEoxbWRrVS14eXpVcjVVXzY4dHp1M1ZTZFZuOUJfTXdfSGlORlhXWHlrS1BTc0NPYkpnUlN2dVU2SUJjdjIySWZJeGd5R0JZM2pFLUZhSlJrLTVDOWJZUmxtUXdwYzV0LUQ4TFltcDk5emdsdlZmMW1oXzBvQ2s2QlpuNkhHVGJV?oc=5",
+          "published": "2026-12-24T10:15:00+00:00",
+          "source": "7NEWS",
+          "related_articles": 1,
+          "sources": [
+            "7NEWS"
+          ]
+        },
+        {
+          "title": "Australian National Weather Forecast - Nine.com.au",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5adm1mMFJDanQxeER4bkpIQWNvQmViak9wYWxXR01MZkFRekNCQ2dleGxmYUZrYUJWTS1xajVhMjVXZVhsdnB0eE9ZdWQ0Nmg2Ujk0M3VxSUQ0UQ?oc=5",
+          "published": "2026-12-24T10:32:56+00:00",
+          "source": "Nine.com.au",
+          "related_articles": 1,
+          "sources": [
+            "Nine.com.au"
+          ]
+        }
+      ],
+      "count": 4,
+      "raw_article_count": 6,
       "count_is_sample": false
     }
   }
